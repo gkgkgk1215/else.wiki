@@ -12,7 +12,7 @@ conn_min_interval: 24
 * **Pair/Trust/Connect** as usual
 * That's it!
 
-Now look in **/var/lib/bluetooth/XX:XX:XX:XX:XX:XX/ZZ:ZZ:ZZ:ZZ:ZZ:ZZ/info file**. It should contain interesting section:
+* Now look in **/var/lib/bluetooth/XX:XX:XX:XX:XX:XX/ZZ:ZZ:ZZ:ZZ:ZZ:ZZ/info file**. It should contain interesting section:
 ```
 ...
 [ConnectionParameters]
@@ -22,3 +22,4 @@ Latency=44
 Timeout=216
 ...
 ```
+* If it doesn't, let's copy and paste it and reboot.
