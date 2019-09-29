@@ -23,3 +23,4 @@ Timeout=216
 ...
 ```
 * If it doesn't, let's copy and paste it and reboot.
+* [Reference](https://bbs.archlinux.org/viewtopic.php?pid=1860951#p1860951)
