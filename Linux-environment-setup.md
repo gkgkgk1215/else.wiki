@@ -1,0 +1,41 @@
+# Virtual Env
+```bash
+sudo apt-get install python-pip
+pip install --user virtualenv
+virtualenv ~/venv
+```
+
+# OpenCV
+* The following install commands should be done inside the virtual environment to prevent collision with ROS package.
+* Please be careful to use 'sudo' as it targets the path '/usr/bin' or '/usr/local/bin', not virtual environment.
+```bash
+which pip
+~/venv/bin/pip install opencv-python
+~/venv/bin/pip install opencv-contrib-python
+```
+* Check if the installed OpenCV is working
+```bash
+python
+import cv2
+```
+# PyCharm
+* The easiest way to install is,
+```bash
+sudo add-apt-repository ppa:mystic-mirage/pycharm
+sudo apt-get update
+sudo apt-get install pycharm-community
+```
+# Simple Screen Recorder
+```bash
+sudo add-apt-repository ppa:maarten-baert/simplescreenrecorder
+sudo apt-get update
+sudo apt-get install simplescreenrecorder
+```
+# Kolour Paint
+```bash
+sudo apt-get update
+sudo apt-get install kolourpaint4
+```
+
+# Else
+* MATLAB
