@@ -5,7 +5,7 @@ pip install --user virtualenv
 virtualenv ~/venv
 ```
 
-# OpenCV
+# OpenCV (deprecated)
 * The following install commands should be done inside the virtual environment to prevent collision with ROS package.
 * Please be careful to use 'sudo' as it targets the path '/usr/bin' or '/usr/local/bin', not virtual environment.
 ```bash
