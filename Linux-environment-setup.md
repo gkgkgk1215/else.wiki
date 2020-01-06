@@ -2,6 +2,8 @@
 ```bash
 sudo apt-get install python-pip
 pip install --user virtualenv
+sudo apt-get install python3-pip
+pip3 install --user virtualenv
 virtualenv ~/venv
 ```
 
