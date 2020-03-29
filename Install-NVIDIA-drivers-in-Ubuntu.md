@@ -24,6 +24,7 @@ $ sudo apt-get --purge remove nvidia-*
 7. Disable the Kernel Nouveau.
 
 $ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
+
 $ update-initramfs -u
 
 Final Steps.
@@ -33,7 +34,9 @@ Final Steps.
 9.Change to init 3
 
 $ init 3
+
 10. Install the Driver:
 
 $ sudo sh NVIDIA-XXXXX.run
+
 Reboot your computer and you’re good to go.. 🙂
