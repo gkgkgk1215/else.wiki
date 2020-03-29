@@ -16,9 +16,11 @@ $ sudo nano /etc/modprobe.d/blacklist.conf
 add this line in the end:
 
 blacklist nouveau
+
 6. Uninstall any previously installed Nvidia drivers:
 
 $ sudo apt-get --purge remove nvidia-*
+
 7. Disable the Kernel Nouveau.
 
 $ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
