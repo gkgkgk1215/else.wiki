@@ -1,4 +1,4 @@
-### Install drivers from a downloaded file
+### Install drivers from a download file
 
 * First, go to the Nvidia website and download the newest Nvidia driver compatible with your graphics card series.
 
