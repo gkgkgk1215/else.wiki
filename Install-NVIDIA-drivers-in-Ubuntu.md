@@ -1,26 +1,30 @@
 reference: https://altinukshini.wordpress.com/2011/07/28/how-to-install-nvidia-drivers-in-ubuntu-linux/
 
+# From file (.run)
 
-
-1. Firs go to Nvida website and download the newest Nvidia driver compatible with your graphics card series.
+1. First, go to the Nvidia website and download the newest Nvidia driver compatible with your graphics card series.
 
 2. Reboot Ubuntu
 
-3. Before login Screen Choose “Recovery mode” on the grub menu.
+3. Before login, Screen Choose “Recovery mode” on the grub menu.
 
 4. And then chose “root console”
 
 5. Open module blacklist as admin:
 
+```bash
 $ sudo nano /etc/modprobe.d/blacklist.conf
-add this line in the end:
+```bash
 
+add this line in the end:
+```bash
 blacklist nouveau
+```bash
 
 6. Uninstall any previously installed Nvidia drivers:
-
+```bash
 $ sudo apt-get --purge remove nvidia-*
-
+```bash
 7. Disable the Kernel Nouveau.
 
 $ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
