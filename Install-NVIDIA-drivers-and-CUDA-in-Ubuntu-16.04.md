@@ -1,4 +1,4 @@
-* If possible, I recommend installing ROS prior to the followings.
+* **If possible, I recommend installing ROS prior to the followings.**
 
 ### CUDA download
 * Select CUDA Version that fits your graphics driver and download it.
