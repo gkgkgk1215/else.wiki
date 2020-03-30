@@ -80,6 +80,14 @@ $ chmod +x cuda_9.0.176_384.81_linux.run
 $ sudo ./cuda_9.0.176_384.81_linux.run
 ```
 
+* Edit .bashrc
+
+```bash
+$ export PATH=$PATH:/usr/local/cuda-9.0
+$ export PATH=$PATH:/usr/local/cuda-9.0/bin
+$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-9.0/lib64 
+```
+
 ### Verify CUDA
 ```bash
 $ cd ~/NVIDIA_CUDA-9.0_Samples
