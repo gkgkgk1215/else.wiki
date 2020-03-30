@@ -54,7 +54,7 @@ $ sudo service lightdm stop
 
 ```bash
 $ sudo add-apt-repository ppa:graphics-drivers/ppa
-$ sudo apt-get install dkms synaptic emacs build-essential
+$ sudo apt-get install dkms
 $ sudo apt-get update
 $ sudo apt-get install nvidia-367
 ```
