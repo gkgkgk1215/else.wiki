@@ -21,13 +21,12 @@ add this line in the end:
 
 
 6. Uninstall any previously installed Nvidia drivers:
-`$ sudo apt-get --purge remove nvidia-*`
 
+`$ sudo apt-get --purge remove nvidia-*`
 
 7. Disable the Kernel Nouveau.
 
 $ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
-
 $ update-initramfs -u
 
 Final Steps.
