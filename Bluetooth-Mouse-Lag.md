@@ -1,3 +1,8 @@
+```bash
+sudo apt-get purge blueman bluez-utils bluez bluetooth
+sudo /etc/init.d/bluetooth restart
+```
+
 * Assume that no connections are made/paired/stored in **/var/lib/bluetooth**
 * Temporarily remove all hacks/whatever described in this thread.
 * Reboot
