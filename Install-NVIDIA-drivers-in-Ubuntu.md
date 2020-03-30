@@ -14,17 +14,16 @@ reference: https://altinukshini.wordpress.com/2011/07/28/how-to-install-nvidia-d
 
 ```bash
 $ sudo nano /etc/modprobe.d/blacklist.conf
-```bash
+```
 
 add this line in the end:
-```bash
-blacklist nouveau
-```bash
+`blacklist nouveau`
+
 
 6. Uninstall any previously installed Nvidia drivers:
-```bash
-$ sudo apt-get --purge remove nvidia-*
-```bash
+`$ sudo apt-get --purge remove nvidia-*`
+
+
 7. Disable the Kernel Nouveau.
 
 $ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
