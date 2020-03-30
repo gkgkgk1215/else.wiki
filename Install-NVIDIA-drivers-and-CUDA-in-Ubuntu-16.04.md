@@ -2,7 +2,9 @@
 * Select CUDA Version that fits your graphics driver and download it.
  https://developer.nvidia.com/cuda-90-download-archive
 
-### Uninstall any previously installed Nvidia drivers & Nouveau driver
+### Pre-setup
+
+* Uninstall any previously installed Nvidia drivers & Nouveau driver
 
 ```bash
 $ sudo apt-get remove nvidia* && sudo apt autoremove
