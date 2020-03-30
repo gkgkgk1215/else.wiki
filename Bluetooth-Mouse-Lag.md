@@ -1,5 +1,5 @@
 ```bash
-sudo apt-get purge blueman bluez-utils bluez bluetooth
+sudo apt-get install blueman bluez-utils bluez bluetooth
 sudo /etc/init.d/bluetooth restart
 ```
 
