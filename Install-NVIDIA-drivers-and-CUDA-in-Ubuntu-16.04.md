@@ -72,16 +72,28 @@ $ sudo service lightdm stop
 ```
 
 * Go to the download path and run. Follow guidelines of CUDA installer
-* **Select 'No' when ask to install the graphics driver.**
+* **Select 'No' when asked to install the graphics driver.**
 ```bash
 $ chmod +x cuda_9.0.176_384.81_linux.run
 $ sudo ./cuda_9.0.176_384.81_linux.run
 ```
 
 ### Verify CUDA
-* 
+```bash
+$ cd ~/NVIDIA_CUDA-9.0_Samples
+$ make
+$ cd 0_Simple/asyncAPI/
+$ ./asyncAPI
+```
 
+Successfully installed if you can see the below messages.
+`
+GPU Device 0: "GeForce GTX 950" with compute capability 5.2
 
-
+CUDA device [GeForce GTX 950]
+time spent executing by the GPU: 12.52
+time spent by CPU in CUDA calls: 0.02
+CPU executed 54842 iterations while waiting for GPU to finish
+`
 
 **Reference**: http://www.kwangsiklee.com/2017/07/%EC%9A%B0%EB%B6%84%ED%88%AC-16-04%EC%97%90%EC%84%9C-cuda-%EC%84%B1%EA%B3%B5%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/
