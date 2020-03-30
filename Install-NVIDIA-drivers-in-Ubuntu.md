@@ -1,3 +1,5 @@
+### Install drivers from a downloaded file
+
 * First, go to the Nvidia website and download the newest Nvidia driver compatible with your graphics card series.
 
 * Reboot Ubuntu
@@ -12,7 +14,7 @@
 $ sudo nano /etc/modprobe.d/blacklist.conf
 ```
 
-* add this line in the end: `blacklist nouveau`
+* Add this line in the end: `blacklist nouveau`
 
 * Uninstall any previously installed Nvidia drivers:
 
