@@ -32,7 +32,7 @@ $ update-initramfs -u
 
 8. Reboot Ubuntu again and follow step 3 & 4 again.
 
-9.Change to init 3
+9. Change to init 3
 
 ```bash
 $ init 3
