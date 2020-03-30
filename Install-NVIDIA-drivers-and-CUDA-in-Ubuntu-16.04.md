@@ -90,12 +90,12 @@ $ ./asyncAPI
 * Successfully installed if you can see the below messages.
 
 ```bash
-GPU Device 0: "GeForce 940MX" with compute capability 5.2
+GPU Device 0: "GeForce 940MX" with compute capability 5.0
 
-CUDA device [GeForce GTX 950]
-time spent executing by the GPU: 12.52
-time spent by CPU in CUDA calls: 0.02
-CPU executed 54842 iterations while waiting for GPU to finish
+CUDA device [GeForce 940MX]
+time spent executing by the GPU: 93.61
+time spent by CPU in CUDA calls: 0.03
+CPU executed 412872 iterations while waiting for GPU to finish
 ```
 
 **Reference**: http://www.kwangsiklee.com/2017/07/%EC%9A%B0%EB%B6%84%ED%88%AC-16-04%EC%97%90%EC%84%9C-cuda-%EC%84%B1%EA%B3%B5%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/
