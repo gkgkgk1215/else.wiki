@@ -46,4 +46,5 @@ $ sudo sh NVIDIA-XXXXX.run
 
 Reboot your computer and you’re good to go.. 🙂
 
-### reference: https://altinukshini.wordpress.com/2011/07/28/how-to-install-nvidia-drivers-in-ubuntu-linux/
+
+* reference: https://altinukshini.wordpress.com/2011/07/28/how-to-install-nvidia-drivers-in-ubuntu-linux/
