@@ -1,9 +1,5 @@
 * **If possible, I recommend installing ROS prior to the followings.**
 
-### CUDA download
-* Select CUDA Version that fits your graphics driver and download it.
- https://developer.nvidia.com/cuda-90-download-archive
-
 ### Pre-setup
 
 * Uninstall any previously installed Nvidia drivers & Nouveau driver
@@ -54,7 +50,6 @@ $ sudo service lightdm stop
 
 ```bash
 $ sudo add-apt-repository ppa:graphics-drivers/ppa
-$ sudo apt-get install dkms synaptic emacs build-essential
 $ sudo apt-get update
 $ sudo apt-get install nvidia-367
 ```
@@ -68,12 +63,16 @@ $ nvidia-smi
 
 ### CUDA install
 
+* Select CUDA Version that fits your graphics driver and download it.
+ https://developer.nvidia.com/cuda-90-download-archive
+
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
 
 ```bash
 $ sudo service lightdm stop
 ```
 
+* Use either .run or .deb to install the CUDA. In case of .run installer,
 * Go to the download path and run. Follow guidelines of CUDA installer
 * **Select 'No' when asked to install the graphics driver.**
 ```bash
@@ -99,6 +98,8 @@ time spent executing by the GPU: 93.61
 time spent by CPU in CUDA calls: 0.03
 CPU executed 412872 iterations while waiting for GPU to finish
 ```
+
+* or just type `nvcc --version'
 
 * Change configuration of "Software & Updates"
 
