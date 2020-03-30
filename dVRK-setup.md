@@ -1,6 +1,9 @@
 # Linux
 * [Ubuntu 16.04.6 LTS (Xenial Xerus)](http://releases.ubuntu.com/16.04/)
 
+# ROS
+* [ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+
 # dVRK library
 * Reference: Johns Hopkins wiki for cisst/saw library
 
