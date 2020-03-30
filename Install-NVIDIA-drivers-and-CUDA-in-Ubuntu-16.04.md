@@ -72,8 +72,8 @@ $ nvidia-smi
 $ sudo service lightdm stop
 ```
 
-* Use either .run or .deb to install the CUDA. In case of .run installer,
-* Go to the download path and run. Follow guidelines of CUDA installer
+* Go to the download path and run.
+* Follow guidelines of CUDA installer
 * **Select 'No' when asked to install the graphics driver.**
 ```bash
 $ chmod +x cuda_9.0.176_384.81_linux.run
