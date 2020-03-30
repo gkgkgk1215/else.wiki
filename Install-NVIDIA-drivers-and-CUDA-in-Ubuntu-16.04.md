@@ -1,18 +1,27 @@
-1. First, go to the Nvidia website and download the newest Nvidia driver compatible with your graphics card series.
+### CUDA download
+* Select CUDA Version that fits your graphics driver and download it.
+ https://developer.nvidia.com/cuda-90-download-archive
 
-2. Reboot Ubuntu
-
-3. Before login, Screen Choose “Recovery mode” on the grub menu.
-
-4. And then chose “root console”
-
-5. Open module blacklist as admin:
+### Remove Nouveau driver
 
 ```bash
-$ sudo nano /etc/modprobe.d/blacklist.conf
+$ sudo apt-get remove nvidia* && sudo apt autoremove
+$ sudo apt-get install dkms build-essential linux-headers-generic
 ```
 
-* add this line in the end: `blacklist nouveau`
+* Open configuration file and blacklist Nouveau
+
+```bash
+$ sudo vi /etc/modprobe.d/blacklist.conf
+```
+
+```bash
+blacklist nouveau
+blacklist lbm-nouveau
+options nouveau modeset=0
+alias nouveau off
+alias lbm-nouveau off
+```
 
 
 6. Uninstall any previously installed Nvidia drivers:
