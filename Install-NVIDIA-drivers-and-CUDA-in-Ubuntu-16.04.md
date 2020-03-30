@@ -14,7 +14,7 @@ $ sudo apt-get install dkms build-essential linux-headers-generic
 * Open configuration file and blacklist Nouveau
 
 ```bash
-$ sudo vi /etc/modprobe.d/blacklist.conf
+$ sudo gedit /etc/modprobe.d/blacklist.conf
 ```
 
 * Add this line in the end: blacklist nouveau
@@ -31,7 +31,7 @@ alias lbm-nouveau off
 
 ```bash
 $ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
-$ update-initramfs -u
+$ sudo update-initramfs -u
 ```
 
 * Reboot system
@@ -64,6 +64,22 @@ $ sudo reboot
 ```
 
 ### CUDA install
+
+* Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
+
+```bash
+$ sudo service lightdm stop
+```
+
+* Go to the download path and run. Follow guidelines of CUDA installer
+* **Select 'No' when ask to install the graphics driver.**
+```bash
+$ chmod +x cuda_9.0.176_384.81_linux.run
+$ sudo ./cuda_9.0.176_384.81_linux.run
+```
+
+### Verify CUDA
+* 
 
 
 
