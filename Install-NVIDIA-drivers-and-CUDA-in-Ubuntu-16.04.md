@@ -5,14 +5,14 @@
 * Uninstall any previously installed Nvidia drivers & Nouveau driver
 
 ```bash
-$ sudo apt-get remove nvidia* && sudo apt autoremove
-$ sudo apt-get install dkms build-essential linux-headers-generic
+sudo apt-get remove nvidia* && sudo apt autoremove
+sudo apt-get install dkms build-essential linux-headers-generic
 ```
 
 * Open configuration file and blacklist Nouveau
 
 ```bash
-$ sudo gedit /etc/modprobe.d/blacklist.conf
+sudo gedit /etc/modprobe.d/blacklist.conf
 ```
 
 * Add this line in the end: blacklist nouveau
@@ -28,14 +28,14 @@ alias lbm-nouveau off
 * Disable the Kernel Nouveau and kernel rebuild.
 
 ```bash
-$ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
-$ sudo update-initramfs -u
+echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
+sudo update-initramfs -u
 ```
 
 * Reboot system
 
 ```bash
-$ sudo reboot
+sudo reboot
 ```
 
 ### Install NVIDIA graphics driver
@@ -43,22 +43,22 @@ $ sudo reboot
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
 
 ```bash
-$ sudo service lightdm stop
+sudo service lightdm stop
 ```
 
 * Install the appropriate driver
 
 ```bash
-$ sudo add-apt-repository ppa:graphics-drivers/ppa
-$ sudo apt-get update
-$ sudo apt-get install nvidia-367
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt-get update
+sudo apt-get install nvidia-367
 ```
 
 * Reboot system and check the installed driver after rebooting.
 
 ```bash
-$ sudo reboot
-$ nvidia-smi
+sudo reboot
+nvidia-smi
 ```
 
 ### CUDA install
@@ -69,31 +69,31 @@ $ nvidia-smi
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
 
 ```bash
-$ sudo service lightdm stop
+sudo service lightdm stop
 ```
 
 * Go to the download path and run.
 * Follow guidelines of CUDA installer
 * **Select 'No' when asked to install the graphics driver.**
 ```bash
-$ chmod +x cuda_9.0.176_384.81_linux.run
-$ sudo ./cuda_9.0.176_384.81_linux.run
+chmod +x cuda_9.0.176_384.81_linux.run
+sudo ./cuda_9.0.176_384.81_linux.run
 ```
 
 * Edit .bashrc
 
 ```bash
-$ export PATH=$PATH:/usr/local/cuda-9.0
-$ export PATH=$PATH:/usr/local/cuda-9.0/bin
-$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-9.0/lib64 
+export PATH=$PATH:/usr/local/cuda-9.0
+export PATH=$PATH:/usr/local/cuda-9.0/bin
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-9.0/lib64 
 ```
 
 ### Verify CUDA
 ```bash
-$ cd ~/NVIDIA_CUDA-9.0_Samples
-$ make
-$ cd 0_Simple/asyncAPI/
-$ ./asyncAPI
+cd ~/NVIDIA_CUDA-9.0_Samples
+make
+cd 0_Simple/asyncAPI/
+./asyncAPI
 ```
 
 * Successfully installed if you can see the below messages.
@@ -120,15 +120,15 @@ https://pytorch.org/get-started/previous-versions/
 For CUDA 9.0,
 
 ```bash
-$ pip install torch==1.1.0
-$ pip install torchvision==0.3.0
+pip install torch==1.1.0
+pip install torchvision==0.3.0
 ```
 
 * Downgrade the version of pillow.
 
 ```bash
-$ pip uninstall pillow
-$ pip install pillow==6.1
+pip uninstall pillow
+pip install pillow==6.1
 ```
 
 ### cuDNN Install
