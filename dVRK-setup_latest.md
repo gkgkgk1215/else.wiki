@@ -11,7 +11,7 @@
 
 `sudo apt-get install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig libopenigtlink-dev flite sox espeak cmake-curses-gui cmake-qt-gui libopencv-dev git subversion gfortran libcppunit-dev fluid`
 
-`sudo apt-get install qt5-default python3-catkin-tools python3-osrf-pycommon'
+`sudo apt-get install qt5-default python3-catkin-tools python3-osrf-pycommon`
 
 
 ### Initializing your catkin workspace
