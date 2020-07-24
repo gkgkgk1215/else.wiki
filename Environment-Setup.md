@@ -27,6 +27,10 @@ sudo add-apt-repository ppa:mystic-mirage/pycharm
 sudo apt-get update
 sudo apt-get install pycharm-community
 ```
+or official way to install is,
+```
+sudo snap install [pycharm-professional|pycharm-community] --classic
+```
 # Simple Screen Recorder
 ```bash
 sudo add-apt-repository ppa:maarten-baert/simplescreenrecorder
