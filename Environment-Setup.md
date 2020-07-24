@@ -6,6 +6,10 @@ sudo apt-get install python3-pip
 pip3 install --user virtualenv
 virtualenv ~/venv
 ```
+in Ubuntu 20.04 (Focal Fossa)
+```
+sudo apt install python3-virtualenv
+```
 
 # OpenCV (deprecated)
 * The following install commands should be done inside the virtual environment to prevent collision with ROS package.
