@@ -1,8 +1,10 @@
 # Linux
-* [Ubuntu 16.04.6 LTS (Xenial Xerus)](http://releases.ubuntu.com/16.04/)
+* [Ubuntu 20.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
+
+https://releases.ubuntu.com/20.04/
 
 # ROS
-* [ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+* [ROS Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
 # dVRK library
 * Reference: Johns Hopkins wiki for cisst/saw library
