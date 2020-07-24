@@ -1,8 +1,6 @@
 # Linux
 * [Ubuntu 20.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
 
-https://releases.ubuntu.com/20.04/
-
 # ROS
 * [ROS Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
