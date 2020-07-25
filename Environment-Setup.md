@@ -38,7 +38,7 @@ sudo apt-get install pycharm-community
 ```
 or official way to install is,
 ```
-sudo snap install [pycharm-professional|pycharm-community] --classic
+sudo snap install pycharm-community --classic
 ```
 # Simple Screen Recorder
 ```bash
