@@ -1,5 +1,6 @@
 # Linux
 * [Ubuntu 20.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
+* Change update setting (Ubuntu 20.04 download and install software automatically)
 
 # ROS
 * [ROS Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
