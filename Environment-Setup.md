@@ -1,3 +1,8 @@
+# Graphics Driver (checked in Ubuntu 20.04)
+```
+sudo ubuntu-drivers autoinstall
+```
+
 # Virtual Env
 ```bash
 sudo apt-get install python-pip
