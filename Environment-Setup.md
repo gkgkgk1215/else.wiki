@@ -1,4 +1,4 @@
-# Graphics Driver (checked in Ubuntu 20.04)
+# Graphics Driver (confirmed in Ubuntu 20.04)
 ```
 sudo ubuntu-drivers autoinstall
 ```
