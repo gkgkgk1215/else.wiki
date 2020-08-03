@@ -5,6 +5,9 @@
 # Python version
 * If you want to change the default python version, (for example, python 3.7)
 ```
+sudo apt-get remove --purge python3
+sudo apt-get install software-properties-common
+sudo apt-get update
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get install python3.7 idle-python3.7
 sudo rm /usr/bin/python3
