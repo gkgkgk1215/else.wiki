@@ -4,7 +4,8 @@
 
 # Python version
 * If you want to change the default python version, (for example, python 3.7)
-```sudo add-apt-repository ppa:deadsnakes/ppa
+```
+sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get install python3.7 idle-python3.7
 sudo rm /usr/bin/python3
 sudo ln -s python3.7 /usr/bin/python3
