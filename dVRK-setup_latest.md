@@ -2,7 +2,7 @@
 * [Ubuntu 20.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
 * Change update setting (Ubuntu 20.04 download and install software automatically
 
-# Python version
+# Python version (now under construction)
 * If you want to change the default python version, (for example, python 3.7)
 ```
 sudo apt-get remove --purge python3.8
