@@ -17,6 +17,7 @@ sudo apt install python3-virtualenv
 ```
 
 # OpenCV (deprecated)
+* For Ubuntu 16.04,
 * The following install commands should be done inside the virtual environment to prevent collision with ROS package.
 * Please be careful to use 'sudo' as it targets the path '/usr/bin' or '/usr/local/bin', not virtual environment.
 ```bash
@@ -24,6 +25,8 @@ which pip
 ~/venv/bin/pip install opencv-python
 ~/venv/bin/pip install opencv-contrib-python
 ```
+* For Ubuntu 20.04, just copy "cv2 library" file from '/usr/lib/python3/dist-packages' to your virtual environment folder, otherwise it gives errors.
+
 * Check if the installed OpenCV is working
 ```bash
 python
