@@ -2,20 +2,6 @@
 * [Ubuntu 20.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
 * Change update setting (Ubuntu 20.04 download and install software automatically
 
-# Python version (now under construction)
-* If you want to change the default python version, (for example, python 3.7)
-```
-sudo apt-get remove --purge python3.8
-sudo apt-get install software-properties-common
-sudo apt-get update
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt-get install python3.7 idle-python3.7
-sudo rm /usr/bin/python3
-sudo ln -s python3.7 /usr/bin/python3
-sudo apt remove --purge python3-apt
-sudo apt install python3-apt
-```
-
 # ROS
 * [ROS Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
