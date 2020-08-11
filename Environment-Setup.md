@@ -4,6 +4,7 @@ sudo ubuntu-drivers autoinstall
 ```
 
 # Virtual Env
+In Ubuntu <20.04
 ```bash
 sudo apt-get install python-pip
 pip install --user virtualenv
@@ -11,7 +12,7 @@ sudo apt-get install python3-pip
 pip3 install --user virtualenv
 virtualenv ~/venv
 ```
-in Ubuntu 20.04 (Focal Fossa)
+In Ubuntu 20.04 (Focal Fossa),
 ```
 sudo apt install python3-virtualenv
 ```
