@@ -62,6 +62,11 @@ sudo python2 get-pip.py
 ```
 Reference: [Link](https://linuxize.com/post/how-to-install-pip-on-ubuntu-20.04/)
 
+# Resolve time difference between Ubuntu and Windows
+```
+timedatectl set-local-rtc 1
+```
+Reference: [Link](http://www.webupd8.org/2014/09/dual-boot-fix-time-differences-between.html)
 
 # Simple Screen Recorder
 ```bash
