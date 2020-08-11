@@ -53,6 +53,16 @@ or official way to install is,
 ```
 sudo snap install pycharm-community --classic
 ```
+# Install pip for python2
+```bash
+sudo apt update
+sudo apt-get install python2
+curl https://bootstrap.pypa.io/get-pip.py --output get-pip.py
+sudo python2 get-pip.py
+```
+Reference: [Link](https://linuxize.com/post/how-to-install-pip-on-ubuntu-20.04/)
+
+
 # Simple Screen Recorder
 ```bash
 sudo add-apt-repository ppa:maarten-baert/simplescreenrecorder
