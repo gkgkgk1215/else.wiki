@@ -16,11 +16,15 @@ In Ubuntu 20.04 (Focal Fossa),
 ```
 sudo apt install python3-virtualenv
 ```
-If you want to install both python2 and python3 in virtualenv,
+If you want to install both python2 and python3 in virtualenv, there's a trick.
 ```
 virtualenv venv --python=python
 virtualenv venv --python=python3
+virtualenv venv2 --python=python3
+virtualenv venv2 --python=python
 ```
+Just copy binary files in venv2/bin/pythonx to venv/bin/pythonx.
+
 
 # OpenCV (deprecated)
 * For Ubuntu 16.04,
