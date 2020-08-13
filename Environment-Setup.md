@@ -79,6 +79,12 @@ sudo apt-get install simplescreenrecorder
 sudo apt-get update
 sudo apt-get install kolourpaint4
 ```
+# 2x2 workspace (for Ubuntu 20.04)
+```bash
+sudo apt-get install gnome-tweak-tool
+sudo apt install chrome-gnome-shell
+```
+Install [GNOME Shell Extensions](https://extensions.gnome.org/extension/1485/workspace-matrix/)
 
 # Else
 * MATLAB
