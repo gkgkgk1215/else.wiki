@@ -42,6 +42,12 @@ which pip
 python
 import cv2
 ```
+* There might be a confliction problem of qt lib with the existing one. It can be easily solved by removing 'qt' directory.
+```bash
+cd /venv/lib/python3.8/site-packages/cv2
+rm qt -rf
+```
+
 # PyCharm
 * The easiest way to install is,
 ```bash
