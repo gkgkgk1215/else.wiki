@@ -92,5 +92,8 @@ sudo apt install chrome-gnome-shell
 ```
 Install [GNOME Shell Extensions](https://extensions.gnome.org/extension/1485/workspace-matrix/)
 
+# Video player codec install
+Install [codec](https://linuxhint.com/install_multimedia_codecs_ubuntu/)
+
 # Else
 * MATLAB
