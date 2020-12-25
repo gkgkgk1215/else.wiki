@@ -54,6 +54,7 @@ source devel_release/setup.bash
 
 # VREP simulator
 * Download VREP version(Pro): [Link](https://www.coppeliarobotics.com/downloads)
+
 `mv CoppeliaSim_Pro_V4_1_0_Ubuntu20_04 ~/VREP`
 
 * Download models and scenes for dVRK
