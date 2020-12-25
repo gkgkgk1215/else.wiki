@@ -52,7 +52,7 @@ source devel_release/setup.bash
 ```
 ### Install Firewire adapter ([refer](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki/Development-Environment#firewire-adapter))
 
-# VREP simulator
+# Install V-REP simulator
 * Download VREP version(Pro): [Link](https://www.coppeliarobotics.com/downloads)
 
 `mv CoppeliaSim_Pro_V4_1_0_Ubuntu20_04 ~/VREP`
@@ -63,4 +63,9 @@ git clone https://github.com/unina-icaros/dvrk-vrep.git
 cd dvrk-vrep
 mv V-REP_models/ dvrk_models/ && mv dvrk_models/ ~/VREP/models/
 mv V-REP_scenes/ dvrk_scenes/ && mv dvrk_scenes/ ~/VREP/scenes/
+```
+
+### Install ROS Interface
+```bash
+git clone --recursive https://github.com/CoppeliaRobotics/simExtROSInterface.git sim_ros_interface
 ```
