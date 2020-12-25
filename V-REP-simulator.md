@@ -25,6 +25,11 @@ cp * ~/VREP/programming/libPlugin/ -rf
 
 ### Install ROS Interface
 ```bash
+sudo apt-get install python3-pip
+pip3 install xmlschema
+sudo apt install xsltproc
+```
+```bash
 cd ~/catkin_ws/src
 git clone --recursive https://github.com/CoppeliaRobotics/simExtROSInterface.git sim_ros_interface
 cd ~/catkin_ws && catkin build
