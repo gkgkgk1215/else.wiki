@@ -51,3 +51,6 @@ catkin build
 source devel_release/setup.bash
 ```
 ### Install Firewire adapter ([refer](https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki/Development-Environment#firewire-adapter))
+
+# VREP simulator
+# Download "Pro" version: [refer](https://www.coppeliarobotics.com/downloads)
