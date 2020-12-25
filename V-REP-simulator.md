@@ -13,6 +13,14 @@ mv V-REP_models/ dvrk_models/ && mv dvrk_models/ ~/VREP/models/
 mv V-REP_scenes/ dvrk_scenes/ && mv dvrk_scenes/ ~/VREP/scenes/
 ```
 
+### Install libPlugin
+```bash
+git clone https://github.com/CoppeliaRobotics/libPlugin.git
+cd libPlugin/
+cp * ~/VREP/programming/libPlugin/ -rf
+```
+
+
 ### Install ROS Interface
 ```bash
 cd ~/catkin_ws/src
