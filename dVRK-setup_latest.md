@@ -54,8 +54,9 @@ source devel_release/setup.bash
 
 # Install V-REP simulator
 * Download VREP version(Pro): [Link](https://www.coppeliarobotics.com/downloads)
-
-`mv CoppeliaSim_Pro_V4_1_0_Ubuntu20_04 ~/VREP`
+```bash
+mv CoppeliaSim_Pro_V4_1_0_Ubuntu20_04 ~/VREP`
+```
 
 * Download models and scenes for dVRK
 ```bash
@@ -67,5 +68,7 @@ mv V-REP_scenes/ dvrk_scenes/ && mv dvrk_scenes/ ~/VREP/scenes/
 
 ### Install ROS Interface
 ```bash
+cd ~/catkin_ws/src
 git clone --recursive https://github.com/CoppeliaRobotics/simExtROSInterface.git sim_ros_interface
+cd ~/catkin_ws && catkin_build
 ```
