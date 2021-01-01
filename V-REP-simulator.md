@@ -1,6 +1,6 @@
 
 # Install V-REP simulator
-* Download VREP version(Pro): [Link](https://www.coppeliarobotics.com/downloads)
+* Download VREP version and extract: [Link](https://www.coppeliarobotics.com/downloads)
 ```bash
 mv ~/Downloads/CoppeliaSim_Pro_V4_1_0_Ubuntu20_04 ~/VREP
 echo "export COPPELIASIM_ROOT_DIR=/home/hwangmh/VREP/" >> ~/.bashrc
