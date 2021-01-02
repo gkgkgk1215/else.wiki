@@ -22,7 +22,6 @@ cd libPlugin/
 cp * ~/VREP/programming/libPlugin/ -rf
 ```
 
-
 ### Install ROS Interface
 ```bash
 sudo apt-get install python3-pip
@@ -34,3 +33,39 @@ cd ~/catkin_ws/src
 git clone --recursive https://github.com/CoppeliaRobotics/simExtROSInterface.git sim_ros_interface
 cd ~/catkin_ws && catkin build
 ```
+
+### Publish topics for UCB setting
+* Open the sim and insert the following lines in the "proper" position of the child script.
+* At the beginning,
+```bash
+function set_position_joint_callback(msg)
+    --if (msg.position[1] ~= nil) then
+        
+        sim.setJointPosition(RJ1,msg.position[1])
+        sim.setJointPosition(RJ2,msg.position[2])
+        sim.setJointPosition(RJ3,msg.position[3])
+        sim.setJointPosition(RJ4,msg.position[4])
+        sim.setJointPosition(RJ5,msg.position[5])
+        sim.setJointPosition(LJ1,msg.position[6])
+        sim.setJointPosition(LJ2,msg.position[7])
+        sim.setJointPosition(LJ3,msg.position[8])
+        sim.setJointPosition(LJ4,msg.position[9])
+        sim.setJointPosition(LJ5,msg.position[10])
+        sim.setJointPosition(CJ1,msg.position[11])
+        sim.setJointPosition(CJ2,msg.position[12])
+        sim.setJointPosition(CJ3,msg.position[13])
+        sim.setJointPosition(CJ4,msg.position[14])
+        sim.setJointPosition(CJ5,msg.position[15])
+    --end
+end
+```
+
+* At "sim_call_type==sim.syscb_init",
+```
+subJoints = simROS.subscribe('/dvrk/setup_joint/state_joint_desired', 'sensor_msgs/JointState', 'set_position_joint_callback')
+```
+
+* At "sim_call_type==sim.syscb_cleanup"
+```
+simROS.shutdownSubscriber (subJoints)
+````
