@@ -34,7 +34,7 @@ git clone --recursive https://github.com/CoppeliaRobotics/simExtROSInterface.git
 cd ~/catkin_ws && catkin build
 ```
 
-### Publish topics for UCB setting
+### Publish topics for setup joint
 * Open the sim and insert the following lines in the "proper" position of the child script.
 * At the beginning,
 ```bash
