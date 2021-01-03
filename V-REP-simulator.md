@@ -55,7 +55,6 @@ function set_position_joint_callback(msg)
         sim.setJointPosition(CJ2,msg.position[12])
         sim.setJointPosition(CJ3,msg.position[13])
         sim.setJointPosition(CJ4,msg.position[14])
-        sim.setJointPosition(CJ5,msg.position[15])
     --end
 end
 ```
