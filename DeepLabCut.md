@@ -1,7 +1,8 @@
 [Official webpage](https://github.com/DeepLabCut/DeepLabCut)
 
 # Install Python 3.6/3.7 in Ubuntu 20.04
-DeepLabCut requires Tensorflow<1.13.1, which only works in Python 3.7.
+DeepLabCut requires Tensorflow<1.13.1, which only works in Python 3.7
+
 To install Python 3.7 in Ubuntu 20.04,
 
 ```
