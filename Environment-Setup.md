@@ -3,6 +3,13 @@
 sudo ubuntu-drivers autoinstall
 ```
 
+# Install Python 3.6/3.7 in Ubuntu 20.04
+```
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt-get update
+sudo apt-get install python3.7
+```
+
 # Virtual Env
 In Ubuntu <20.04
 ```bash
@@ -16,7 +23,13 @@ In Ubuntu 20.04 (Focal Fossa),
 ```
 sudo apt install python3-virtualenv
 ```
-If you want to install both python2 and python3 in virtualenv, there's a trick.
+
+If you want to install in Python 3.7,
+```
+virtualenv --system-site-packages -p python3.7 ~/venv
+```
+
+If you want to install both Python2 and Python3 in virtualenv, there's a trick.
 ```
 virtualenv venv --python=python
 virtualenv venv --python=python3
