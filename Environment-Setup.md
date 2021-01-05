@@ -3,13 +3,6 @@
 sudo ubuntu-drivers autoinstall
 ```
 
-# Install Python 3.6/3.7 in Ubuntu 20.04
-```
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt-get update
-sudo apt-get install python3.7
-```
-
 # Virtual Env
 In Ubuntu <20.04
 ```bash
