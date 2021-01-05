@@ -15,3 +15,8 @@ sudo apt-get install python3.7
 ```
 virtualenv --system-site-packages -p python3.7 ~/venv
 ```
+
+# Install DeepLabCut
+```
+pip install deeplabcut
+```
