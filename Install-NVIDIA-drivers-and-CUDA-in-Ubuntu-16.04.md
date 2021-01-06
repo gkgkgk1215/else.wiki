@@ -65,7 +65,7 @@ nvidia-smi
 ### CUDA install
 
 * Select CUDA Version that fits your graphics driver and download it.
-* For the SRI desktop, Cuda 11.1 is compatible.
+* For the SRI desktop, Cuda 11.0 is compatible.
 
  https://developer.nvidia.com/cuda-90-download-archive
 
