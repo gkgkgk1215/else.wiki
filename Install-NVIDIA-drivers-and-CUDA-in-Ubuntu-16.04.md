@@ -47,6 +47,7 @@ sudo service lightdm stop
 ```
 
 * Install the appropriate driver
+* For the SRI desktop, Nvidia-455 is compatible.
 
 ```bash
 sudo add-apt-repository ppa:graphics-drivers/ppa
@@ -64,6 +65,8 @@ nvidia-smi
 ### CUDA install
 
 * Select CUDA Version that fits your graphics driver and download it.
+* For the SRI desktop, Cuda 11.1 is compatible.
+
  https://developer.nvidia.com/cuda-90-download-archive
 
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
