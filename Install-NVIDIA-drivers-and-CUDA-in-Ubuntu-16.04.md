@@ -134,7 +134,8 @@ pip uninstall pillow
 pip install pillow==6.1
 ```
 
-### cuDNN Install
+### cuDNN Install (Find version that matches with the installed CUDA)
+* cuDNN 8.0.4 is compatible at the SRI desktop
 
 https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html
 
