@@ -47,7 +47,7 @@ sudo service lightdm stop
 ```
 
 * Install the appropriate driver
-* For the SRI desktop, Nvidia-455 is compatible.
+* For the SRI desktop, nvidia-455 is compatible.
 
 ```bash
 sudo add-apt-repository ppa:graphics-drivers/ppa
