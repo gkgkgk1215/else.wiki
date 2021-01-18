@@ -2,6 +2,9 @@
 ```
 sudo ubuntu-drivers autoinstall
 ```
+# Anaconda Install
+Download shell script in the official [webpage](https://www.anaconda.com/products/individual)
+
 
 # Virtual Env
 In Ubuntu <20.04
