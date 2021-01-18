@@ -4,7 +4,13 @@ sudo ubuntu-drivers autoinstall
 ```
 # Anaconda Install
 Download shell script in the official [webpage](https://www.anaconda.com/products/individual)
-
+```bash
+cd ~/Downloads
+chmod +x Anaconda3-2020.11-Linux-x86_64.sh
+mv Anaconda3-2020.11-Linux-x86_64.sh ~/
+cd ~/
+./Anaconda3-2020.11-Linux-x86_64.sh
+```
 
 # Virtual Env
 In Ubuntu <20.04
