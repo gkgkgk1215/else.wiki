@@ -11,6 +11,11 @@ mv Anaconda3-2020.11-Linux-x86_64.sh ~/
 cd ~/
 ./Anaconda3-2020.11-Linux-x86_64.sh
 ```
+Create conda environment
+```
+conda create -n hwangmh python=3.8
+```
+
 
 # Virtual Env
 In Ubuntu <20.04
