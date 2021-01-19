@@ -15,7 +15,11 @@ Create conda environment
 ```
 conda create -n hwangmh python=3.8
 ```
-
+Copy libraries for ROS (dVRK)
+```
+cd /lib/python3/dist-packages/
+cp sip* rospkg* catkin_pkg*  ~/anaconda3/envs/hwangmh/lib/python3.7/site-packages/ -rf
+```
 
 # Virtual Env
 In Ubuntu <20.04
