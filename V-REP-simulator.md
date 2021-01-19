@@ -14,6 +14,7 @@ cd dvrk-vrep
 mv V-REP_models/ dvrk_models/ && mv dvrk_models/ ~/VREP/models/
 mv V-REP_scenes/ dvrk_scenes/ && mv dvrk_scenes/ ~/VREP/scenes/
 ```
+dvrk_scene for UCB setting can be downloaded [here](https://drive.google.com/file/d/19iwkXge-UrOgV5BAP3RjW0z6S0kZ1Jga/view?usp=sharing)
 
 ### Install libPlugin
 ```bash
