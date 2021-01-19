@@ -2,6 +2,8 @@
 
 [GitHub](https://github.com/DeepLabCut/DeepLabCut)
 
+DeepLabCut is compatible with Python 3.7 !!
+
 1. Install Anaconda, NVIDIA driver, CUDA
 2. clone repo
 ```bash
