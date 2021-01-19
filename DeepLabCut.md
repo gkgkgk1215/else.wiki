@@ -2,5 +2,11 @@
 
 [GitHub](https://github.com/DeepLabCut/DeepLabCut)
 
-1. Install Anaconda
-2. ...
+1. Install Anaconda, NVIDIA driver, CUDA
+2. git clone https://github.com/DeepLabCut/DeepLabCut.git
+3. create conda environments
+```bash
+conda env create -f DLC-CPU.yaml
+or
+conda env create -f DLC-GPU.yaml
+```
