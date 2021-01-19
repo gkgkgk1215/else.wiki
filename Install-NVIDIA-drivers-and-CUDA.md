@@ -69,9 +69,9 @@ nvidia-smi
 ### CUDA install
 
 * Select CUDA Version that fits your graphics driver and download it.
-* For the SRI desktop, Cuda 11.0 is compatible.
+* For both the SRI desktop and laptop, Cuda 11.0 is compatible.
 
- https://developer.nvidia.com/cuda-90-download-archive
+https://developer.nvidia.com/cuda-11.0-download-archive
 
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
 
