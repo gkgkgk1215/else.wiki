@@ -3,7 +3,10 @@
 [GitHub](https://github.com/DeepLabCut/DeepLabCut)
 
 1. Install Anaconda, NVIDIA driver, CUDA
-2. git clone https://github.com/DeepLabCut/DeepLabCut.git
+2. clone repo
+```bash
+git clone https://github.com/DeepLabCut/DeepLabCut.git
+```
 3. create conda environments
 ```bash
 cd ~/pycharmprojects/DeepLabCut/codna-environments/
