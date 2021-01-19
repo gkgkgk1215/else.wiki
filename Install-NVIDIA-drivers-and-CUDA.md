@@ -52,7 +52,7 @@ sudo service lightdm stop
 ```bash
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
-sudo apt-get install nvidia-367
+sudo apt-get install nvidia-driver-367
 ```
 
 * Reboot system and check the installed driver after rebooting.
