@@ -6,6 +6,7 @@
 2. git clone https://github.com/DeepLabCut/DeepLabCut.git
 3. create conda environments
 ```bash
+cd ~/pycharmprojects/DeepLabCut/codna-environments/
 conda env create -f DLC-CPU.yaml
 or
 conda env create -f DLC-GPU.yaml
