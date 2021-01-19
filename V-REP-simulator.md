@@ -14,8 +14,7 @@ cd dvrk-vrep
 mv V-REP_models/ dvrk_models/ && mv dvrk_models/ ~/VREP/models/
 mv V-REP_scenes/ dvrk_scenes/ && mv dvrk_scenes/ ~/VREP/scenes/
 ```
-dvrk_scene for UCB setting can be downloaded [here](https://drive.google.com/file/d/19iwkXge-UrOgV5BAP3RjW0z6S0kZ1Jga/view?usp=sharing)
-or [here](https://drive.google.com/file/d/1TKd2gHHvR-JPklo_96kI_yD3L1PJ0UIw/view?usp=sharing) for white background
+dvrk_scene for UCB setting can be downloaded [here](https://drive.google.com/file/d/19iwkXge-UrOgV5BAP3RjW0z6S0kZ1Jga/view?usp=sharing)(with background) or [here](https://drive.google.com/file/d/1TKd2gHHvR-JPklo_96kI_yD3L1PJ0UIw/view?usp=sharing) (with white background)
 
 ### Install libPlugin
 ```bash
