@@ -46,13 +46,17 @@ sudo reboot
 sudo service lightdm stop
 ```
 
-* Install the appropriate driver
+* Install the appropriate driver. To check the recommended drivers,
+```bash
+sudo ubuntu-drivers devices
+```
+
 * For the SRI desktop, nvidia-455 is compatible.
 
 ```bash
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
-sudo apt-get install nvidia-driver-367
+sudo apt-get install nvidia-driver-460 (for my laptop)
 ```
 
 * Reboot system and check the installed driver after rebooting.
