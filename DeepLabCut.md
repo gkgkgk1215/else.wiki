@@ -18,4 +18,4 @@ conda env create -f DLC-GPU.yaml
 ```bash
 import deeplabcut
 deeplabcut.launch_dlc()
-```bash
+```
