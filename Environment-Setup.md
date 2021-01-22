@@ -11,7 +11,7 @@ mv Anaconda3-2020.11-Linux-x86_64.sh ~/
 cd ~/
 ./Anaconda3-2020.11-Linux-x86_64.sh
 ```
-Create conda environment
+Create conda environment (Don't run this line if you want to install DeepLabCut since it create another env.)
 ```
 conda create -n hwangmh python=3.7
 ```
