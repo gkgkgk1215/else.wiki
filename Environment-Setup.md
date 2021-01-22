@@ -13,7 +13,7 @@ cd ~/
 ```
 Create conda environment
 ```
-conda create -n hwangmh python=3.8
+conda create -n hwangmh python=3.7
 ```
 Copy libraries for ROS (dVRK)
 ```
