@@ -113,6 +113,10 @@ Install [GNOME Shell Extensions](https://extensions.gnome.org/extension/1485/wor
 
 # Video player codec install
 Install [codec](https://linuxhint.com/install_multimedia_codecs_ubuntu/)
+```bash
+sudo apt-get update
+sudo apt install ubuntu-restricted-extras
+```
 
 # Else
 * MATLAB
