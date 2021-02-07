@@ -143,6 +143,13 @@ pip install pillow==6.1
 
 https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html
 
+### Bug report
+* If you are using RTX graphics driver, possibly you encounter "CUDNN_STATUS_INTERNAL_ERROR" or cudnn initialize error.
+Putting the following in the .bash file would resolve the problem.
+
+```bash
+export TF_FORCE_GPU_ALLOW_GROWTH=true
+```
 
 ### Reference
 
