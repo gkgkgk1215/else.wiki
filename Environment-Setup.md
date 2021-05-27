@@ -120,3 +120,8 @@ sudo apt install ubuntu-restricted-extras
 
 # Else
 * MATLAB
+
+# Install ros_numpy module
+```bash
+conda install -c robostack ros-noetic-ros-numpy
+```
