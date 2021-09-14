@@ -7,7 +7,7 @@
 
 ### Install Touch Device Driver
 * Please read "Installation+Instructions"
-* Faster way:
+* Faster way: Extract the downloaded files in the home folder
 ```bash
 sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/bin/* /usr/bin
 sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/usr/lib/* /usr/lib
