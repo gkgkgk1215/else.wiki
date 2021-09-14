@@ -65,4 +65,10 @@ sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 
 
 ### Install Openhaptics
+* Simply, run install script
+```bash
+sudo ~/openhaptics_3.4-0-developer-edition-amd64/install
+```
+
+* Reboot the computer before running the device
 
