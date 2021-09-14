@@ -15,6 +15,7 @@ sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/usr/lib/* /usr/lib
 
 * Install QT and create a directory to configure:
 ```bash
+sudo apt-get update
 sudo apt-get install qt5-default
 sudo mkdir /usr/share/3DSystems/config -p
 ```
