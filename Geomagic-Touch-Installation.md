@@ -8,12 +8,16 @@
 ### Touch Device Driver
 * Please read "Installation+Instructions"
 * Faster way:
-`sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/bin/* /usr/bin`
-`sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/usr/lib/* /usr/lib`
+```bash
+sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/bin/* /usr/bin
+sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/usr/lib/* /usr/lib
+```
 
 * Install QT and create a directory to configure:
-`sudo apt-get install qt5-default`
-`sudo mkdir /usr/share/3DSystems/config -p`
+```bash
+sudo apt-get install qt5-default
+sudo mkdir /usr/share/3DSystems/config -p
+```
 
 * Add the following line to the end of ".bash":
 `export GTDD_HOME=/usr/share/3DSystems`
