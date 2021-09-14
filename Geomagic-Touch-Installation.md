@@ -1,9 +1,17 @@
-# Linux
-* [Ubuntu 18.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
+# Linux Version
+* [Ubuntu 18.04.5 LTS (Bionic Beaver)](https://releases.ubuntu.com/18.04.5/)
 
-# Touch Device Driver (Openhaptics)
+# Download SW
 * [Software from official website](https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US)
 * [My Dropbox](https://www.dropbox.com/sh/je9ijq1ujvkwi0i/AAC4V3TF5oo6Ghe4sEUBFdT_a?dl=0)
+
+### Touch Device Driver
+
+
+### Openhaptics
+
+
+
 
 # ROS
 * [ROS Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
