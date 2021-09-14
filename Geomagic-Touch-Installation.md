@@ -27,7 +27,7 @@ export GTDD_HOME=/usr/share/3DSystems
 
 * Check the environmental variable:
 ```bash
-source ~/.bashrc & echo $GTDD_HOME
+source ~/.bashrc && echo $GTDD_HOME
 ```
 
 * Logout and login again for the environmental variable to take effect use the command:
