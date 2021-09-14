@@ -1,12 +1,37 @@
 # Linux Version
 * [Ubuntu 18.04.5 LTS (Bionic Beaver)](https://releases.ubuntu.com/18.04.5/)
 
-# Download SW
+# Download Drivers
 * [Software from official website](https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US)
 * [My Dropbox](https://www.dropbox.com/sh/je9ijq1ujvkwi0i/AAC4V3TF5oo6Ghe4sEUBFdT_a?dl=0)
 
 ### Touch Device Driver
+* Please read "Installation+Instructions"
+* Faster way:
+`sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/bin/* /usr/bin`
+`sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/usr/lib/* /usr/lib`
 
+* Install QT and create a directory to configure:
+`sudo apt-get install qt5-default`
+`sudo mkdir /usr/share/3DSystems/config -p`
+
+* Add the following line to the end of ".bash":
+`export GTDD_HOME=/usr/share/3DSystems`
+
+* Check the environmental variable:
+`source ~/.bashrc & echo $GTDD_HOME`
+
+* Logout and login again for the environmental variable to take effect use the command:
+`gnome-session-quit`
+
+* Set permission so the folder is accessible to all users.
+`sudo chmod 777 /usr/share/3DSystems/config`
+
+* Connect the Haptic Device. Use this script to find out which port has been assigned to the device:
+`bash ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/ListUSBHapticDevice`
+
+* Set permission to the port
+`sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 
 ### Openhaptics
 
