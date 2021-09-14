@@ -20,22 +20,35 @@ sudo mkdir /usr/share/3DSystems/config -p
 ```
 
 * Add the following line to the end of ".bash":
-`export GTDD_HOME=/usr/share/3DSystems`
+```bash
+export GTDD_HOME=/usr/share/3DSystems
+```
 
 * Check the environmental variable:
-`source ~/.bashrc & echo $GTDD_HOME`
+```bash
+source ~/.bashrc & echo $GTDD_HOME
+```
 
 * Logout and login again for the environmental variable to take effect use the command:
-`gnome-session-quit`
+```bash
+gnome-session-quit
+```
 
 * Set permission so the folder is accessible to all users.
-`sudo chmod 777 /usr/share/3DSystems/config`
+```bash
+sudo chmod 777 /usr/share/3DSystems/config
+```
 
 * Connect the Haptic Device. Use this script to find out which port has been assigned to the device:
-`bash ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/ListUSBHapticDevice`
+```bash
+bash ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/ListUSBHapticDevice
+```
 
 * Set permission to the port
-`sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
+```bash
+sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
+```
+
 
 ### Openhaptics
 
