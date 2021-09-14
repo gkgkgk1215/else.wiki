@@ -1,6 +1,9 @@
 # Linux
-* [Ubuntu 20.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
-* Change update setting (Ubuntu 20.04 download and install software automatically
+* [Ubuntu 18.04 LTS (Focal Fossa)](http://releases.ubuntu.com/20.04/)
+
+# Touch Device Driver (Openhaptics)
+* [Software from official website](https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US)
+* [My Dropbox](https://www.dropbox.com/sh/je9ijq1ujvkwi0i/AAC4V3TF5oo6Ghe4sEUBFdT_a?dl=0)
 
 # ROS
 * [ROS Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
