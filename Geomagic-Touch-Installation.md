@@ -53,12 +53,12 @@ sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 
 * Configure Touch Devices
 ```bash
-bash /usr/bin/Touch_Setup
+/usr/bin/Touch_Setup
 ```
 
 * Calibrate Touch Devices
 ```bash
-bash /usr/bin/Touch_Diagnosis
+/usr/bin/Touch_Diagnosis
 ```
 
 * Disclaimer: Every time user disconnects and re connects the USB device or the system to which the device is connected goes into hibernation or sleep mode, the user needs to set read/write/execute (Chmod 777) permissions to the COM port.
