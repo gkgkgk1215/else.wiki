@@ -1,5 +1,6 @@
 # Graphics Driver (confirmed in Ubuntu 20.04)
 ```
+sudo apt-get update
 sudo ubuntu-drivers autoinstall
 ```
 # Anaconda Install
