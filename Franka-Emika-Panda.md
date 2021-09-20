@@ -78,12 +78,18 @@ source devel/setup.sh
 ```
 
 * Test the ROS driver:
-Visualization package:
+
+[Visualization package]
 ```bash
 roslaunch franka_visualization franka_visualization.launch robot_ip:=172.16.0.2 load_gripper:=true
 ```
 
+[Cartesian impedance package]
+```bash
+roslaunch franka_example_controllers cartesian_impedance_example_controller.launch robot_ip:=172.16.0.2 load_gripper:=true
+```
+
+[Control package]
 ```bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.2 load_gripper:=true
-roslaunch franka_example_controllers joint_impedance_example_controller.launch robot_ip:=172.16.0.2 load_gripper:=true
 ```
