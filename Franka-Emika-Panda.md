@@ -27,6 +27,12 @@ git clone --recursive https://github.com/frankaemika/libfranka
 cd libfranka
 ```
 
+* Remove the enforced "Real-time" option from "robot.h"
+```bash
+gedit ~/libfranka/include/franka/robot.h
+```
+(Line 67) Modify from "RealtimeConfig::kEnforce" to "RealtimeConfig::kIgnore"
+
 * Build
 ```bash
 mkdir build
@@ -34,12 +40,6 @@ cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..
 cmake --build . -j4
 ```
-
-* Remove the enforced "Real-time" option from "robot.h"
-```bash
-gedit ~/libfranka/include/franka/robot.h
-```
-(Line 67) Modify from "RealtimeConfig::kEnforce" to "RealtimeConfig::kIgnore"
 
 * Test the set-up:
 ```bash
@@ -64,18 +64,18 @@ catkin_init_workspace src
 git clone --recursive https://github.com/frankaemika/franka_ros src/franka_ros
 ```
 
+* Remove the enforced "Real-time" option from "franka_control_node.yaml"
+```bash
+gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_control_node.yaml
+```
+"realtime_config: enforce" -> "realtime_config: ignore"
+
 * Build the Catkin src:
 ```bash
 rosdep install --from-paths src --ignore-src --rosdistro kinetic -y --skip-keys libfranka
 catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka/build
 source devel/setup.sh
 ```
-
-* Remove the enforced "Real-time" option from "franka_control_node.yaml"
-```bash
-gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_control_node.yaml
-```
-"realtime_config: enforce" -> "realtime_config: ignore"
 
 * Test the ROS driver:
 Visualization package:
