@@ -89,7 +89,31 @@ roslaunch franka_visualization franka_visualization.launch robot_ip:=172.16.0.2 
 roslaunch franka_example_controllers cartesian_impedance_example_controller.launch robot_ip:=172.16.0.2 load_gripper:=true
 ```
 
-[Control package]
+* Control package:
 ```bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.2 load_gripper:=true
+gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_control_node.yaml
 ```
+
+* Combined-control package (for multiple Pandas):
+```bash
+roslaunch franka_control franka_combined_control.launch robot_ip:=172.16.0.2 load_gripper:=true
+gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_combined_control_node.yaml
+```
+
+# Trouble shooting
+## Initial IP address setting
+* Directly connect to the LAN port of the Robot Arm (not the controller)
+
+## Running a libfranka executable fails with “Connection timeout”
+[Official Documentation](https://frankaemika.github.io/docs/troubleshooting.html#running-a-libfranka-executable-fails-with-connection-timeout)
+
+## communication_constraints_violation
+Discontinuities can occur if your code commands actual jumps to the robot, but also because of network packet losses.
+Please check the bullet points in the [Official Documentation](https://frankaemika.github.io/docs/troubleshooting.html#motion-stopped-due-to-discontinuities-or-communication-constraints-violation)
+
+*In my case, the low speed (100 Mbps) of the switching LAN hub caused the issue. I changed the device to the better one which is capable of 1000 Mbps.
+
+## FCI feature registration
+None of the libfranka examples is working (with "connection-timeout"), we must check the "Frank Control Interface (FCI)" is properly installed. It can be checked in the "https://172.16.0.2/desk/"-setting-system.
+
