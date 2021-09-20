@@ -71,6 +71,12 @@ catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka/build
 source devel/setup.sh
 ```
 
+* Remove the enforced "Real-time" option from "franka_control_node.yaml"
+```bash
+gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_control_node.yaml
+```
+"realtime_config: enforce" -> "realtime_config: ignore"
+
 * Test the ROS driver:
 Visualization package:
 ```bash
