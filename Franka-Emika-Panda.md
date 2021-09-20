@@ -70,3 +70,14 @@ rosdep install --from-paths src --ignore-src --rosdistro kinetic -y --skip-keys 
 catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka/build
 source devel/setup.sh
 ```
+
+* Test the ROS driver:
+Visualization package:
+```bash
+roslaunch franka_visualization franka_visualization.launch robot_ip:=172.16.0.2 load_gripper:=true
+```
+
+```bash
+roslaunch franka_control franka_control.launch robot_ip:=172.16.0.2 load_gripper:=true
+roslaunch franka_example_controllers joint_impedance_example_controller.launch robot_ip:=172.16.0.2 load_gripper:=true
+```
