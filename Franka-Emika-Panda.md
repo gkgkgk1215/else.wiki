@@ -1,11 +1,56 @@
+* The purpose of this documentation is to set up the Franka Emika Panda as quick as possible with the required bash commands.
+
+* For more details, please visit the following official documentations:
 * Official website: [website](https://frankaemika.github.io/)
 * Official documents: [documents](https://frankaemika.github.io/docs/index.html)
 
+# IP address setting
+- Both arms: 172.16.0.2 and 172.16.0.3
+- Workstation: 172.16.0.1
+- (common) NetMask: 255.255.255.0 (or 24)
+
 # Install libfranka
+* Remove the previous lib.
+```bash
+sudo apt remove "*libfranka*"
 ```
-sudo apt-get update
-sudo ubuntu-drivers autoinstall
+
+* Install the dependencies.
+```bash
+sudo apt install build-essential cmake git libpoco-dev libeigen3-dev
 ```
+
+* Download the source code.
+```bash
+cd ~
+git clone --recursive https://github.com/frankaemika/libfranka
+cd libfranka
+```
+
+* Build
+```bash
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+cmake --build . -j4
+```
+
+* Remove the enforced "Real-time option" from "robot.h"
+```bash
+gedit ~/libfranka/include/franka/robot.h
+```
+Line 67: Modify the options, from "RealtimeConfig::kEnforce" -> "RealtimeConfig::kIgnore"
+
+* Test:
+```bash
+~/libfranka/build/examples/echo_robot_state 172.16.0.2
+~/libfranka/build/examples/echo_robot_state 172.16.0.3
+~/libfranka/build/examples/communication_test 172.16.0.2
+~/libfranka/build/examples/communication_test 172.16.0.3
+~/libfranka/build/examples/cartesian_impedance_control 172.16.0.2
+~/libfranka/build/examples/cartesian_impedance_control 172.16.0.3
+
+
 # Install ROS driver
 Download shell script in the official [webpage](https://www.anaconda.com/products/individual)
 ```bash
