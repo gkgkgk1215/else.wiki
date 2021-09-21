@@ -19,7 +19,7 @@ conda create -n hwangmh python=3.7
 Copy libraries for ROS (dVRK)
 ```
 cd /lib/python3/dist-packages/
-cp sip* rospkg* catkin_pkg* pypars*  ~/anaconda3/envs/hwangmh/lib/python3.7/site-packages/ -rf
+cp sip* rospkg* catkin_pkg* pypars* yaml* ~/anaconda3/envs/hwangmh/lib/python3.7/site-packages/ -rf
 ```
 
 # Virtual Env
