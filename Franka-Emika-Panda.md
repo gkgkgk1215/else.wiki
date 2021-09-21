@@ -134,6 +134,7 @@ sudo apt-get remove ros-noetic-panda-moveit-config -y
 cd ~/catkin_ws/src && git clone https://github.com/ros-planning/panda_moveit_config.git
 cd ~/catkin_ws && catkin_make
 sudo apt-get install ros-noetic-moveit-simple-controller-manager
+sudo apt-get install ros-noetic-joint-trajectory-controller
 ```
 
 
