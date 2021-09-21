@@ -127,9 +127,13 @@ Then,
 roslaunch franka_control franka_combined_control.launch
 ```
 
-* Combined-control package (for multiple Pandas):
+# Install Moveit
+* Delete the existing ROS package and install from source
 ```bash
-roslaunch 
+sudo apt-get remove ros-noetic-panda-moveit-config -y
+cd ~/catkin_ws/src && git clone https://github.com/ros-planning/panda_moveit_config.git
+cd ~/catkin_ws && catkin_make
+```
 
 
 # Trouble shooting
