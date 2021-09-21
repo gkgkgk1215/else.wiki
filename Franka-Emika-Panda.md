@@ -101,6 +101,23 @@ roslaunch franka_control franka_combined_control.launch robot_ip:=172.16.0.2 loa
 gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_combined_control_node.yaml
 ```
 
+* To implement dual-arm operation, we need to modify the real-time priority:
+```bash
+sudo gedit /etc/security/limits.conf
+```
+Add the followings at the end of the file:
+```bash
+*     soft    rtprio        99
+*     hard    rtprio        99
+```
+Then, check the priority after reboot the computer:
+```bash
+ulimit -a
+```
+
+Otherwise, the following function gives an error: "franka::setCurrentThreadToHighestSchedulerPriority()" 
+
+
 # Trouble shooting
 ## Initial IP address setting
 * Directly connect to the LAN port of the Robot Arm (not the controller)
