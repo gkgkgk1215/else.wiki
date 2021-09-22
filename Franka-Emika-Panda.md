@@ -61,7 +61,7 @@ catkin_init_workspace src
 
 * Clone the repo from GitHub:
 ```bash
-git clone --recursive https://github.com/frankaemika/franka_ros src/franka_ros
+git clone --recursive https://github.com/frankaemika/franka_ros
 ```
 
 * Remove the enforced "Real-time" option from "franka_control_node.yaml"
