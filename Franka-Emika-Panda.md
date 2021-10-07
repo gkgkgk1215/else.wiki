@@ -133,7 +133,7 @@ roslaunch franka_control franka_combined_control.launch
 sudo apt-get remove ros-noetic-panda-moveit-config -y
 cd ~/catkin_ws/src && git clone https://github.com/ros-planning/panda_moveit_config.git
 cd ~/catkin_ws && catkin_make
-sudo apt-get install ros-noetic-moveit-simple-controller-manager ros-noetic-joint-trajectory-controller ros-noetic-moveit-ros-visualization ros-noetic-moveit-visual-tools
+sudo apt-get install ros-noetic-moveit-simple-controller-manager ros-noetic-joint-trajectory-controller ros-noetic-moveit-ros-visualization ros-noetic-moveit-visual-tools ros-noetic-moveit-commander
 ```
 
 
