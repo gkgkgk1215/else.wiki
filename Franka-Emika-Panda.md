@@ -135,6 +135,7 @@ cd ~/catkin_ws/src && git clone https://github.com/ros-planning/panda_moveit_con
 cd ~/catkin_ws && catkin_make
 sudo apt-get install ros-noetic-moveit-simple-controller-manager ros-noetic-joint-trajectory-controller ros-noetic-moveit-ros-visualization ros-noetic-moveit-visual-tools ros-noetic-moveit-commander
 ```
+Test with this launch file:  ```roslaunch panda_moveit_config panda_control_moveit_rviz.launch```
 
 
 # Trouble shooting
