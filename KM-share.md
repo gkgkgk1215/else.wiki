@@ -8,7 +8,7 @@ Download [Windows version](https://github.com/debauchee/barrier/releases) and [U
 Install is super-easy as usual.
 To start up automatically, you might need:
 ```bash
-Ctrl+R
+Windows Key+R
 shell:startup
 Add .bat file, which includes "cd \Program Files\Barrier\ && barrierc -f --no-tray --debug INFO --name minho_linux [192.168.0.10]:24800"
 ```
