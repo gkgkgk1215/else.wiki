@@ -11,6 +11,10 @@ or
 sudo apt-get update
 sudo ubuntu-drivers autoinstall
 ```
+
+# ROS
+Install instructions [here](http://wiki.ros.org/noetic/Installation/Ubuntu)
+
 # Anaconda Install
 Download shell script in the official [webpage](https://www.anaconda.com/products/individual)
 ```bash
@@ -30,7 +34,19 @@ cd /lib/python3/dist-packages/
 cp sip* rospkg* catkin_pkg* pypars* yaml* ~/anaconda3/envs/hwangmh/lib/python3.7/site-packages/ -rf
 ```
 
-# Virtual Env
+# PyCharm
+* The easiest way to install is,
+```bash
+sudo add-apt-repository ppa:mystic-mirage/pycharm
+sudo apt-get update
+sudo apt-get install pycharm-community
+```
+or official way to install is,
+```
+sudo snap install pycharm-community --classic
+```
+
+# Virtual Env (Deprecated)
 In Ubuntu <20.04
 ```bash
 sudo apt-get install python-pip
@@ -76,17 +92,6 @@ cd /venv/lib/python3.8/site-packages/cv2
 rm qt -rf
 ```
 
-# PyCharm
-* The easiest way to install is,
-```bash
-sudo add-apt-repository ppa:mystic-mirage/pycharm
-sudo apt-get update
-sudo apt-get install pycharm-community
-```
-or official way to install is,
-```
-sudo snap install pycharm-community --classic
-```
 # Install pip for python2
 ```bash
 sudo apt update
