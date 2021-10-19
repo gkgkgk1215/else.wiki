@@ -14,6 +14,14 @@ Add .bat file, which includes "cd \Program Files\Barrier\ && barrierc -f --no-tr
 ```
 
 ## Install on Ubuntu
+
+Using the snap tool
+```bash
+sudo snap install barrier
+```
+
+or
+
 Extract the downloaded tar.xz file and move it to the home folder
 ```bash
 mv ~/Downloads/barrier-2.3.2 ~ && cd ~/barrier-2.3.2 
