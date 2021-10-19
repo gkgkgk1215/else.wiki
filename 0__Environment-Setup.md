@@ -1,4 +1,12 @@
 # Graphics Driver (confirmed in Ubuntu 20.04)
+Check the recommended drivers
+```
+ubuntu-drivers devices
+sudo apt-get install nvidia-driver-470
+```
+
+or
+
 ```
 sudo apt-get update
 sudo ubuntu-drivers autoinstall
