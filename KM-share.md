@@ -17,7 +17,7 @@ Add .bat file, which includes "cd \Program Files\Barrier\ && barrierc -f --no-tr
 
 Using the snap tool
 ```bash
-sudo snap install barrier
+sudo apt install barrier
 ```
 
 or
