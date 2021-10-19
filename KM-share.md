@@ -16,7 +16,7 @@ Add .bat file, which includes "cd \Program Files\Barrier\ && barrierc -f --no-tr
 ## Install on Ubuntu
 Extract the downloaded tar.xz file and move it to the home folder
 ```bash
-mv ~/Downloads/barrier_2.3.2 ~ -r && cd ~/barrier_2.3.2 
+mv ~/Downloads/barrier-2.3.2 ~ && cd ~/barrier-2.3.2 
 ./clean_build.sh
 cd build && sudo make install  # They installs to /usr/local/
 ```
