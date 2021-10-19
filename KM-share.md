@@ -15,9 +15,15 @@ Add .bat file, which includes "cd \Program Files\Barrier\ && barrierc -f --no-tr
 
 ## Install on Ubuntu
 
-Using the snap tool
+For Ubuntu 20.04,
 ```bash
 sudo apt install barrier
+```
+
+For Ubuntu 18.04,
+```bash
+sudo apt install snapd
+sudo snap install barrier
 ```
 
 or
