@@ -1,3 +1,8 @@
+# catkin build
+```
+sudo apt install python3-catkin-tools python3-osrf-pycommon
+```
+
 # Install Open3D
 * [Update Cmake](https://cmake.org/download/)
 
