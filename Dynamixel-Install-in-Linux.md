@@ -1,4 +1,4 @@
-### Dynamixel Wizard 2.0
+## Dynamixel Wizard 2.0
 
 [Official Webpage](https://emanual.robotis.com/docs/kr/software/dynamixel/dynamixel_wizard2/)
 
