@@ -16,4 +16,15 @@ sudo usermod -aG dialout <your_account_id>
 reboot
 ```
 
+### Dynamixel SDK
 
+Option1: Git command
+```bash
+cd ~
+git clone https://github.com/ROBOTIS-GIT/DynamixelSDK.git
+```
+
+Option2: Install ROS library (C++ library and Python module)
+```bash
+sudo apt-get install ros-[ROS Distribution]-dynamixel-sdk
+```
