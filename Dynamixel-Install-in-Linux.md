@@ -16,15 +16,24 @@ sudo usermod -aG dialout <your_account_id>
 reboot
 ```
 
-### Dynamixel SDK
+## Dynamixel SDK
 
-Option1: Git command
+Install ROS library (C++ library and Python module)
+```bash
+sudo apt-get install ros-[ROS Distribution]-dynamixel-sdk
+```
+
+Clone repo and test with examples
 ```bash
 cd ~
 git clone https://github.com/ROBOTIS-GIT/DynamixelSDK.git
+cd ~/DynamixelSDK/python/tests/protocol2_0/
+python3 ping.py
+python3 read_write.py
 ```
 
-Option2: Install ROS library (C++ library and Python module)
+You might need to install dependencies
 ```bash
-sudo apt-get install ros-[ROS Distribution]-dynamixel-sdk
+sudo apt install python3-pip
+pip install pyserial
 ```
