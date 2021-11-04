@@ -23,10 +23,16 @@ Install ROS library (C++ library and Python module)
 sudo apt-get install ros-[ROS Distribution]-dynamixel-sdk
 ```
 
-Clone repo and test with examples
+Clone repo and install Python modules for Dynamixel
 ```bash
 cd ~
 git clone https://github.com/ROBOTIS-GIT/DynamixelSDK.git
+cd ~/DynamixelSDK/python/
+python3 setup.py install   # super privilege might be required
+```
+
+Test with examples
+```bash
 cd ~/DynamixelSDK/python/tests/protocol2_0/
 python3 ping.py
 python3 read_write.py
