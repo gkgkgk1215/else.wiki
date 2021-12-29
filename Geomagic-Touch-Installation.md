@@ -81,6 +81,8 @@ sudo ~/openhaptics_3.4-0-developer-edition-amd64/install
 * Reboot the computer before running the device
 
 ### Install ncurses library (graphics library)
+This is required to run geomagic touch rospackage.
+
 ```bash
 sudo apt-get update
 sudo apt-get install libncurses5-dev libncursesw5-dev
