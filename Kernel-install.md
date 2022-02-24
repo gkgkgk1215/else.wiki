@@ -1,4 +1,4 @@
-``Tested in Ubuntu 20.04
+Tested in Ubuntu 20.04
 
 ```bash
 sudo add-apt-repository ppa:cappelikan/ppa
