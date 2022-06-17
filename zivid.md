@@ -1,7 +1,9 @@
-[OpenCL error]
-An error occurred: Error occurred during initialization: An OpenCL error occurred: Failed to get platforms
-Make sure the OpenCL driver is installed and working ('clinfo' needs to show at least one platform).
-For more help, visit the Zivid Knowledge Base at https://support.zivid.com.
+Download and install zivid software here:  https://www.zivid.com/download-software
+
+Set Zivid IP address: 172.28.60.5
+
+
+If an error occurred regarding OpenCL,
 
 ```bash
 sudo add-apt-repository ppa:intel-opencl/intel-opencl
@@ -11,7 +13,6 @@ sudo apt install clinfo
 ```
 
 https://marcokhan.tistory.com/250
-
 
 sudo apt-get install libtinfo5
 sudo apt-get install intel-opencl-icd
