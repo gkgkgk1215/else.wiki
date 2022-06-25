@@ -3,14 +3,16 @@
 sudo apt install python3-catkin-tools python3-osrf-pycommon
 ```
 
-
 # Install Open3D
-* Easiest way
+* Easiest way to install open3d
+```bash
+pip install open3d
+```
+
+* Easiest way to install cmake (not tested)
 ```bash
 sudo snap install cmake --classic
 ```
-
-
 
 * [Update Cmake](https://cmake.org/download/)
 
