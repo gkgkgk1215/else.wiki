@@ -3,7 +3,7 @@ Download and install zivid software here:  https://www.zivid.com/download-softwa
 Set Zivid IP address: 172.28.60.1 ~ (netmask: 255.255.255.0)
 
 
-If an error occurred regarding OpenCL,
+If an error occurred regarding OpenCL while launching Zivid Studio,
 
 ```bash
 sudo add-apt-repository ppa:intel-opencl/intel-opencl
