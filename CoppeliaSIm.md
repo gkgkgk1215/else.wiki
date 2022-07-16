@@ -1,3 +1,5 @@
+# Install CoppeliaSim
+
 Download the latest ver.
 https://www.coppeliarobotics.com/downloads
 
