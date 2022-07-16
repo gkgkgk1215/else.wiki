@@ -138,7 +138,7 @@ ps cax | grep PID
 sudo dpkg --configure -a
 ```
 
-#Bluetooth Mouse Lag
+# Bluetooth Mouse Lag
 
 ```bash
 sudo apt-get install blueman bluez-utils bluez bluetooth
