@@ -123,7 +123,7 @@ sudo apt install ubuntu-restricted-extras
 # Install ros_numpy module
 ```bash
 sudo apt-get install ros-noetic-numpy
-
+```
 
 # dpkg locked by another process
 
@@ -136,5 +136,4 @@ sudo rm /var/lib/dpkg/lock*
 lsof /var/lib/dpkg/lock
 ps cax | grep PID
 sudo dpkg --configure -a
-```
 ```
