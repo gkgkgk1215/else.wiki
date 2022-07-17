@@ -37,6 +37,9 @@ pip install pyzmq
 pip install cbor
 ```
 
+* Copy all files in the path /home/minho/CoppeliaSim_Edu_V4_3_0_Ubuntu20_04/zmqRemoteApi/clients/python to the project folder.
+
+
 
 # Install V-REP simulator
 * Download VREP "Edu" and extract: [Link](https://www.coppeliarobotics.com/downloads)
