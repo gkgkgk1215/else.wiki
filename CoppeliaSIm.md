@@ -30,8 +30,12 @@ allowOldEduRelease=7775
 
 https://forum.coppeliarobotics.com/viewtopic.php?f=9&t=9334
 
-
-
+# Remote API
+```bash
+conda activate miho
+pip install pyzmq
+pip install cbor
+```
 
 
 # Install V-REP simulator
