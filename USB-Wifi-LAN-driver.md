@@ -1,3 +1,5 @@
+(Ubuntu 20.04)
+
 Model: NX-AC1300 (from NEXI)
 
 
@@ -8,3 +10,7 @@ Install Guideline:
 
 
 https://github.com/fastoe/RTL8812BU
+
+
+
+For N100mini, the device is installed in Ubuntu 20.04 as a default setting.
