@@ -26,7 +26,21 @@ $ rosdep install --from-paths src --ignore-src -y
 $ catkin_make
 
 # activate the workspace (ie: source it)
+$ rospack profile
 $ source devel/setup.bash
 ```
-
  
+Launch UR5 visualizer
+```
+$ roslaunch ur_description view_ur5.launch
+
+```
+
+Simple Python script to write URDF file.
+```
+import rospy
+string = rospy.get_param('/robot_description') #should return 1
+file = open("ur5.urdf", "w")
+file.write(string)
+file.close()
+```
