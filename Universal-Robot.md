@@ -33,7 +33,6 @@ $ source devel/setup.bash
 Launch UR5 visualizer
 ```
 $ roslaunch ur_description view_ur5.launch
-
 ```
 
 Simple Python script to write URDF file.
