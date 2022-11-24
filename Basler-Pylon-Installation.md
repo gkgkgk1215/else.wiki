@@ -12,7 +12,7 @@ producers and a permission file for Basler USB cameras are installed
 automatically. For this to take effect, you need to log out and log in again to
 your Linux system as well as unplug and replug all USB cameras.
       
-
+Run pylon Viewer
 
 
 - Install python wrapper for pylon
