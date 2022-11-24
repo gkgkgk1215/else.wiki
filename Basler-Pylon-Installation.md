@@ -22,7 +22,9 @@ https://github.com/basler/pypylon
 conda activate minho
 sudo apt install python-dev
 pip install swig
-git clone https://github.com/basler/pypylon.git
-cd pypylon
-pip install .
+pip install pypylon
+# git clone https://github.com/basler/pypylon.git
+# cd pypylon
+# pip install .
+# git clone https://github.com/basler/pypylon-samples.git # for sample Python code
 ```
