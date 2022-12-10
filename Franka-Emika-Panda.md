@@ -72,7 +72,7 @@ gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_control_node.yaml
 
 * Build the Catkin src:
 ```bash
-rosdep install --from-paths src --ignore-src --rosdistro kinetic -y --skip-keys libfranka
+rosdep install --from-paths src --ignore-src --rosdistro noetic -y --skip-keys libfranka
 catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka/build
 source devel/setup.sh
 ```
