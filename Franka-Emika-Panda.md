@@ -132,6 +132,7 @@ Please make sure to modify the following files:
 ```bash
 gedit ~/catkin_ws/src/franka_ros/franka_example_controllers/launch/dual_arm_cartesian_impedance_example_controller.launch
 <arg name="robot_ips" default= "{panda_1/robot_ip: 172.16.0.2, panda_2/robot_ip: 172.16.0.3}"/>
+```
 
 Then,
 ```bash
