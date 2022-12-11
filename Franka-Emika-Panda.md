@@ -127,6 +127,22 @@ Then,
 roslaunch franka_control franka_combined_control.launch
 ```
 
+* dual_arm_cartesian_impedance_example_controller (for multiple Pandas):
+Please make sure to modify the following files:
+```bash
+gedit ~/catkin_ws/src/franka_ros/franka_example_controllers/launch/dual_arm_cartesian_impedance_example_controller.launch
+<arg name="robot_ips" default= "{panda_1/robot_ip: 172.16.0.2, panda_2/robot_ip: 172.16.0.3}"/>
+
+Then,
+```bash
+roslaunch franka_example_controllers dual_arm_cartesian_impedance_example_controller.launch rviz:=true rqt:=false
+```
+
+This example refers the following urdf:
+```bash
+gedit ~/catkin_ws/src/franka_ros/franka_description/robots/dual_panda/dual_panda_example.urdf.xacro
+```
+
 # Install Moveit
 * Delete the existing ROS package and install from source
 ```bash
