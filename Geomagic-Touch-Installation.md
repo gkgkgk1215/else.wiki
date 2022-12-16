@@ -1,5 +1,5 @@
 ### Linux Version
-* Ubuntu 20.04
+* Tested for Ubuntu 20.04, 18.04.
 
 ### Download Drivers
 * OpenHaptics for Linux Developer Edition v3.4
