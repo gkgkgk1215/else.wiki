@@ -91,3 +91,10 @@ This is required to run geomagic touch rospackage.
 sudo apt-get update
 sudo apt-get install libncurses5-dev libncursesw5-dev
 ```
+
+* If libncurses.so.5 error occurs,
+```bash
+find /usr/lib/ -name *ncurses*
+sudo ln -s /usr/lib/x86_64-linux-gnu/libncursesw.so.6.2 /usr/lib/libncurses.so.5
+sudo ln -s /usr/lib/x86_64-linux-gnu/libncursesw.so.6.2 /usr/lib/libtinfo.so.5
+```
