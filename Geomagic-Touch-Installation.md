@@ -1,12 +1,14 @@
 ### Linux Version
-* [Ubuntu 18.04.5 LTS (Bionic Beaver)](https://releases.ubuntu.com/18.04.5/)
+* Ubuntu 20.04
 
 ### Download Drivers
+* OpenHaptics for Linux Developer Edition v3.4
 * [Software from official website](https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US)
-* [My Dropbox](https://www.dropbox.com/sh/je9ijq1ujvkwi0i/AAC4V3TF5oo6Ghe4sEUBFdT_a?dl=0)
+* [My Dropbox(OpenHaptics)](https://www.dropbox.com/s/46kcng2mq9fbc2b/openhaptics_3.4-0-developer-edition-amd64.tar.gz?dl=0)
+* [My Dropbox(TDD)](https://www.dropbox.com/s/q5mngwt0f8i07ei/TouchDriver2022_04_04.tgz?dl=0)
 
 ### Install Touch Device Driver
-* Please read "Installation+Instructions"
+* [Installation Guide](https://www.dropbox.com/s/cto17jzac2u6ytp/TDD_Installation%2BInstructions_2022.pdf?dl=0)
 * Faster way:
 Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
 ```bash
