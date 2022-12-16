@@ -70,7 +70,9 @@ sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 sudo apt-get install libncurses5-dev
 
 cd ~/catkin_ws/src
-git clone http://github.com/gkgkgk1215/RSDPractice
+git clone https://github.com/gkgkgk1215/omni.git
+cd ..
+catkin_make
 ...
 ```
 
