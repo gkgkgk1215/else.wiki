@@ -40,7 +40,7 @@ gnome-session-quit
 
 * Set permission so the folder is accessible to all users.
 ```bash
-sudo chmod 777 /usr/share/3DSystems/config
+sudo chmod -R 777 /usr/share/3DSystems/
 ```
 
 * Connect the Haptic Device. Use this script to find out which port has been assigned to the device:
