@@ -43,3 +43,7 @@ file = open("ur5.urdf", "w")
 file.write(string)
 file.close()
 ```
+
+* UR RTDE module
+- Python Install:  https://pypi.org/project/ur-rtde/
+- Documentation:   https://sdurobotics.gitlab.io/ur_rtde/examples/examples.html
