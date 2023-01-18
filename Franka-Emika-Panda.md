@@ -31,7 +31,7 @@ cd libfranka
 ```bash
 gedit ~/libfranka/include/franka/robot.h
 ```
-(Line 67) Modify from "RealtimeConfig::kEnforce" to "RealtimeConfig::kIgnore"
+Modify from "RealtimeConfig::kEnforce" to "RealtimeConfig::kIgnore"
 
 * Build
 ```bash
