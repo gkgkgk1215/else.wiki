@@ -33,7 +33,7 @@ https://frankaemika.github.io/docs/compatibility.html
 https://frankaemika.github.io/docs/libfranka_changelog.html#id6
 
 ```bash
-git checkout 0.9.2
+git checkout 0.8.0
 git submodule update
 ```
 
