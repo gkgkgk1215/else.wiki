@@ -66,12 +66,18 @@ cmake --build . -j4
 * Create catkin workspace:
 ```bash
 cd ~ && mkdir -p catkin_ws/src && cd catkin_ws
+source /opt/ros/noetic/setup.sh
 catkin_init_workspace src
 ```
 
 * Clone the repo from GitHub:
 ```bash
 git clone --recursive https://github.com/frankaemika/franka_ros src/franka_ros
+```
+
+* Version control
+```bash
+git checkout <version>
 ```
 
 * Remove the enforced "Real-time" option from "franka_control_node.yaml"
