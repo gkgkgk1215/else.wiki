@@ -77,7 +77,8 @@ git clone --recursive https://github.com/frankaemika/franka_ros src/franka_ros
 
 * Version control
 ```bash
-git checkout <version>
+git checkout 0.8.0
+git submodule update
 ```
 
 * Remove the enforced "Real-time" option from "franka_control_node.yaml"
