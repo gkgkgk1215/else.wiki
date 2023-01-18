@@ -27,6 +27,16 @@ git clone --recursive https://github.com/frankaemika/libfranka
 cd libfranka
 ```
 
+* Matching versions of robot system version, libfranka version, and robot/gripper server version
+* Refer: 
+https://frankaemika.github.io/docs/compatibility.html
+https://frankaemika.github.io/docs/libfranka_changelog.html#id6
+
+```bash
+git checkout 0.9.2
+git submodule update
+```
+
 * Remove the enforced "Real-time" option from "robot.h"
 ```bash
 gedit ~/libfranka/include/franka/robot.h
@@ -37,7 +47,7 @@ Modify from "RealtimeConfig::kEnforce" to "RealtimeConfig::kIgnore"
 ```bash
 mkdir build
 cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
+cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF ..
 cmake --build . -j4
 ```
 
