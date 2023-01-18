@@ -5,7 +5,7 @@
 * Official documents: [documents](https://frankaemika.github.io/docs/index.html)
 
 # IP address setting
-- Both arms: 172.16.0.2 and 172.16.0.3
+- Both arms: 172.16.0.2(left), 172.16.0.3(right), 172.16.0.4(camera)
 - Workstation: 172.16.0.1
 - (common) NetMask: 255.255.255.0 (or 24)
 
