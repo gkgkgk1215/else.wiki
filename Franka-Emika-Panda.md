@@ -77,6 +77,7 @@ git clone --recursive https://github.com/frankaemika/franka_ros src/franka_ros
 
 * Version control
 ```bash
+cd ~/catkin_ws/src/franka_ros
 git checkout 0.8.0
 git submodule update
 ```
@@ -89,6 +90,7 @@ gedit ~/catkin_ws/src/franka_ros/franka_control/config/franka_control_node.yaml
 
 * Build the Catkin src:
 ```bash
+cd ~/catkin_ws
 rosdep install --from-paths src --ignore-src --rosdistro noetic -y --skip-keys libfranka
 catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka/build
 source devel/setup.sh
