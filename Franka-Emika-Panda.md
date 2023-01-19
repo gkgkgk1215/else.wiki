@@ -190,3 +190,17 @@ Please check the bullet points in the [Official Documentation](https://frankaemi
 ## FCI feature registration
 None of the libfranka examples is working (with "connection-timeout"), we must check the "Frank Control Interface (FCI)" is properly installed. It can be checked in the "https://172.16.0.2/desk/" - setting - system.
 
+## Firmware Update
+- 4.2.2로 펌웨어 업데이트 완료
+- 이전 버젼인 4.2.0는 libfrank와 frankaROS의 최신 버젼과 호환이 되지 않으며, 호환되는 버젼으로 설치를 하여도 일부 example이 동작하지 않는 문제
+- 업데이트는 오프라인으로 가능함. (온라인은 IP를 설정하는 문제로 복잡해짐)
+   franka world에서 받은 파일을 로봇에 업로드하고, 로봇에 상태 파일을 다시 franka world에 업로드하면 완료됨
+- 되도록이면 인터넷을 끄고 네트워크가 방해받지 않는 상황에서 진행하는 것이 좋음.
+
+## Network setting
+- Shop Floor Network(SFN)는 FCI를 의미함. (panda를 control하는 device)
+- 이것을 hub를 통해 PC로 연결하는 경우에는 172.16.0.2~4로 지정하면 되고,
+- 이것을 직접 PC의 여러 network port로 연결하는 경우에는 앞의 세 섹션을 중복되지 않게만 하면 됨.
+- SFN을 DHCP로 하는 등 IP를 잃어버려 desk에 접속하지 못하는 경우에는, robot base에 있는 포트로 연결하여 DHCP로 설정하면 192.168.0.1로 desk에 접속이 가능함. desk에서 IP를 재설정하여 사용하면 됨.
+- 업데이트된 4.2.2 펌웨어는 FCI를 활성화하여야만 programming이 가능해짐. 
+
