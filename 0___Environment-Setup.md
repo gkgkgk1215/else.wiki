@@ -31,7 +31,7 @@ conda create -n hwangmh python=3.7
 Copy libraries for ROS (dVRK)
 ```
 cd /usr/lib/python3/dist-packages/
-cp sip* rospkg* catkin_pkg* pypars* yaml* ~/anaconda3/envs/minho/lib/python3.8/site-packages/ -rf
+cp sip* rospkg* catkin_pkg* pypars* yaml* PyKDL* ~/anaconda3/envs/minho/lib/python3.8/site-packages/ -rf
 ```
 
 # PyCharm
