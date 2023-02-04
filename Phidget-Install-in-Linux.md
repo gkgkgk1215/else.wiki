@@ -4,6 +4,7 @@
 
 
 ```bash
-curl -fsSL https://www.phidgets.com/downloads/setup_linux | sudo -E bash -
-sudo apt-get install -y libphidget22
+wget -qO- http://www.phidgets.com/gpgkey/pubring.gpg | sudo apt-key add - && sudo bash -c "echo 'deb http://www.phidgets.com/debian bullseye main' > /etc/apt/sources.list.d/phidgets.list"
+sudo apt-get update
+sudo apt-get install libphidget22
 ```
