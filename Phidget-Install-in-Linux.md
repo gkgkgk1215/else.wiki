@@ -8,11 +8,25 @@ conda activate minho
 pip install Phidget22
 ```
 
-- Install libphidget22
+- To install libphidget22 for C++ programming, 
+https://www.phidgets.com/docs/Phidgets_Drivers
 
+- Udev Rules:
 
 ```bash
-wget -qO- http://www.phidgets.com/gpgkey/pubring.gpg | sudo apt-key add - && sudo bash -c "echo 'deb http://www.phidgets.com/debian bullseye main' > /etc/apt/sources.list.d/phidgets.list"
-sudo apt-get update
-sudo apt-get install libphidget22
+gedit 99-libphidget22.rules
 ```
+
+Put the following two lines
+```bash
+All current and future Phidgets - Vendor = 0x06c2, Product = 0x0030 - 0x00af
+SUBSYSTEMS=="usb", ACTION=="add", ATTRS{idVendor}=="06c2", ATTRS{idProduct}=="00[3-a][0-f]", MODE="666"
+```
+Where mode 666 means every user has permission to read and write to the specified file/device.
+You need to then move this file to the following path
+
+```bash
+gedit mv etc/udev/rules.d
+```
+Restart the computer!
+
