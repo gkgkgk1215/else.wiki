@@ -1,5 +1,6 @@
-Reference: https://www.phidgets.com/docs/OS_-_Linux#Non-Root-1
-Code Samples in Python:  https://www.phidgets.com/?view=code_samples&lang=Python
+- Reference: https://www.phidgets.com/docs/OS_-_Linux#Non-Root-1
+
+- Code Samples in Python:  https://www.phidgets.com/?view=code_samples&lang=Python
 
 
 ```bash
