@@ -16,5 +16,7 @@ pip install zivid
 https://marcokhan.tistory.com/250
 https://github.com/zivid/zivid-python
 
+```bash
 sudo apt-get install libtinfo5
 sudo apt-get install intel-opencl-icd
+```
