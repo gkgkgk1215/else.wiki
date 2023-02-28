@@ -33,7 +33,7 @@ https://frankaemika.github.io/docs/compatibility.html
 https://frankaemika.github.io/docs/libfranka_changelog.html#id6
 
 ```bash
-git checkout 0.8.0
+git checkout 0.9.1 (for panda, or 0.10.0 for fr3)
 git submodule update
 ```
 
@@ -78,7 +78,7 @@ git clone --recursive https://github.com/frankaemika/franka_ros src/franka_ros
 * Version control
 ```bash
 cd ~/catkin_ws/src/franka_ros
-git checkout 0.9.1 (or 0.10.0 for fr3)
+git checkout 0.8.0 (for panda, or 0.10.0 for fr3)
 git submodule update
 ```
 
