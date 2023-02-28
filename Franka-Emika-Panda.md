@@ -78,7 +78,7 @@ git clone --recursive https://github.com/frankaemika/franka_ros src/franka_ros
 * Version control
 ```bash
 cd ~/catkin_ws/src/franka_ros
-git checkout 0.8.0
+git checkout 0.9.1 (or 0.10.0 for fr3)
 git submodule update
 ```
 
