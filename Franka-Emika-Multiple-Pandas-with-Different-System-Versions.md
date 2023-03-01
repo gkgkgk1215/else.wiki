@@ -148,3 +148,29 @@ ulimit -a
 ```
 
 Otherwise, the following function gives an error: "franka::setCurrentThreadToHighestSchedulerPriority()" 
+
+
+
+Just for reference,
+
+```bash
+ROS_PACKAGE_PATH=$(REMOVE_PART="/home/surglab/catkin_ws_fr3/src" sh -c 'echo ":$ROS_PACKAGE_PATH:" | sed "s@:$REMOVE_PART:@:@g;s@^:\(.*\):\$@\1@"')
+export ROS_PACKAGE_PATH=/home/surglab/catkin_ws_panda/src:$ROS_PACKAGE_PATH
+
+PYTHONPATH=$(REMOVE_PART="/home/surglab/catkin_ws_fr3/devel/lib/python3/dist-packages" sh -c 'echo ":$PYTHONPATH:" | sed "s@:$REMOVE_PART:@:@g;s@^:\(.*\):\$@\1@"')
+export PYTHONPATH=/home/surglab/catkin_ws_panda/devel/lib/python3/dist-packages:$PYTHONPATH
+
+echo $ROS_PACKAGE_PATH
+echo $PYTHONPATH
+source ~/catkin_ws_panda/devel/setup.bash
+
+
+ROS_PACKAGE_PATH=$(REMOVE_PART="/home/surglab/catkin_ws_panda/src" sh -c 'echo ":$ROS_PACKAGE_PATH:" | sed "s@:$REMOVE_PART:@:@g;s@^:\(.*\):\$@\1@"')
+export ROS_PACKAGE_PATH=/home/surglab/catkin_ws_fr3/src:$ROS_PACKAGE_PATH
+
+PYTHONPATH=$(REMOVE_PART="/home/surglab/catkin_ws_panda/devel/lib/python3/dist-packages" sh -c 'echo ":$PYTHONPATH:" | sed "s@:$REMOVE_PART:@:@g;s@^:\(.*\):\$@\1@"')
+export PYTHONPATH=/home/surglab/catkin_ws_fr3/devel/lib/python3/dist-packages:$PYTHONPATH
+
+echo $ROS_PACKAGE_PATH
+echo $PYTHONPATH
+```
