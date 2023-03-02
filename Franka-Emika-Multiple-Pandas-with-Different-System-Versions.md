@@ -133,7 +133,7 @@ source ~/catkin_ws_fr3/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper:=false robot:=fr3
 ```
 
-# Edit Launch Files
+# Launch Multiple Pandas
 
 * Add namespace to the following file to avoid topics with the same name
 ```bash
@@ -147,28 +147,24 @@ gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/launch/franka_control.launch
 </group>
 ```
 
-# Dual-arm Operation
-* To implement dual-arm operation, we need to modify the real-time priority:
+* Open terminal for each Panda and type:
 ```bash
-sudo gedit /etc/security/limits.conf
-```
-Add the followings at the end of the file:
-```bash
-*     soft    rtprio        99
-*     hard    rtprio        99
-```
-Then, check the priority after reboot the computer:
-```bash
-ulimit -a
+bash ~/catkin_ws_panda/devel/setup.bash
+roslaunch franka_control franka_control.launch robot_ip:=172.16.0.2 load_gripper:=false ns_name:="panda1"
+
+bash ~/catkin_ws_panda/devel/setup.bash
+roslaunch franka_control franka_control.launch robot_ip:=172.16.0.3 load_gripper:=false ns_name:="panda2"
+
+bash ~/catkin_ws_fr3/devel/setup.bash
+roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper:=false ns_name:="fr3"
 ```
 
-Otherwise, the following function gives an error: "franka::setCurrentThreadToHighestSchedulerPriority()" 
+# Just for Reference 
 
 To launch combined control,
 ```bash
 roslaunch franka_control franka_combined_control.launch robot_ips:="{panda_1/robot_ip: 172.16.0.2, panda_2/robot_ip: 172.16.0.3}"
 ```
-
 
 Just for reference,
 
