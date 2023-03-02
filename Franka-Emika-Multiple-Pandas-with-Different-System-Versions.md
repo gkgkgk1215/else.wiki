@@ -100,7 +100,7 @@ git submodule update
 
 * Build the Catkin src:
 ```bash
-cd ~/catkin_ws_panda
+cd ~/catkin_ws_fr3
 rosdep install --from-paths src --ignore-src --rosdistro noetic -y --skip-keys libfranka
 catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka_fr3/build
 source devel/setup.sh
