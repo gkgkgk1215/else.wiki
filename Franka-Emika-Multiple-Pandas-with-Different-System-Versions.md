@@ -80,7 +80,7 @@ gedit ~/catkin_ws_panda/src/franka_ros/franka_control/config/franka_control_node
 ```bash
 cd ~/catkin_ws_panda
 rosdep install --from-paths src --ignore-src --rosdistro noetic -y --skip-keys libfranka
-catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libpanda/build
+catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka_panda/build
 source devel/setup.sh
 ```
 
@@ -108,7 +108,7 @@ gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/config/franka_control_node.y
 ```bash
 cd ~/catkin_ws_panda
 rosdep install --from-paths src --ignore-src --rosdistro noetic -y --skip-keys libfranka
-catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfr3/build
+catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka_fr3/build
 source devel/setup.sh
 ```
 
