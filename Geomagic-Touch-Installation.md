@@ -12,8 +12,8 @@
 * Faster way:
 Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
 ```bash
-sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/bin/* /usr/bin
-sudo cp ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/usr/lib/* /usr/lib
+sudo cp ~/TouchDriver2022_04_04/bin/* /usr/bin/
+sudo cp ~/TouchDriver2022_04_04/usr/lib/* /usr/lib
 ```
 
 * Install QT and create a directory to configure:
