@@ -133,6 +133,11 @@ source ~/catkin_ws_fr3/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper:=false robot:=fr3
 ```
 
+* For joint position control, spawn "position_joint_trajectory_controller" in "franka_control.launch"
+```bash
+  <node name="state_controller_spawner" pkg="controller_manager" type="spawner" respawn="false" output="screen" args="franka_state_controller position_joint_trajectory_controller"/>
+```
+
 # Launch Multiple Pandas
 
 * Add namespace to the following file to avoid topics with the same name
@@ -171,8 +176,6 @@ To launch combined control,
 ```bash
 roslaunch franka_control franka_combined_control.launch robot_ips:="{panda_1/robot_ip: 172.16.0.2, panda_2/robot_ip: 172.16.0.3}"
 ```
-
-Just for reference,
 
 ```bash
 ROS_PACKAGE_PATH=$(REMOVE_PART="/home/surglab/catkin_ws_fr3/src" sh -c 'echo ":$ROS_PACKAGE_PATH:" | sed "s@:$REMOVE_PART:@:@g;s@^:\(.*\):\$@\1@"')
