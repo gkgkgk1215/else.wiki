@@ -70,18 +70,18 @@ git checkout 0.8.0
 git submodule update
 ```
 
-* Remove the enforced "Real-time" option from "franka_control_node.yaml"
-"realtime_config: enforce" -> "realtime_config: ignore"
-```bash
-gedit ~/catkin_ws_panda/src/franka_ros/franka_control/config/franka_control_node.yaml
-```
-
 * Build the Catkin src:
 ```bash
 cd ~/catkin_ws_panda
 rosdep install --from-paths src --ignore-src --rosdistro noetic -y --skip-keys libfranka
 catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka_panda/build
 source devel/setup.sh
+```
+
+* Remove the enforced "Real-time" option from "franka_control_node.yaml"
+"realtime_config: enforce" -> "realtime_config: ignore"
+```bash
+gedit ~/catkin_ws_panda/src/franka_ros/franka_control/config/franka_control_node.yaml
 ```
 
 # Install ROS driver for Fr3
@@ -98,18 +98,18 @@ git checkout 0.10.0
 git submodule update
 ```
 
-* Remove the enforced "Real-time" option from "franka_control_node.yaml"
-"realtime_config: enforce" -> "realtime_config: ignore"
-```bash
-gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/config/franka_control_node.yaml
-```
-
 * Build the Catkin src:
 ```bash
 cd ~/catkin_ws_panda
 rosdep install --from-paths src --ignore-src --rosdistro noetic -y --skip-keys libfranka
 catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=~/libfranka_fr3/build
 source devel/setup.sh
+```
+
+* Remove the enforced "Real-time" option from "franka_control_node.yaml"
+"realtime_config: enforce" -> "realtime_config: ignore"
+```bash
+gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/config/franka_control_node.yaml
 ```
 
 
