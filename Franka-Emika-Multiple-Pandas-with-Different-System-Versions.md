@@ -140,8 +140,10 @@ roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper
 gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/launch/franka_control.launch
 ```
 ```bash
-<group ns="panda">
-...
+<arg name="ns_name" default="panda" />
+<group ns="$(arg ns_name)">
+..
+..
 </group>
 ```
 
