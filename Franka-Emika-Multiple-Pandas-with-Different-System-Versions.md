@@ -133,7 +133,7 @@ source ~/catkin_ws_fr3/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper:=false robot:=fr3
 ```
 
-# Edit launch files
+# Edit Launch Files
 
 * Add namespace to the following file to avoid topics with the same name
 ```bash
@@ -145,7 +145,7 @@ gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/launch/franka_control.launch
 </group>
 ```
 
-
+# Dual-arm Operation
 * To implement dual-arm operation, we need to modify the real-time priority:
 ```bash
 sudo gedit /etc/security/limits.conf
@@ -162,6 +162,10 @@ ulimit -a
 
 Otherwise, the following function gives an error: "franka::setCurrentThreadToHighestSchedulerPriority()" 
 
+To launch combined control,
+```bash
+roslaunch franka_control franka_combined_control.launch robot_ips:="{panda_1/robot_ip: 172.16.0.2, panda_2/robot_ip: 172.16.0.3}"
+```
 
 
 Just for reference,
