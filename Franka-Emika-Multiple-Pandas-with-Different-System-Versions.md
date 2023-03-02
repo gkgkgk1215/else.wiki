@@ -147,15 +147,21 @@ gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/launch/franka_control.launch
 </group>
 ```
 
-* Open terminal for each Panda and type:
+* In terminal 1:
 ```bash
-bash ~/catkin_ws_panda/devel/setup.bash
+source ~/catkin_ws_panda/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.2 load_gripper:=false ns_name:="panda1"
+```
 
-bash ~/catkin_ws_panda/devel/setup.bash
+In terminal 2:
+```bash
+source ~/catkin_ws_panda/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.3 load_gripper:=false ns_name:="panda2"
+```
 
-bash ~/catkin_ws_fr3/devel/setup.bash
+In terminal 3:
+```bash
+source ~/catkin_ws_fr3/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper:=false ns_name:="fr3"
 ```
 
