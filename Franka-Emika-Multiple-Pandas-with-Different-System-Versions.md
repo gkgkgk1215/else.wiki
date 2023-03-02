@@ -124,7 +124,7 @@ source ~/catkin_ws_fr3/devel/setup.bash
 roslaunch franka_example_controllers cartesian_impedance_example_controller.launch robot_ip:=172.16.0.4 load_gripper:=false robot:=fr3
 ```
 
-* Control package:
+* Control package
 ```bash
 source ~/catkin_ws_panda/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.2 load_gripper:=false robot:=panda
@@ -132,6 +132,8 @@ roslaunch franka_control franka_control.launch robot_ip:=172.16.0.2 load_gripper
 source ~/catkin_ws_fr3/devel/setup.bash
 roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper:=false robot:=fr3
 ```
+
+# Edit launch files
 
 * Add namespace to the following file to avoid topics with the same name
 ```bash
