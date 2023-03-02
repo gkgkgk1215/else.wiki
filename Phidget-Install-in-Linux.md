@@ -26,7 +26,7 @@ Where mode 666 means every user has permission to read and write to the specifie
 You need to then move this file to the following path
 
 ```bash
-gedit mv etc/udev/rules.d
+sudo mv 99-libphidget22.rules /etc/udev/rules.d/
 ```
 Restart the computer!
 
