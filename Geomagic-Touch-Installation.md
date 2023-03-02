@@ -45,7 +45,7 @@ sudo chmod -R 777 /usr/share/3DSystems/
 
 * Connect the Haptic Device. Use this script to find out which port has been assigned to the device:
 ```bash
-bash ~/TouchDriver2019_2_15_Linux/TouchDriver2019_2_14/ListUSBHapticDevices
+bash ~TouchDriver2022_04_04/ListUSBHapticDevices
 ```
 
 * Set permission to the port
