@@ -1,4 +1,6 @@
-- Reference: https://www.phidgets.com/docs/OS_-_Linux#Non-Root-1
+- Reference:
+https://www.phidgets.com/docs/OS_-_Linux#Non-Root-1
+https://www.phidgets.com/docs/Phidgets_Drivers
 
 - Code Samples in Python:  https://www.phidgets.com/?view=code_samples&lang=Python
 
@@ -8,8 +10,11 @@ conda activate minho
 pip install Phidget22
 ```
 
-- To install libphidget22 for C++ programming, 
-https://www.phidgets.com/docs/Phidgets_Drivers
+- To install libphidget22,
+```bash
+curl -fsSL https://www.phidgets.com/downloads/setup_linux | sudo -E bash -
+sudo apt-get install -y libphidget22
+```
 
 - Udev Rules:
 
