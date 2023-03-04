@@ -142,7 +142,7 @@ roslaunch franka_control franka_control.launch robot_ip:=172.16.0.4 load_gripper
 
 * Add namespace to the following file to avoid topics with the same name
 ```bash
-gedit ~/catkin_ws_fr3/src/franka_ros/franka_control/launch/franka_control.launch
+gedit ~/catkin_ws_panda/src/franka_ros/franka_control/launch/franka_control.launch
 ```
 ```bash
 <arg name="ns_name" default="panda" />
