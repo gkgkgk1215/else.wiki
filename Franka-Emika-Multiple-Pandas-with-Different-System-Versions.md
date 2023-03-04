@@ -152,6 +152,16 @@ gedit ~/catkin_ws_panda/src/franka_ros/franka_control/launch/franka_control.laun
 </group>
 ```
 
+* Comment this part for Panda. Otherwise, "/joint_states" topic will be duplicated.
+```bash
+  <!--node name="joint_state_desired_publisher" type="joint_state_publisher" pkg="joint_state_publisher" output="screen">
+    <rosparam if="$(arg load_gripper)" param="source_list">[franka_state_controller/joint_states_desired, franka_gripper/joint_states] </rosparam>
+    <rosparam unless="$(arg load_gripper)" param="source_list">[franka_state_controller/joint_states_desired] </rosparam>
+    <param name="rate" value="30"/>
+    <remap from="/joint_states" to="/joint_states_desired" />
+  </node-->
+```
+
 * In terminal 1:
 ```bash
 source ~/catkin_ws_panda/devel/setup.bash
