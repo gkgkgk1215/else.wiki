@@ -137,3 +137,8 @@ lsof /var/lib/dpkg/lock
 ps cax | grep PID
 sudo dpkg --configure -a
 ```
+
+# Install gnuplot
+```bash
+sudo apt-get install gnuplot libgnuplot-iostream-dev
+```
