@@ -45,3 +45,15 @@ or official way to install is,
 ```
 sudo snap install pycharm-community --classic
 ```
+
+# QT creator ros
+```bash
+sudo apt purge qtcreator
+```
+
+* Download offline installer:
+https://ros-qtc-plugin.readthedocs.io/en/latest/_source/How-to-Install-Users.html
+
+Right click above the file -- Permissions -- Allow executing files as program
+
+Double click and complete the installer
