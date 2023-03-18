@@ -19,7 +19,7 @@ sudo apt-get install -y libphidget22
 - Udev Rules:
 
 ```bash
-gedit 99-libphidget22.rules
+sudo gedit /etc/udev/rules.d/99-libphidget22.rules
 ```
 
 Put the following two lines
@@ -30,8 +30,5 @@ SUBSYSTEMS=="usb", ACTION=="add", ATTRS{idVendor}=="06c2", ATTRS{idProduct}=="00
 Where mode 666 means every user has permission to read and write to the specified file/device.
 You need to then move this file to the following path
 
-```bash
-sudo mv 99-libphidget22.rules /etc/udev/rules.d/
-```
 Restart the computer!
 
