@@ -15,4 +15,6 @@ https://optitrack.com/support/downloads/
 
 * Run sample code:  ./SampleClient 192.168.100.30
 
-** [Important] Turn off the firewall on Windows
+* [Important] Turn off the firewall on Windows
+
+* Modify setting: Application Setting -- Live Reconstruction -- Maximum Residual (the smaller the better)
