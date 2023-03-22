@@ -14,3 +14,5 @@ https://optitrack.com/support/downloads/
 * Copy library file to /usr/lib/
 
 * Run sample code:  ./SampleClient 192.168.100.30
+
+** [Important] Turn off the firewall on Windows
