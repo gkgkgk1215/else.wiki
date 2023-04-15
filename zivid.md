@@ -14,6 +14,7 @@ pip install zivid
 ```
 
 https://marcokhan.tistory.com/250
+
 https://github.com/zivid/zivid-python
 
 ```bash
