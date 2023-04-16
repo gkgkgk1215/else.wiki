@@ -17,6 +17,7 @@ https://marcokhan.tistory.com/250
 
 https://github.com/zivid/zivid-python
 
+(Optional)
 ```bash
 sudo apt-get install libtinfo5
 ```
