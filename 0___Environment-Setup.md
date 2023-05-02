@@ -5,13 +5,6 @@ ubuntu-drivers devices
 sudo apt-get install nvidia-driver-470
 ```
 
-or
-
-```
-sudo apt-get update
-sudo ubuntu-drivers autoinstall
-```
-
 # ROS
 Install instructions [here](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
