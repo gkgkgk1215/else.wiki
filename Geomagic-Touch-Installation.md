@@ -76,15 +76,17 @@ cd TouchDriver_2023_01_12/
 ```
 Reboot the computer and the Touch device will be ready to use.
 
-* Install QT
+* Install QT:
 ```bash
 sudo apt-get update
-sudo apt-get install qt5-default
+sudo apt-get install qt5-default 
 ```
 
-* Disclaimer: Every time user disconnects and re connects the USB device or the system to which the device is connected goes into hibernation or sleep mode, the user needs to set read/write/execute (Chmod 777) permissions to the COM port.
-
-
+* Configure devices
+```bash
+./TouchDriver_2023_01_12/bin/Touch_AdvancedConfig
+```
+If configuration fails, try to configure the device one by one.
 
 
 ### Install Openhaptics
