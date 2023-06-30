@@ -19,7 +19,7 @@ cd ~/
 ```
 Create conda environment (Don't run this line if you want to install DeepLabCut since it create another env.)
 ```
-conda create -n hwangmh python=3.7
+conda create -n minho python=3.8
 ```
 Copy libraries for ROS (dVRK)
 ```
