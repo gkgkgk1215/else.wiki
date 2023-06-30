@@ -68,6 +68,7 @@ sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 
 
 ### Install Touch Device Driver (USB-HID-Version)
+
 * Faster way:
 Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
 ```bash
@@ -87,6 +88,10 @@ sudo apt-get install qt5-default
 ./TouchDriver_2023_01_12/bin/Touch_AdvancedConfig
 ```
 If configuration fails, try to configure the device one by one.
+
+It seems the HID devices save the configuration within the device, so no need to reconfigure the device every time the OS is reinstalled.
+
+Also, no need to authorize the device by "chmod ..." for every boot.
 
 
 ### Install Openhaptics
