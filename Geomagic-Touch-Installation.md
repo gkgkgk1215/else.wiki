@@ -5,9 +5,10 @@
 * OpenHaptics for Linux Developer Edition v3.4
 * [Software from official website](https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US)
 * [My Dropbox(OpenHaptics)](https://www.dropbox.com/s/46kcng2mq9fbc2b/openhaptics_3.4-0-developer-edition-amd64.tar.gz?dl=0)
-* [My Dropbox(TDD)](https://www.dropbox.com/s/q5mngwt0f8i07ei/TouchDriver2022_04_04.tgz?dl=0)
+* [My Dropbox(TDD-COMPort-version)](https://www.dropbox.com/s/q5mngwt0f8i07ei/TouchDriver2022_04_04.tgz?dl=0)
+* [My Dropbox(TDD-HID-version)](https://www.dropbox.com/s/83wdb2clu2sbv0p/TouchDriver2023_01_12.tgz?dl=0)
 
-### Install Touch Device Driver
+### Install Touch Device Driver (USB-COMPort-Version)
 * [Installation Guide](https://www.dropbox.com/s/cto17jzac2u6ytp/TDD_Installation%2BInstructions_2022.pdf?dl=0)
 * Faster way:
 Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
@@ -64,6 +65,26 @@ sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 ```
 
 * Disclaimer: Every time user disconnects and re connects the USB device or the system to which the device is connected goes into hibernation or sleep mode, the user needs to set read/write/execute (Chmod 777) permissions to the COM port.
+
+
+### Install Touch Device Driver (USB-HID-Version)
+* Faster way:
+Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
+```bash
+cd TouchDriver_2023_01_12/
+./install_haptic_driver
+```
+Reboot the computer and the Touch device will be ready to use.
+
+* Install QT
+```bash
+sudo apt-get update
+sudo apt-get install qt5-default
+```
+
+* Disclaimer: Every time user disconnects and re connects the USB device or the system to which the device is connected goes into hibernation or sleep mode, the user needs to set read/write/execute (Chmod 777) permissions to the COM port.
+
+
 
 
 ### Install Openhaptics
