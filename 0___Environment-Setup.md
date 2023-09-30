@@ -24,7 +24,7 @@ conda create -n minho python=3.8
 Copy libraries for ROS (dVRK)
 ```
 cd /usr/lib/python3/dist-packages/
-cp sip* rospkg* catkin_pkg* pypars* yaml* PyKDL* PyQt5* ~/anaconda3/envs/minho/lib/python3.8/site-packages/ -rf
+cp sip* rospkg* catkin_pkg* pypars* yaml* PyKDL* PyQt5* defusedxml ~/anaconda3/envs/minho/lib/python3.8/site-packages/ -rf
 ```
 
 # PyCharm
