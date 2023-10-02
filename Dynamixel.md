@@ -62,8 +62,11 @@ If needed, change the latency regardless of rebooting
 sudo apt install setserial
 ```
 ```bash
-sudo gedit /etc/udev/rules.d/99-ttyUSB.rules
-KERNEL=="ttyUSB[0-9]*", MODE="666", ATTRS{idVendor}="0403", RUN+="/bin/setserial /dev/%k low_latency"
+echo ACTION==\"add\", SUBSYSTEM==\"usb-serial\", DRIVER==\"ftdi_sio\", ATTR{latency_timer}=\"1\" > 99-dynamixelsdk-usb.rules 
+sudo cp ./99-dynamixelsdk-usb.rules /etc/udev/rules.d/ 
+sudo udevadm control --reload-rules 
+sudo udevadm trigger --action=add 
+cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
 ```
 
 Reading from the DX usually takes 16 ms under baudrate=1Mbps & latency=16 ms (by default),
