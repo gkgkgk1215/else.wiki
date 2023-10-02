@@ -65,3 +65,6 @@ sudo apt install setserial
 sudo gedit /etc/udev/rules.d/99-ttyUSB.rules
 KERNEL=="ttyUSB[0-9]*", MODE="666", ATTRS{idVendor}="0403", RUN+="/bin/setserial /dev/%k low_latency"
 ```
+
+Reading from the DX usually takes 16 ms under baudrate=1Mbps & latency=16ms (by default),
+Changing the USB latency to 1ms will reduce the reading time to under 1ms.
