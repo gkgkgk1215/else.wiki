@@ -43,3 +43,25 @@ You might need to install dependencies
 sudo apt install python3-pip
 pip install pyserial
 ```
+
+
+## Modify USB latency
+
+Check the current latency
+```bash
+cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
+```
+
+Change the latency to 1
+```bash
+sudo gedit /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
+```
+
+If needed, change the latency regardless of rebooting
+```bash
+sudo apt install setserial
+```
+```bash
+sudo gedit /etc/udev/rules.d/99-ttyUSB.rules
+KERNEL=="ttyUSB[0-9]*", MODE="666", ATTRS{idVendor}="0403", RUN+="/bin/setserial /dev/%k low_latency"
+```
