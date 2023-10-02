@@ -66,5 +66,5 @@ sudo gedit /etc/udev/rules.d/99-ttyUSB.rules
 KERNEL=="ttyUSB[0-9]*", MODE="666", ATTRS{idVendor}="0403", RUN+="/bin/setserial /dev/%k low_latency"
 ```
 
-Reading from the DX usually takes 16 ms under baudrate=1Mbps & latency=16ms (by default),
-Changing the USB latency to 1ms will reduce the reading time to under 1ms.
+Reading from the DX usually takes 16 ms under baudrate=1Mbps & latency=16 ms (by default),
+Changing the USB latency to 1 ms will reduce the reading time to under 1 ms, which enables build the controller on the desktop.
