@@ -24,8 +24,9 @@ https://www.coppeliarobotics.com/helpFiles/en/ros1Tutorial.htm
 * Install dependencies
 ```bash
 sudo apt-get install python3-pip
-pip3 install xmlschema
 sudo apt install xsltproc
+conda activate minho
+pip3 install xmlschema
 ```
 
 * Repo
