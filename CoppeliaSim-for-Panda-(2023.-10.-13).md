@@ -1,1 +1,34 @@
-dfdf
+# Install CoppeliaSim
+
+* Download the latest ver.
+https://www.coppeliarobotics.com/downloads
+
+* Download previous of the sim
+https://www.coppeliarobotics.com/previousVersions
+
+* Download CoppeliaSim "Edu" and extract
+```bash
+mv ~/Downloads/CoppeliaSim_Edu_V4_5_1_rev4_Ubuntu20_04 ~
+echo "export COPPELIASIM_ROOT_DIR=/home/minho/CoppeliaSim_Edu_V4_5_1_rev4_Ubuntu20_04" >> ~/.bashrc
+source ~/.bashrc
+```
+
+# Install ROS Interface
+
+* Install dependencies
+```bash
+sudo apt-get install python3-pip
+pip3 install xmlschema
+sudo apt install xsltproc
+```
+
+* Clone repo & compile
+```bash
+cd ~/catkin_ws/src
+git clone https://github.com/CoppeliaRobotics/simROS.git sim_ros_interface
+cd sim_ros_interface
+git checkout coppeliasim-v4.5.0-rev0
+cd ~/catkin_ws && catkin_make
+```
+
+
