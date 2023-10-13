@@ -1,6 +1,4 @@
-* User Manual
-
-https://www.coppeliarobotics.com/helpFiles/index.html
+* User Manual:  https://www.coppeliarobotics.com/helpFiles/index.html
 
 
 # Install CoppeliaSim
