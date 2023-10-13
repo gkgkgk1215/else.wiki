@@ -43,3 +43,23 @@ cd sim_ros_interface
 git checkout coppeliasim-v4.5.0-rev4
 cd ~/catkin_ws && catkin_make
 ```
+
+* Copy library file to CoppeliaSim folder
+```bash
+cp ~/catkin_ws/devel/lib/libsimExtROS.so ~/CoppeliaSim_Edu_V4_5_1_rev4_Ubuntu20_04/
+```
+
+* Execute
+```bash
+roscore
+```
+
+```bash
+~/CoppeliaSim_Edu_V4_5_1_rev4_Ubuntu20_04/coppeliaSim.sh
+```
+
+```bash
+rosnode list
+```
+
+
