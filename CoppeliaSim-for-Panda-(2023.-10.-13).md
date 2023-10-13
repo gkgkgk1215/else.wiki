@@ -15,6 +15,9 @@ source ~/.bashrc
 
 # Install ROS Interface
 
+* Reference
+https://github.com/CoppeliaRobotics/simROS#compiling
+
 * Install dependencies
 ```bash
 sudo apt-get install python3-pip
