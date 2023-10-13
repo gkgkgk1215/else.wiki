@@ -15,6 +15,9 @@ source ~/.bashrc
 
 # Install ROS Interface
 
+* Read the ROS tutorial in CoppeliaSim
+https://www.coppeliarobotics.com/helpFiles/en/ros1Tutorial.htm
+
 * Reference
 https://github.com/CoppeliaRobotics/simROS#compiling
 
