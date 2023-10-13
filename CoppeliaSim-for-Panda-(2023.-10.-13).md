@@ -30,7 +30,7 @@ sudo apt install xsltproc
 cd ~/catkin_ws/src
 git clone https://github.com/CoppeliaRobotics/simROS.git sim_ros_interface
 cd sim_ros_interface
-git checkout coppeliasim-v4.5.0-rev0
+git checkout coppeliasim-v4.5.0-rev4
 cd ~/catkin_ws && catkin_make
 ```
 
