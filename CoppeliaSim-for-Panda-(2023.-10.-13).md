@@ -16,13 +16,10 @@ echo "export COPPELIASIM_ROOT_DIR=/home/minho/CoppeliaSim_Edu_V4_5_1_rev4_Ubuntu
 source ~/.bashrc
 ```
 
-# Install ROS Interface
+# Install ROS for CoppeliaSim
 
 * Read the ROS tutorial in CoppeliaSim
 https://www.coppeliarobotics.com/helpFiles/en/ros1Tutorial.htm
-
-* Reference
-https://github.com/CoppeliaRobotics/simROS#compiling
 
 * Install dependencies
 ```bash
@@ -31,13 +28,17 @@ pip3 install xmlschema
 sudo apt install xsltproc
 ```
 
+* Repo
+simExtROS:  https://github.com/CoppeliaRobotics/simROS
+
+rosbubble_rob:  https://github.com/CoppeliaRobotics/ros_bubble_rob
+
 * Clone repo & compile
 ```bash
 cd ~/catkin_ws/src
+git clone https://github.com/CoppeliaRobotics/ros_bubble_rob.git
 git clone https://github.com/CoppeliaRobotics/simROS.git sim_ros_interface
 cd sim_ros_interface
 git checkout coppeliasim-v4.5.0-rev4
 cd ~/catkin_ws && catkin_make
 ```
-
-
