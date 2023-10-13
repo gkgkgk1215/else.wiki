@@ -62,4 +62,10 @@ roscore
 rosnode list
 ```
 
+# Remote API
+```bash
+conda activate minho
+pip install pyzmq
+pip install cbor
+```
 
