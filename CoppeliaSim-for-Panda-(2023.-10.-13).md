@@ -67,5 +67,18 @@ rosnode list
 conda activate minho
 pip install pyzmq
 pip install cbor
+pip install coppeliasim-zmqremoteapi-client
 ```
 
+* Test with the following Python script:
+
+```bash
+from coppeliasim_zmqremoteapi_client import RemoteAPIClient
+
+client = RemoteAPIClient('localhost',23000)
+sim = client.getObject('sim')
+
+# call API function:
+h = sim.getObject('/Floor')
+print(h)
+```
