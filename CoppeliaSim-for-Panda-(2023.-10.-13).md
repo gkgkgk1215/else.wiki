@@ -35,13 +35,19 @@ simExtROS:  https://github.com/CoppeliaRobotics/simROS
 
 rosbubble_rob:  https://github.com/CoppeliaRobotics/ros_bubble_rob
 
-* Clone repo & compile
+* Clone repo & compile (option 1)
 ```bash
 cd ~/catkin_ws/src
 git clone https://github.com/CoppeliaRobotics/ros_bubble_rob.git
 git clone https://github.com/CoppeliaRobotics/simROS.git sim_ros_interface
 cd sim_ros_interface
 git checkout coppeliasim-v4.5.0-rev4
+cd ~/catkin_ws && catkin_make
+```
+
+* Copy from the CoppeliaSim folder & compile (option 2) -- 
+```bash
+cp ~/CoppeliaSim_Edu_V4_5_1_rev4_Ubuntu20_04/programming/ros_packages/* ~/catkin_ws/src/ -rf
 cd ~/catkin_ws && catkin_make
 ```
 
