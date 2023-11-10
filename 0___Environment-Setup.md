@@ -51,6 +51,9 @@ Right click above the file -- Permissions -- Allow executing files as program
 
 Double click and complete the installer
 
+```bash
+echo "export PATH=$PATH:/home/surglab/QtCreator/latest/bin" >> ~/.bashrc
+```
 
 
 
