@@ -43,10 +43,7 @@ sudo snap install pycharm-community --classic
 ```bash
 sudo apt purge qtcreator
 sudo apt update
-sudo apt install build-essential
-sudo apt install qtcreator
-sudo apt install qt5-default
-sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
+sudo apt install build-essential qtcreator qt5-default qt5-doc qtbase5-examples qtbase5-doc-html
 ```
 
 # QT creator ros
