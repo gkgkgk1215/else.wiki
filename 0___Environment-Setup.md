@@ -50,3 +50,16 @@ https://ros-qtc-plugin.readthedocs.io/en/latest/_source/How-to-Install-Users.htm
 Right click above the file -- Permissions -- Allow executing files as program
 
 Double click and complete the installer
+
+# QT creator
+```bash
+sudo apt update
+sudo apt install build-essential
+sudo apt install qtcreator
+sudo apt install qt5-default
+sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
+```
+
+
+
+
