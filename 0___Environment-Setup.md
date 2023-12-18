@@ -55,6 +55,13 @@ Double click and complete the installer
 echo 'export PATH=$PATH:/home/surglab/QtCreator/latest/bin' >> ~/.bashrc
 ```
 
+* ROS Workspace in QtCreator
+
+Reference:  https://ola-page.tistory.com/43
+
+New Project -- Other Project -- ROS Workspace -- Choose
+
+Name: minho,  Build System: CatkinMake,  Workspace Path: /home/minho/catkin_ws -- Next -- Finish
 
 
 
