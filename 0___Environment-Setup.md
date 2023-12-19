@@ -47,6 +47,8 @@ sudo apt purge qtcreator
 * Download offline installer:
 https://ros-qtc-plugin.readthedocs.io/en/latest/_source/How-to-Install-Users.html
 
+https://www.dropbox.com/scl/fi/jxvmrnwrc4sbq4zegjeeo/qtcreator-ros-bionic-latest-offline-installer.run?rlkey=mllsy3igb6xrrg9qs49josnxg&dl=0
+
 Right click above the file -- Permissions -- Allow executing files as program
 
 Double click and complete the installer
