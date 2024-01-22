@@ -54,6 +54,13 @@ bash ~/TouchDriver2022_04_04/ListUSBHapticDevices
 sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 ```
 
+* You may find it easier to add yourself to the “dialout” permissions group, which, on most systems,
+should give you access to com port devices without having to CHMOD each time.
+
+```bash
+sudo adduser surglab dialout
+```
+
 * Configure Touch Devices
 ```bash
 /usr/bin/Touch_Setup
