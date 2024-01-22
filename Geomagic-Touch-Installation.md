@@ -60,6 +60,17 @@ should give you access to com port devices without having to CHMOD each time.
 ```bash
 sudo adduser surglab dialout
 ```
+or
+```bash
+sudo gedit /etc/udev/rule.d/99-gtd.rules
+```
+
+and add the following lines:
+```bash
+KERNEL=="ttyACM[0-9]*", ACTION=="add", ATTRS{idVendor}=="2988", ATTRS{idProduct}=="0302", MODE="777"
+```
+
+Reboot the system.
 
 * Configure Touch Devices
 ```bash
