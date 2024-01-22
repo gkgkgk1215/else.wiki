@@ -10,8 +10,6 @@ sudo apt-get update
 sudo apt-get install build-essential bc curl ca-certificates gnupg2 libssl-dev lsb-release libelf-dev bison flex dwarves zstd libncurses-dev doxygen libncurses-dev kernel-package devscripts
 ```
 
-()
-
 - Check the version of kernel you should install: 
 https://www.kernel.org/pub/linux/kernel/projects/rt/
 
@@ -21,7 +19,7 @@ https://www.kernel.org/pub/linux/kernel/projects/rt/
 uname -r
 ```
 
-- Download the source files. For kernel 5.15, use the followin bash commands: 
+- Download the source files. For kernel 5.15, use the following bash commands: 
 
 ```bash
 cd ~
