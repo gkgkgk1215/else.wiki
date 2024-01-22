@@ -75,12 +75,12 @@ make -j$(nproc) deb-pkg
 sudo dpkg -i ../linux-headers-*.deb ../linux-image-*.deb
 ```
 
-** Verifying the new kernel
+## Verifying the new kernel
 
 - Restart your system. The Grub boot menu should now allow you to choose your newly installed kernel. To see which one is currently being used, see the output of the uname -a command. It should contain the string PREEMPT RT and the version number you chose. Additionally, /sys/kernel/realtime should exist and contain the the number 1.
 
 
-** Allow a user to set real-time permissions for its processes
+## Allow a user to set real-time permissions for its processes
 
 ```bash
 sudo addgroup realtime
