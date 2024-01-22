@@ -97,3 +97,17 @@ sudo usermod -a -G realtime $(whoami)
 @realtime hard priority 99
 @realtime hard memlock 102400
 ```
+
+## Benchmark test
+
+- Reference: https://m.blog.naver.com/PostView.nhn?blogId=alice_k106&logNo=221170259817&proxyReferer=https:%2F%2Fwww.google.com%2F
+
+```bash
+git clone git://git.kernel.org/pub/scm/utils/rt-tests/rt-tests.git
+cd rt-tests
+git checkout stable/v1.0
+sudo apt-get install libnuma-dev
+make all
+make install
+./cyclictest -l100000 -m -n -a0 -t1 -p99 -i400 -h400
+```
