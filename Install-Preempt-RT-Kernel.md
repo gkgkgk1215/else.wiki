@@ -62,9 +62,9 @@ make menuconfig
 
 - The second command brings up a terminal interface in which you can configure the preemption model. Navigate with the arrow keys to General Setup > Preemption Model and select Fully Preemptible Kernel (Real-Time).
 
-After that navigate to Cryptographic API > Certificates for signature checking (at the very bottom of the list) > Provide system-wide ring of trusted keys > Additional X.509 keys for default system keyring
+- After that navigate to Cryptographic API > Certificates for signature checking (at the very bottom of the list) > Provide system-wide ring of trusted keys > Additional X.509 keys for default system keyring
 
-Remove the “debian/canonical-certs.pem” from the prompt and press Ok. Save this configuration to .config and exit the TUI.
+- Remove the “debian/canonical-certs.pem” from the prompt and press Ok. Save this configuration to .config and exit the TUI.
 
 ```bash
 make -j$(nproc) deb-pkg
@@ -87,12 +87,13 @@ sudo addgroup realtime
 sudo usermod -a -G realtime $(whoami)
 ```
 
+- Afterwards, add the following limits to the realtime group in /etc/security/limits.conf:
 
-Afterwards, add the following limits to the realtime group in /etc/security/limits.conf:
-
+```bash
 @realtime soft rtprio 99
 @realtime soft priority 99
 @realtime soft memlock 102400
 @realtime hard rtprio 99
 @realtime hard priority 99
 @realtime hard memlock 102400
+```
