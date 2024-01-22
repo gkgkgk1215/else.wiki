@@ -98,6 +98,9 @@ sudo usermod -a -G realtime $(whoami)
 @realtime hard memlock 102400
 ```
 
+- Reboot the system.
+
+
 ## Benchmark test
 
 - Reference: https://m.blog.naver.com/PostView.nhn?blogId=alice_k106&logNo=221170259817&proxyReferer=https:%2F%2Fwww.google.com%2F
