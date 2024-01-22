@@ -108,6 +108,6 @@ cd rt-tests
 git checkout stable/v1.0
 sudo apt-get install libnuma-dev
 make all
-make install
+sudo make install
 ./cyclictest -l100000 -m -n -a0 -t1 -p99 -i400 -h400
 ```
