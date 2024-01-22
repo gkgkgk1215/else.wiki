@@ -36,7 +36,7 @@ xz -d *.xz
 ```
 
 
-** Verifying file integrity
+## Verifying file integrity
 
 - You can use gpg2 to verify the .tar archives:
 ```bash
@@ -49,7 +49,7 @@ gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys AD85102A6BE1CDFE9BCA8
 gpg2 --verify patch-*.patch.sign
 ```
 
-** Compiling the kernel
+## Compiling the kernel
 
 ```bash
 tar xf linux-*.tar
