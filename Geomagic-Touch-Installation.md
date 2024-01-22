@@ -72,6 +72,14 @@ KERNEL=="ttyACM[0-9]*", ACTION=="add", ATTRS{idVendor}=="2988", ATTRS{idProduct}
 
 Reboot the system.
 
+(Just for reference, the following commands are needed when applying udev rules:
+```bash
+udevadm info -a -n /dev/ttyACM1
+sudo udevadm control --reload-rules && sudo service udev restart && sudo udevadm trigger
+```
+
+
+
 * Configure Touch Devices
 ```bash
 /usr/bin/Touch_Setup
