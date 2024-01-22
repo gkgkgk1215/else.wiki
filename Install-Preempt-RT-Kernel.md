@@ -1,7 +1,7 @@
 - Reference: https://frankaemika.github.io/docs/installation_linux.html
 
 
-** Download the kernel
+*** Download the kernel
 
 - Install the necessary dependencies:
 
