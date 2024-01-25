@@ -5,7 +5,7 @@ Download .deb files in the website: https://www.baslerweb.com/ko/downloads/softw
 ```bash
 cd ~/Downloads
 sudo apt-get install ./pylon_*.deb ./codemeter*.deb
-sudo /opt/pylon/share/pylon/setup-usb.sh   # udev-rules to set up permissions for Basler USB cameras
+sudo bash /opt/pylon/share/pylon/setup-usb.sh   # udev-rules to set up permissions for Basler USB cameras
 ```
 During the installation, an environment variable required for pylon GenTL
 producers and a permission file for Basler USB cameras are installed
