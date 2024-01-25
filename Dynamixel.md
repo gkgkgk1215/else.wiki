@@ -28,7 +28,7 @@ Clone repo and install Python modules for Dynamixel
 cd ~
 git clone https://github.com/ROBOTIS-GIT/DynamixelSDK.git
 cd ~/DynamixelSDK/python/
-python3 setup.py install   # super privilege might be required
+sudo python3 setup.py install
 ```
 
 Test with examples
