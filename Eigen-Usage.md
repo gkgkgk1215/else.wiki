@@ -45,6 +45,13 @@ std::cout << rot_des.angle() << std::endl;
 std::cout << rot_des.axis() << std::endl;
 ```
 
+* From (pos, rot_vec) to a generalized coordinate in task space 
+```bash
+Eigen::Matrix<double, 6, 1> x_des;
+x_des.block<3,1>(0,0) = Eigen::Vector3d(position_des);
+x_des.block<3,1>(3,0) = Eigen::Vector3d(rot_des.axis()*rot_des.angle());
+```
+
 # IO Format
 * Printing transform
 ```bash
