@@ -1,4 +1,4 @@
-** From std::array to Eigen::Matrix
+* From std::array to Eigen::Matrix
 ```bash
 Eigen::Map<Eigen::Matrix<double, 4, 4, Eigen::RowMajor>> T(T_init.data());
 Eigen::Matrix4d T = Eigen::Map<Eigen::Matrix<double,4,4,Eigen::RowMajor>>(T_init.data());
