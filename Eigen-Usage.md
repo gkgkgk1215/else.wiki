@@ -1,0 +1,17 @@
+```bash
+
+** From std::array to Eigen::Matrix
+Eigen::Map<Eigen::Matrix<double, 4, 4, Eigen::RowMajor>> T(T_init.data());
+Eigen::Matrix4d T = Eigen::Map<Eigen::Matrix<double,4,4,Eigen::RowMajor>>(T_init.data());
+Eigen::Matrix4d T(Eigen::Matrix<double,4,4,Eigen::RowMajor>::Map(T_init.data()));
+Eigen::Affine3d T(Eigen::Matrix4d::Map(T_init.data()));
+
+** From Eigen::Affine3d to Pose::Stamped
+position_des = T.translation();
+orientation_des = T.rotation();
+
+** From T
+Eigen::Matrix4d T_des;
+T_des.setIdentity();
+T_des.block<3,3>(0,0) = Eigen::Matrix3d(orientation_des);
+T_des.block<3,1>(0,3) = Eigen::Vector3d(position_des);
