@@ -38,6 +38,8 @@ for (size_t i=0; i<16; i++)
 ```bash
 Eigen::AngleAxisd rot_des;
 rot_des = Eigen::Quaterniond(orientation_des);
+std::cout << rot_des.angle() << std::endl;
+std::cout << rot_des.axis() << std::endl;
 ```
 
 # IO Format
