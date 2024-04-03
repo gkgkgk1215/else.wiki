@@ -17,7 +17,7 @@ orientation_des = T.rotation();  // orientation_des in quaternion
 or
 
 Eigen::Vector3d position(T.translation());
-Eigen::Quaterniond orientation(T.linear());
+Eigen::Quaterniond orientation(T.linear());  // T.linear() is rotation matrix
 ```
 
 * From Pose::Stamped to Eigen::Matrix
