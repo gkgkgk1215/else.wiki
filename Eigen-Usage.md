@@ -6,13 +6,13 @@ Eigen::Matrix4d T(Eigen::Matrix<double,4,4,Eigen::RowMajor>::Map(T_init.data()))
 Eigen::Affine3d T(Eigen::Matrix4d::Map(T_init.data()));
 ```
 
-** From Eigen::Affine3d to Pose::Stamped
+* From Eigen::Affine3d to Pose::Stamped
 ```bash
 position_des = T.translation();
 orientation_des = T.rotation();
 ```
 
-** From T
+* From T
 ```bash
 Eigen::Matrix4d T_des;
 T_des.setIdentity();
