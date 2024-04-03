@@ -13,6 +13,11 @@ Eigen::Affine3d T(Eigen::Matrix4d::Map(T_init.data()));
 ```bash
 position_des = T.translation();
 orientation_des = T.rotation();  // orientation_des in quaternion
+
+or
+
+Eigen::Vector3d position(T.translation());
+Eigen::Quaterniond orientation(T.linear());
 ```
 
 * From Pose::Stamped to Eigen::Matrix
