@@ -19,3 +19,11 @@ T_des.setIdentity();
 T_des.block<3,3>(0,0) = Eigen::Matrix3d(orientation_des);
 T_des.block<3,1>(0,3) = Eigen::Vector3d(position_des);
 ```
+
+*** IO Format
+* Printing transform
+```bash
+Eigen::IOFormat CleanFmt(4, 0, ", ", "\n", "[", "]");
+std::string sep = "\n----------------------------------------\n";
+std::cout << T_des.format(CleanFmt) << sep;
+```
