@@ -18,6 +18,8 @@ or
 
 Eigen::Vector3d position(T.translation());
 Eigen::Quaterniond orientation(T.linear());  // orientation in quaternion (T.linear() means matrix, i.e. rotation matrix)
+std::cout << position << std::endl;
+std::cout << orientation.coeff() << std::endl;
 ```
 
 * From Pose::Stamped to Eigen::Matrix
@@ -26,6 +28,7 @@ Eigen::Matrix4d T_des;
 T_des.setIdentity();
 T_des.block<3,3>(0,0) = Eigen::Matrix3d(orientation_des);  // orientation_des in quaternion
 T_des.block<3,1>(0,3) = Eigen::Vector3d(position_des);
+std::cout << T_des << std::endl;
 ```
 
 * From Eigen::Matrix4d to std::array<double, 16> (Should be better way for conversion)
