@@ -12,15 +12,21 @@ Eigen::Affine3d T(Eigen::Matrix4d::Map(T_init.data()));
 * From Eigen::Affine3d to Pose::Stamped
 ```bash
 position_des = T.translation();
-orientation_des = T.rotation();
+orientation_des = T.rotation();  // orientation_des in quaternion
 ```
 
 * From Pose::Stamped to Eigen::Matrix
 ```bash
 Eigen::Matrix4d T_des;
 T_des.setIdentity();
-T_des.block<3,3>(0,0) = Eigen::Matrix3d(orientation_des);
+T_des.block<3,3>(0,0) = Eigen::Matrix3d(orientation_des);  // orientation_des in quaternion
 T_des.block<3,1>(0,3) = Eigen::Vector3d(position_des);
+```
+
+* From Eigen::Matrix4d to std::array<double, 16> (Should be better way for conversion)
+```bash
+for (size_t i=0; i<16; i++)
+  T_des[i] = T_des_temp.data()[i];
 ```
 
 # IO Format
