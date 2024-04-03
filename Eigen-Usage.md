@@ -34,6 +34,12 @@ for (size_t i=0; i<16; i++)
   T_des[i] = T_des_temp.data()[i];
 ```
 
+* From Quaterniond to AngleAxisd
+```bash
+Eigen::AngleAxisd rot_des;
+rot_des = Eigen::Quaterniond(orientation_des);
+```
+
 # IO Format
 * Printing transform
 ```bash
