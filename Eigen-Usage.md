@@ -12,7 +12,7 @@ position_des = T.translation();
 orientation_des = T.rotation();
 ```
 
-* From T
+* From Pose::Stamped to Eigen::Matrix
 ```bash
 Eigen::Matrix4d T_des;
 T_des.setIdentity();
