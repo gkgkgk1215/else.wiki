@@ -58,6 +58,12 @@ std::vector<std::array<double, 6>> x_des;
 Eigen::Matrix<double, 6, 1>::Map(x_des[0].data()) = x_des_;
 ```
 
+* From Eigen::Vector to Eigen::Quaternion
+```bash
+Eigen::Vector3d orientation_temp;
+orientation_temp << x[3], x[4], x[5];
+Eigen::Quaterniond orientation(Eigen::AngleAxisd(orientation_temp.norm(), orientation_temp.normalized()));
+```
 
 # IO Format
 * Printing transform
