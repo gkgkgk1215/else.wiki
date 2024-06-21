@@ -53,11 +53,11 @@
 
 # GRUB 복구
 
-- Try Ubuntu.
-- Open terminal and make sure you are connected to the internet.
-- sudo add-apt-repository ppa:yannubuntu/boot-repair
-- sudo apt-get update
-- sudo apt-get install boot-repair
-- Open menu-bootrepair-recommended repair
-- After a while, "yes", then "ok"
+   - Try Ubuntu.
+   - Open terminal and make sure you are connected to the internet.
+   - sudo add-apt-repository ppa:yannubuntu/boot-repair
+   - sudo apt-get update
+   - sudo apt-get install boot-repair
+   - Open menu-bootrepair-recommended repair
+   - After a while, "yes", then "ok"
 
