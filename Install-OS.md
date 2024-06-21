@@ -61,3 +61,25 @@
    - Open menu-bootrepair-recommended repair
    - After a while, "yes", then "ok"
 
+# Nouveau
+
+   - 우분투 리눅스에서 X Org Server와 연관
+   - NVIDIA계열의 그래픽 카드(특히 노트북에서 문제가 자주 있음)를 사용하는 제품에서 추가 드라이버로 기본 Live CD에도 들어가는 드라이버라고 함.
+   - 이 드라이버가 NVIDIA 제품과 호환성이 매우 좋지 않아 X Server 로드를 방해하고, 심지어는 Kernel Panic을 일으키기도 한다고 함.
+   - UEFI로 부팅하게 될 경우, Install Ubuntu나 Trying Ubuntu with Install 메뉴에서 키보드 E를 누르면 위 화면처럼 부팅 옵션을 수정할 수 있는 화면을 보여줍니다. 위 화면과 실제 내용이 다를 수 있지만 흡사합니다. 여기서 quiet splash 부분 옆에 nomodeset을 추가로 입력한 후 키보드 F10을 눌러 부팅합니다.
+   - 또는, 부팅 메뉴-recovery에서 failsafeX 메뉴를 선택한 후 OK합니다. 그러면 nouveau OFF 상태로 부팅됩니다.
+   - vim 혹은 nano 등의 에디터를 이용하여 /etc/modprobe.d/blacklist-nouveau.conf 라는 이름의 파일을 생성하고 다음 내용을 추가하면 영구적으로 끌 수 있음.
+
+[ref] https://blog.neonkid.xyz/66
+
+# Trouble Handling
+
+   - 우분투 듀얼부팅 설치 도중 GRUB을 설치할 수 없다는 fatal 에러가 발생하며 설치가 중단됨. (부팅 디스크의 형태 MBR, GPT에 상관없이)
+   - ASUS ROG GU603ZX 노트북에서 BIOS를 업데이트한 이후 우분투 20.04 설치 성공. (정확한 원인은 파악할수 없었음)
+   - 그래픽 카드는 sudo apt-get install nvidia-drivers-... 535
+
+
+
+
+
+
