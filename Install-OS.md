@@ -13,14 +13,14 @@
 
 4. 파티션 나누기, 설정
   0) efi : 500M
-주(primary), 시작(beginning), efi
-        ㄴ (내 경우) efi 가 설정되어야지만 파티션 작업 진행됨
+     주(primary), 시작(beginning), efi
+     (내 경우, efi 가 설정되어야지만 파티션 작업 진행됨)
   1) 부트 : 500M
-주(primary), 시작(beginning), Ext4 저널링 파일시스템, /boot
+     주(primary), 시작(beginning), Ext4 저널링 파일시스템, /boot
   2) 스왑 : 메모리 2배 : 20G
-주(primary), 시작(beginning), 스왑(Swap area)
+     주(primary), 시작(beginning), 스왑(Swap area)
   3) 루트 : 64G
-      논리(Logical), 시작(beginning), Ext4 저널링 파일시스템, /
-        ㄴ 나중에라도 더 많은 파티션을 할당할 수 있도록 논리를 선택
+     논리(Logical), 시작(beginning), Ext4 저널링 파일시스템, /
+     (나중에라도 더 많은 파티션을 할당할 수 있도록 논리를 선택)
   4) 홈 : 나머지
-      논리(Logical), 시작(beginning), Ext4 저널링 파일시스템, /home
+     논리(Logical), 시작(beginning), Ext4 저널링 파일시스템, /home
