@@ -3,6 +3,7 @@ Check the recommended drivers
 ```
 ubuntu-drivers devices
 sudo apt-get install nvidia-driver-470
+sudo apt-get install nvidia-driver-535  // for my laptop (ASUS ROG GU603ZX)
 ```
 
 # ROS
