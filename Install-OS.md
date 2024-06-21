@@ -72,7 +72,7 @@
 
 [ref] https://blog.neonkid.xyz/66
 
-# Trouble Handling
+# Trouble Shooting
 
    - 우분투 듀얼부팅 설치 도중 GRUB을 설치할 수 없다는 fatal 에러가 발생하며 설치가 중단됨. (부팅 디스크의 형태 MBR, GPT에 상관없이)
    - ASUS ROG GU603ZX 노트북에서 BIOS를 업데이트한 이후 우분투 20.04 설치 성공. (정확한 원인은 파악할수 없었음)
