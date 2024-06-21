@@ -51,4 +51,13 @@
 
    * 마지막으로 'DiskPart가 선택한 파티션을 성공적으로 삭제했습니다'라는 메시지가 표시되면 "exit"를 입력하여 창을 닫습니다.
 
+# GRUB 복구
+
+- Try Ubuntu.
+- Open terminal and make sure you are connected to the internet.
+- sudo add-apt-repository ppa:yannubuntu/boot-repair
+- sudo apt-get update
+- sudo apt-get install boot-repair
+- Open menu-bootrepair-recommended repair
+- After a while, "yes", then "ok"
 
