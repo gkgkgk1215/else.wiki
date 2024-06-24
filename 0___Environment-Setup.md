@@ -1,7 +1,7 @@
 # Graphics Driver (confirmed in Ubuntu 20.04)
 Search the compatible driverss in NVIDIA Webpage.
 
-for my laptop (ASUS ROG GU603ZX, NVIDIA Geforce 3080 Ti)
+My laptop (ASUS ROG GU603ZX) uses NVIDIA Geforce 3080 Ti and compatible with 520 drivers.
 ```
 sudo apt-get install nvidia-driver-520  // 
 ```
