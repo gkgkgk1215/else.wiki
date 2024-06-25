@@ -2,7 +2,7 @@
 Search suitable version of linux drivers on the NVIDA webpage
 
 ```bash
-sudo apt-get install nvidia-driver-515
+sudo apt-get install nvidia-driver-535
 ```
 
 # ROS
