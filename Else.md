@@ -143,13 +143,3 @@ sudo dpkg --configure -a
 sudo apt-get install gnuplot libgnuplot-iostream-dev
 ```
 
-# Install Different Versions of GCC 
-```bash
-gcc --version
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-sudo apt-get install gcc-13 g++-13
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-13 110 --slave /usr/bin/g++ g++ /usr/bin/g++-13
-sudo update-alternatives --config gcc
-```
-
