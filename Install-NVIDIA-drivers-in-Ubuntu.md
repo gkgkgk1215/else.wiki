@@ -41,7 +41,7 @@ init 3
 
 ```bash
 sudo apt-get install build-essential
-sudo sh NVIDIA-XXXXX.run
+sudo ./NVIDIA-XXXXX.run
 ```
 
 * Reboot your computer and you’re good to go.. 🙂
