@@ -1,14 +1,3 @@
-# Graphics Driver (confirmed in Ubuntu 20.04)
-Search the compatible driverss in NVIDIA Webpage.
-
-My laptop (ASUS ROG GU603ZX) uses NVIDIA Geforce 3080 Ti and compatible with 520 drivers.
-```
-sudo apt-get install nvidia-driver-520  // 
-```
-
-
-
-
 # ROS
 Install instructions [here](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
