@@ -29,7 +29,7 @@ $ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
 $ update-initramfs -u
 ```
 
-* Reboot Ubuntu again and follow step 3 & 4 again.
+* Reboot Ubuntu again and enter “root console” following the above steps.
 
 * Change to init 3
 
