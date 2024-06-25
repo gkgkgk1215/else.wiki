@@ -1,4 +1,11 @@
 # ROS
+Search suitable version of linux drivers on the NVIDA webpage
+
+```bash
+sudo apt-get install nvidia-driver-515
+```
+
+# ROS
 Install instructions [here](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
 # Anaconda Install
