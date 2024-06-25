@@ -42,7 +42,8 @@ $ init 3
 ```bash
 $ sudo sh NVIDIA-XXXXX.run
 ```
-If the "gcc" error occurs, install gcc referring to the following bash.
+
+* If the "gcc" error occurs, install gcc referring to the following bash.
 
 * Reboot your computer and you’re good to go.. 🙂
 
