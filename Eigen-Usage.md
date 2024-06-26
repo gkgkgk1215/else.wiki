@@ -65,6 +65,12 @@ orientation_temp << x[3], x[4], x[5];
 Eigen::Quaterniond orientation(Eigen::AngleAxisd(orientation_temp.norm(), orientation_temp.normalized()));
 ```
 
+* From std::array to Eigen::Matrix
+```bash
+q_act_ = Eigen::Matrix<double, 7, 1>::Map(q_act.data());
+Eigen::Map<Eigen::Matrix<double, 7, 1>> q_act_(q_act.data());
+```
+
 # IO Format
 * Printing transform
 ```bash
