@@ -1,12 +1,12 @@
-** Install dependencies
+## Install dependencies
 
 ```bash
 sudo apt install build-essential cmake mesa-common-dev mesa-utils freeglut3-dev python3-dev python3-venv git-core ninja-build
 ```
 
-** Download source from the website:  https://vtk.org/download/
+## Download source from the website:  https://vtk.org/download/
 
-** Extract and install
+## Extract and install
 
 ```bash
 cd ~/Downloads
