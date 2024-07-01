@@ -4,9 +4,11 @@
 sudo apt install build-essential cmake mesa-common-dev mesa-utils freeglut3-dev python3-dev python3-venv git-core ninja-build
 ```
 
-## Download source from the website:  https://vtk.org/download/
+## Install VTK
 
-## Extract and install
+Download source file from website:  https://vtk.org/download/
+
+Extract and install
 
 ```bash
 cd ~/Downloads
