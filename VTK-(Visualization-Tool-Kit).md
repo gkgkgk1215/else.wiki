@@ -16,6 +16,6 @@ sudo tar -zxvf VTK-9.3.0.tar.gz -C /opt/
 cd /opt/VTK-9.3.0/
 sudo mkdir build && cd build
 sudo cmake -DVTK_RENDERING_BACKEND=OpenGL ..
-sudo make -j6
+sudo make -j8
 sudo make install
 ```
