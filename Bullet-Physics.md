@@ -1,3 +1,5 @@
+Download source from repo and install.
+
 ```bash
 cd /opt && sudo mkdir bullet_physics
 sudo chown minho bullet_physics && cd bullet_physics
