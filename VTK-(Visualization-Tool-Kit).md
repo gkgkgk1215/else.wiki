@@ -1,16 +1,13 @@
 # VTK
 
-## Install dependencies
-
+* Install dependencies
 ```bash
 sudo apt install build-essential cmake mesa-common-dev mesa-utils freeglut3-dev python3-dev python3-venv git-core ninja-build
 ```
 
-## Install VTK
+* Download source file from website:  https://vtk.org/download/
 
-Download source file from website:  https://vtk.org/download/
-
-Extract and install
+* Extract and install
 
 ```bash
 cd ~/Downloads
@@ -24,7 +21,7 @@ sudo make install
 
 # Bullet Physics
 
-Download source from repo and install.
+* Download source from repo and install.
 
 ```bash
 cd /opt && sudo mkdir bullet_physics
