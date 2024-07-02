@@ -22,7 +22,7 @@ sudo make install
 * To install modules for Python,
 ```bash
 conda activate minho
-pip install vtk-module
+pip install vtk
 ```
 
 
