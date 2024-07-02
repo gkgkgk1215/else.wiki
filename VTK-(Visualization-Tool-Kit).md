@@ -19,6 +19,13 @@ sudo make -j8
 sudo make install
 ```
 
+* To install modules for Python,
+```bash
+conda activate minho
+pip install vtk-module
+```
+
+
 # Bullet Physics
 
 * Download source from repo and install.
