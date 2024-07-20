@@ -1,10 +1,18 @@
 # Graphics Driver
 Search suitable version of linux drivers on the NVIDA webpage
 
+**(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
+
+* Binary installer is recommended for the use of PyTorch
+
+* For ASUS laptop (Rtx 3080 ti), download "NVIDIA-Linux-x86_64-535.183.01.run"
+
 ```bash
-sudo apt-get install nvidia-driver-535  (CUDA 12.2 included, not officially supported by PyTorch)
-sudo apt-get install nvidia-driver-525  (
+cd ~/Download
+chmod +x NVIDIA-Linux-x86_64-535.183.01.run
+sudo ./NVIDIA-Linux-x86_64-535.183.01.run
 ```
+
 
 # ROS
 Install instructions [here](http://wiki.ros.org/noetic/Installation/Ubuntu)
