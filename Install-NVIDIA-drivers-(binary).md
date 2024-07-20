@@ -46,6 +46,11 @@ sudo apt-get install build-essential
 sudo ./NVIDIA-XXXXX.run
 ```
 
+* (Not tested) You can add the following options.
+```bash
+sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-license --disable-nouveau --no-cc-version-check --install-libglvnd
+```
+
 * Reboot your computer and you’re good to go.. 🙂
 
 
