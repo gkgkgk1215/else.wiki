@@ -70,29 +70,6 @@ sudo reboot
 nvidia-smi
 ```
 
-
-### Install PyTorch
-
-* Find Version suitable for CUDA Version.
-
-https://pytorch.org/get-started/previous-versions/
-
-For CUDA 9.0,
-
-```bash
-pip install torch==1.1.0
-pip install torchvision==0.3.0
-```
-
-* Downgrade the version of pillow.
-
-```bash
-pip uninstall pillow
-pip install pillow==6.1
-```
-
-
-
 # Install from source
 
 * First, go to the Nvidia website and download the newest Nvidia driver compatible with your graphics card series.
