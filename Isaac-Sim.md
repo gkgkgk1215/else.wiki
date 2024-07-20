@@ -1,4 +1,4 @@
-Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_installation.html
+* Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_installation.html
 
 * Install NVIDIA Driver
 
