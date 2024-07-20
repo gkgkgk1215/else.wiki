@@ -72,6 +72,7 @@ nvidia-smi
 * Select CUDA Version that fits your graphics driver and download it.
 * For both the SRI desktop and laptop (ASUS ROG GU603ZX with NVIDIA Geforce 3080 Ti), Cuda 11.0 is compatible: https://developer.nvidia.com/cuda-11.0-download-archive
 
+* Use binary install as .deb automatically install the new graphics driver which we do not want to. 
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
 
 ```bash
@@ -79,12 +80,14 @@ sudo service lightdm stop
 ```
 
 * Go to the download path and run.
-* Follow guidelines of CUDA installer
-* **Select 'No' when asked to install the graphics driver.**
 ```bash
 chmod +x cuda_9.0.176_384.81_linux.run
 sudo ./cuda_9.0.176_384.81_linux.run
 ```
+
+* Follow guidelines of CUDA installer
+* **Select 'No' when asked to install the graphics driver.**
+
 
 * Edit .bashrc
 
