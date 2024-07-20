@@ -7,11 +7,7 @@ Search suitable version of linux drivers on the NVIDA webpage
 
 * For ASUS laptop (Rtx 3080 ti), download "NVIDIA-Linux-x86_64-535.183.01.run"
 
-```bash
-cd ~/Download
-chmod +x NVIDIA-Linux-x86_64-535.183.01.run
-sudo ./NVIDIA-Linux-x86_64-535.183.01.run
-```
+* Proceed the next step following: 
 
 
 # ROS
