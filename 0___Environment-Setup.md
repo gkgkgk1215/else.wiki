@@ -3,7 +3,7 @@
 
 * Search suitable version of linux drivers on the NVIDA webpage
 
-**(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
+* **(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
 
 * Binary installer is recommended for the use of PyTorch
 
