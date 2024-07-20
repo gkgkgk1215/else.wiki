@@ -22,10 +22,10 @@ Create conda environment (Don't run this line if you want to install DeepLabCut 
 conda create -n minho python=3.8
 conda create -n minho python=3.10 (for Isaac Lab)
 ```
-Copy libraries for ROS (dVRK)
+Copy libraries for ROS, etc
 ```
 cd /usr/lib/python3/dist-packages/
-cp sip* rospkg* catkin_pkg* pypars* yaml* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* ~/anaconda3/envs/minho/lib/python3.8/site-packages/ -rf
+cp sip* rospkg* catkin_pkg* pypars* yaml* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* ~/anaconda3/envs/minho/lib/python3.xx/site-packages/ -rf
 ```
 
 # PyCharm
