@@ -1,4 +1,4 @@
-* **If possible, I recommend installing ROS prior to the followings.**
+* **It is recommended to install ROS prior to the followings.**
 
 Laptop: ASUS ROG GU603ZX uses NVIDIA Geforce 3080 Ti (2024. 07. 21)
 
