@@ -1,6 +1,8 @@
 * **If possible, I recommend installing ROS prior to the followings.**
 
-# Install from apt
+Laptop: ASUS ROG GU603ZX uses NVIDIA Geforce 3080 Ti (2024. 07. 21)
+
+# Install using apt
 
 ### Pre-setup
 
