@@ -2,8 +2,9 @@ Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_i
 
 ## Install NVIDIA Driver
 
-* https://github.com/gkgkgk1215/else/wiki/0___Environment-Setup#graphics-driver
-* 
+Either "apt install" or "binary install" works.
+* apt install: https://github.com/gkgkgk1215/else/wiki/0___Environment-Setup#graphics-driver
+* binary install: 
 
 ## Install Anaconda
 
