@@ -1,5 +1,7 @@
 # Graphics Driver
-Search suitable version of linux drivers on the NVIDA webpage
+* My laptop: ASUS ROG GU603ZX uses NVIDIA Geforce 3080 Ti
+
+* Search suitable version of linux drivers on the NVIDA webpage
 
 **(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
 
