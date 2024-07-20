@@ -2,7 +2,8 @@
 Search suitable version of linux drivers on the NVIDA webpage
 
 ```bash
-sudo apt-get install nvidia-driver-535
+sudo apt-get install nvidia-driver-535  (CUDA 12.2 included, not officially supported by PyTorch)
+sudo apt-get install nvidia-driver-525  (
 ```
 
 # ROS
