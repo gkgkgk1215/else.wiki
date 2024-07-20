@@ -1,4 +1,4 @@
-# ROS
+# Graphics Driver
 Search suitable version of linux drivers on the NVIDA webpage
 
 ```bash
