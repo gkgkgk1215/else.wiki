@@ -5,7 +5,7 @@
 * Use binary install as .deb automatically install the new graphics driver which we do not want to. 
 * For both the SRI desktop and laptop (ASUS ROG GU603ZX with NVIDIA Geforce 3080 Ti), Cuda 11.0 is compatible: https://developer.nvidia.com/cuda-11.0-download-archive
 
-* **PyTorch is not officially compatible with Cuda 12.2
+* **PyTorch is not officially compatible with Cuda 12.2**
 
 
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
