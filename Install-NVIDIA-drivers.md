@@ -86,20 +86,3 @@ pip install torchvision==0.3.0
 pip uninstall pillow
 pip install pillow==6.1
 ```
-
-### cuDNN Install (Find version that matches with the installed CUDA)
-* cuDNN 8.0.4 is compatible at the SRI desktop
-
-https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html
-
-### Bug report
-* If you are using RTX graphics driver, possibly you encounter "CUDNN_STATUS_INTERNAL_ERROR" or cudnn initialize error.
-Putting the following in the .bash file would resolve the problem.
-
-```bash
-export TF_FORCE_GPU_ALLOW_GROWTH=true
-```
-
-### Reference
-
-http://www.kwangsiklee.com/2017/07/%EC%9A%B0%EB%B6%84%ED%88%AC-16-04%EC%97%90%EC%84%9C-cuda-%EC%84%B1%EA%B3%B5%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/
