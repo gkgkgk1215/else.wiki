@@ -1,4 +1,4 @@
-### CUDA install
+# CUDA install
 
 * Check compatibility:  https://docs.nvidia.com/deploy/cuda-compatibility/#minor-version-compatibility
 * Select CUDA Version that fits your graphics driver and download it.
@@ -36,7 +36,7 @@ export PATH=$PATH:/usr/local/cuda-9.0/bin
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-9.0/lib64 
 ```
 
-### Verify CUDA
+# Verify CUDA
 ```bash
 git clone https://github.com/NVIDIA/cuda-samples
 cd ~/cuda-samples/Samples/0_Introduction/asyncAPI/
