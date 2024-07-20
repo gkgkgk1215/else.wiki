@@ -11,7 +11,8 @@ conda activate minho
 
 ## Install PyTorch
 ```bash
-conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch-nightly -c nvidia
+conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch-nightly -c nvidia (depreciated)
+pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
 ```
 
 * Verify PyTorch
