@@ -21,3 +21,8 @@ import torch
 print(torch.cuda.is_available())
 print(torch.__version__)
 ```
+
+## Install Isaac Sim
+```bash
+pip install isaacsim-rl isaacsim-replicator isaacsim-extscache-physics isaacsim-extscache-kit-sdk isaacsim-extscache-kit isaacsim-app --extra-index-url https://pypi.nvidia.com
+```
