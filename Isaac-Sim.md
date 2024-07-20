@@ -18,4 +18,5 @@ conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch-nightl
 ```bash
 import torch
 print(torch.cuda.is_available())
+print(torch.__version__)
 ```
