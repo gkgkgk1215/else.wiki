@@ -106,24 +106,25 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-9.0/lib64
 
 ### Verify CUDA
 ```bash
-cd ~/NVIDIA_CUDA-9.0_Samples
+git clone https://github.com/NVIDIA/cuda-samples
+cd ~/cuda-samples/Samples/0_Introduction/asyncAPI/
 make
-cd 0_Simple/asyncAPI/
 ./asyncAPI
 ```
 
 * Successfully installed if you can see the below messages.
 
 ```bash
-GPU Device 0: "GeForce 940MX" with compute capability 5.0
+[./asyncAPI] - Starting...
+GPU Device 0: "Ampere" with compute capability 8.6
 
-CUDA device [GeForce 940MX]
-time spent executing by the GPU: 93.61
-time spent by CPU in CUDA calls: 0.03
-CPU executed 412872 iterations while waiting for GPU to finish
+CUDA device [NVIDIA GeForce RTX 3080 Ti Laptop GPU]
+time spent executing by the GPU: 11.00
+time spent by CPU in CUDA calls: 5.32
+CPU executed 90042 iterations while waiting for GPU to finish
 ```
 
-* or just type `nvcc --version'
+* or just type `nvcc --version' or `nvidia-smi`
 
 * Change configuration of "Software & Updates"
 
