@@ -70,9 +70,7 @@ nvidia-smi
 
 * Check compatibility:  https://docs.nvidia.com/deploy/cuda-compatibility/#minor-version-compatibility
 * Select CUDA Version that fits your graphics driver and download it.
-* For both the SRI desktop and laptop, Cuda 11.0 is compatible.
-
-https://developer.nvidia.com/cuda-11.0-download-archive
+* For both the SRI desktop and laptop, Cuda 11.0 is compatible: https://developer.nvidia.com/cuda-11.0-download-archive
 
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
 
