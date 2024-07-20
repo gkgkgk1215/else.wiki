@@ -9,9 +9,13 @@
 
 * For ASUS laptop (Rtx 3080 ti), download "NVIDIA-Linux-x86_64-535.183.01.run"
 
+* 535 supports RTX 3080 ti (laptop) driver:
+
 ```bash
-sudo apt-get install nvidia-driver-535 (for RTX 3080 ti)
+sudo apt-get install nvidia-driver-535
 ```
+
+* "apt installer" includes CUDA installation. CUDA 12.2 is included in 535
 
 
 # ROS
