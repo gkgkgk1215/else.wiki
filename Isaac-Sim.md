@@ -23,6 +23,8 @@ print(torch.__version__)
 ```
 
 ## Install Isaac Sim
+
+* Install the Isaac Sim packages necessary for running Isaac Lab:
 ```bash
 pip install isaacsim-rl isaacsim-replicator isaacsim-extscache-physics isaacsim-extscache-kit-sdk isaacsim-extscache-kit isaacsim-app --extra-index-url https://pypi.nvidia.com
 ```
