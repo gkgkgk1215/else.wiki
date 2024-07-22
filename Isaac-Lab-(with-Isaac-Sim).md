@@ -58,5 +58,19 @@ conda activate minho
 ```
 
 * Verify the installation
+
+Input the following lines in the bash file:
+
 ```bash
-conda activate minho
+# Isaac Sim root directory
+export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
+# Isaac Sim python executable
+export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
+```
+
+Launch Isaac Sim
+```bash
+# note: you can pass the argument "--help" to see all arguments possible.
+${ISAACSIM_PATH}/isaac-sim.sh
+```
+
