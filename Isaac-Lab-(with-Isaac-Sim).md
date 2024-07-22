@@ -31,4 +31,28 @@ print(torch.__version__)
 
 ## Install Isaac Lab
 
-# Install Isaac Lab
+* Clone
+```bash
+git clone https://github.com/isaac-sim/IsaacLab.git
+```
+
+* Create Isaac Sim Symbolic Link
+
+```bash
+cd IsaacLab
+ls -s /home/minho/.local/share/ov/pkg/isaac-sim-2023.1.1/ _isaac_sim
+```
+
+* Setting up the conda environment (optional)
+
+```bash
+./isaaclab.sh --conda minho
+```
+
+* Installation
+
+```bash
+sudo apt install cmake build-essential
+conda activate minho
+./isaaclab.sh --install
+```
