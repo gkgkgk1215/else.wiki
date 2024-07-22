@@ -24,7 +24,7 @@ print(torch.__version__)
 
 ## Install Isaac Sim
 
-* Install the Isaac Sim packages necessary for running Isaac Lab:
-```bash
-pip install isaacsim-rl isaacsim-replicator isaacsim-extscache-physics isaacsim-extscache-kit-sdk isaacsim-extscache-kit isaacsim-app --extra-index-url https://pypi.nvidia.com
-```
+* Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/installation/install_workstation.html
+
+* It is recommended to install through Omniverse.
+* "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
