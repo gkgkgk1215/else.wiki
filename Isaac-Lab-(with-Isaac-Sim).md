@@ -28,3 +28,7 @@ print(torch.__version__)
 
 * It is recommended to install through Omniverse.
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
+
+## Install Isaac Lab
+
+# Install Isaac Lab
