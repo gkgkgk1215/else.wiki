@@ -57,9 +57,7 @@ conda activate minho
 ./isaaclab.sh --install
 ```
 
-* Verify the installation
-
-Input the following lines in the bash file:
+* Input the following lines in the bash file:
 
 ```bash
 # Isaac Sim root directory
@@ -68,9 +66,21 @@ export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
 
-Launch Isaac Sim
+* Check that the simulator runs as expected:
 ```bash
 # note: you can pass the argument "--help" to see all arguments possible.
 ${ISAACSIM_PATH}/isaac-sim.sh
 ```
+
+* Check that the simulator runs from a standalone python script:
+```bash
+# checks that python path is set correctly
+${ISAACSIM_PYTHON_EXE} -c "print('Isaac Sim configuration is now complete.')"
+# checks that Isaac Sim can be launched from python
+${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/add_cubes.py
+```
+
+
+
+
 
