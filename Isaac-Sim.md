@@ -5,19 +5,7 @@
 * It is recommended to install through Omniverse.
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
 
-## Install Anaconda
-* Create environment
-```bash
-conda remove --name isaac-sim --all
-conda env create -f environment.yml
-conda activate isaac-sim
-
-cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1
-source setup_conda_env.sh
-```
-
 ## Install NVIDIA Driver, CUDA
-
 
 ## Verify the Isaac Sim installation
 
@@ -42,6 +30,18 @@ ${ISAACSIM_PYTHON_EXE} -c "print('Isaac Sim configuration is now complete.')"
 # checks that Isaac Sim can be launched from python
 ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/add_cubes.py
 ```
+
+## Setup Anaconda environment
+* Create environment
+```bash
+conda remove --name isaac-sim --all
+conda env create -f environment.yml
+conda activate isaac-sim
+
+cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1
+source setup_conda_env.sh
+```
+
 
 ## Install PyTorch (deprecated)
 ```bash
