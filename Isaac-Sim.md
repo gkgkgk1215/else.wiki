@@ -36,7 +36,7 @@ ${ISAACSIM_PYTHON_EXE} -c "print('Isaac Sim configuration is now complete.')"
 ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/add_cubes.py
 ```
 
-## Install PyTorch
+## Install PyTorch (deprecated)
 ```bash
 (testing) conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch-nightly -c nvidia
 pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
