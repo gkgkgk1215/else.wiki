@@ -29,6 +29,16 @@ print(torch.__version__)
 * It is recommended to install through Omniverse.
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
 
+* After the installation, setup python environment for VS Code:
+* Open .json and copy and paste from the following:
+```bash
+cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1/.vscode
+gedit setting.json
+```
+
+
+
+
 ## Install Isaac Lab
 
 * Clone
@@ -65,6 +75,7 @@ export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
 # Isaac Sim python executable
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
+
 
 ## Verify the Isaac Sim installation
 
