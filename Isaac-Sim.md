@@ -34,6 +34,7 @@ ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/
 ## Setup Anaconda environment
 * Create environment
 ```bash
+cd ${ISAACSIM_PATH}
 conda remove --name isaac-sim --all
 conda env create -f environment.yml
 conda activate isaac-sim
