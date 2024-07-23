@@ -1,6 +1,6 @@
 * Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_installation.html
 
-## Install Isaac Sim
+# Isaac Sim
 
 * Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/installation/install_workstation.html
 
@@ -39,7 +39,7 @@ cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1/.vscode
 gedit setting.json
 ```
 
-## Install Isaac Lab
+# Isaac Lab
 
 * Clone
 ```bash
