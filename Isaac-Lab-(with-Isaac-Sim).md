@@ -7,13 +7,6 @@
 * It is recommended to install through Omniverse.
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
 
-## VS Code Setting
-* Open .json and copy and paste from the following:
-```bash
-cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1/.vscode
-gedit setting.json
-```
-
 ## Install Anaconda
 * Create environment
 ```bash
@@ -37,6 +30,13 @@ pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
 import torch
 print(torch.cuda.is_available())
 print(torch.__version__)
+```
+
+## VS Code Setting
+* Open .json and copy and paste from the following:
+```bash
+cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1/.vscode
+gedit setting.json
 ```
 
 ## Install Isaac Lab
