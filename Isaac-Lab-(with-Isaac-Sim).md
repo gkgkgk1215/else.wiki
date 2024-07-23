@@ -66,6 +66,8 @@ export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
 
+## Verify the Isaac Sim installation
+
 * Check that the simulator runs as expected:
 ```bash
 # note: you can pass the argument "--help" to see all arguments possible.
@@ -80,7 +82,15 @@ ${ISAACSIM_PYTHON_EXE} -c "print('Isaac Sim configuration is now complete.')"
 ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/add_cubes.py
 ```
 
+## Verify the Isaac Lab installation
 
+```bash
+# Option 1: Using the isaaclab.sh executable
+# note: this works for both the bundled python and the virtual environment
+./isaaclab.sh -p source/standalone/tutorials/00_sim/create_empty.py
 
+# Option 2: Using python in your virtual environment
+python source/standalone/tutorials/00_sim/create_empty.py
+```
 
 
