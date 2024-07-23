@@ -19,6 +19,22 @@ source setup_conda_env.sh
 
 ## Install NVIDIA Driver, CUDA
 
+## Verify the Isaac Sim installation
+
+* Check that the simulator runs as expected:
+```bash
+# note: you can pass the argument "--help" to see all arguments possible.
+${ISAACSIM_PATH}/isaac-sim.sh
+```
+
+* Check that the simulator runs from a standalone python script:
+```bash
+# checks that python path is set correctly
+${ISAACSIM_PYTHON_EXE} -c "print('Isaac Sim configuration is now complete.')"
+# checks that Isaac Sim can be launched from python
+${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/add_cubes.py
+```
+
 ## Install PyTorch
 ```bash
 (testing) conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch-nightly -c nvidia
@@ -74,23 +90,6 @@ conda activate minho
 export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
 # Isaac Sim python executable
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
-```
-
-
-## Verify the Isaac Sim installation
-
-* Check that the simulator runs as expected:
-```bash
-# note: you can pass the argument "--help" to see all arguments possible.
-${ISAACSIM_PATH}/isaac-sim.sh
-```
-
-* Check that the simulator runs from a standalone python script:
-```bash
-# checks that python path is set correctly
-${ISAACSIM_PYTHON_EXE} -c "print('Isaac Sim configuration is now complete.')"
-# checks that Isaac Sim can be launched from python
-${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/add_cubes.py
 ```
 
 ## Verify the Isaac Lab installation
