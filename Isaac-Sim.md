@@ -1,5 +1,3 @@
-* Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_installation.html
-
 # Isaac Sim
 
 * Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/installation/install_workstation.html
@@ -57,6 +55,8 @@ gedit setting.json
 ```
 
 # Isaac Lab
+
+* Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_installation.html
 
 * Clone
 ```bash
