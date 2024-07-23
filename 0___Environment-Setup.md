@@ -41,14 +41,18 @@ cd /usr/lib/python3/dist-packages/
 cp sip* rospkg* catkin_pkg* pypars* yaml* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
 ```
 
-# PyCharm
-* The easiest way to install is,
+# VS Code
+* Download .deb files from the website:  https://code.visualstudio.com/download
+
 ```bash
-sudo add-apt-repository ppa:mystic-mirage/pycharm
-sudo apt-get update
-sudo apt-get install pycharm-community
+cd ~/Downloads
+sudo dpkg -i code_1.91.1-1720564633_amd64.deb
 ```
-or official way to install is,
+
+* Install Extensions:  Python, etc
+
+
+# PyCharm
 ```
 sudo snap install pycharm-community --classic
 ```
