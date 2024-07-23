@@ -1,10 +1,27 @@
 * Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_installation.html
 
+## Install Isaac Sim
+
+* Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/installation/install_workstation.html
+
+* It is recommended to install through Omniverse.
+* "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
+
+## VS Code Setting
+* Open .json and copy and paste from the following:
+```bash
+cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1/.vscode
+gedit setting.json
+```
+
 ## Install Anaconda
 * Create environment
 ```bash
 conda create -n minho python=3.10
 conda activate minho
+
+cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1
+source setup_conda_env.sh
 ```
 
 ## Install NVIDIA Driver, CUDA
@@ -21,21 +38,6 @@ import torch
 print(torch.cuda.is_available())
 print(torch.__version__)
 ```
-
-## Install Isaac Sim
-
-* Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/installation/install_workstation.html
-
-* It is recommended to install through Omniverse.
-* "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
-
-## VS Code Setting
-* Open .json and copy and paste from the following:
-```bash
-cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1/.vscode
-gedit setting.json
-```
-
 
 ## Install Isaac Lab
 
