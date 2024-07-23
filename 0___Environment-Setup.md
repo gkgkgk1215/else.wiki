@@ -53,7 +53,7 @@ sudo dpkg -i code_1.91.1-1720564633_amd64.deb
 
 * Add environment variables to .bash file
 ```bash
-export PYTHONPATH=$PYTHONPATH:/home/minho/pythonprojects
+export PYTHONPATH=$PYTHONPATH:/home/minho/vsprojects
 ```
 
 # PyCharm
