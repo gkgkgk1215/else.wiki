@@ -57,11 +57,11 @@ print(torch.__version__)
 ```
 
 ## VS Code Setting
-* Open .json and copy and paste from the following:
-```bash
-cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1/.vscode
-gedit setting.json
-```
+* File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-2023.1.1"
+* Command Palette--"interpreter"--Enter interpreter path--Find--Select "${ISAACSIM_PATH}/kit/python/python.bash"
+* Terminal--Run Task--"setup_python_env"--"Continue without scanning the task output.
+* Check ".standalone_examples.env" file is created in the ".vscode" folder.
+* Open ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.franka/follow_target_with_rmpflow.py and start debugging (F5)
 
 # Isaac Lab
 
