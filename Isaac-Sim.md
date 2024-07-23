@@ -18,7 +18,16 @@ source setup_conda_env.sh
 
 ## Install NVIDIA Driver, CUDA
 
+
 ## Verify the Isaac Sim installation
+
+* Environmental variables: Input the following lines in the bash file:
+```bash
+# Isaac Sim root directory
+export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
+# Isaac Sim python executable
+export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
+```
 
 * Check that the simulator runs as expected:
 ```bash
@@ -82,15 +91,6 @@ ln -s /home/minho/.local/share/ov/pkg/isaac-sim-2023.1.1 _isaac_sim
 sudo apt install cmake build-essential
 conda activate minho
 ./isaaclab.sh --install
-```
-
-* Input the following lines in the bash file:
-
-```bash
-# Isaac Sim root directory
-export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
-# Isaac Sim python executable
-export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
 
 ## Verify the Isaac Lab installation
