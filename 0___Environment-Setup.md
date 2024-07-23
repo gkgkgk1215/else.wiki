@@ -50,7 +50,7 @@ sudo dpkg -i code_1.91.1-1720564633_amd64.deb
 ```
 
 * Install Extensions:  Python, etc
-* Select interpreter using Ctrl+Shift+P (Command Pallette)
+* Select interpreter using Ctrl+Shift+P (Command Palette)
 
 
 # PyCharm
