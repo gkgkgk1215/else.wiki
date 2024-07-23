@@ -10,8 +10,9 @@
 ## Install Anaconda
 * Create environment
 ```bash
-conda create -n minho python=3.10
-conda activate minho
+conda remove --name isaac-sim --all
+conda env create -f environment.yml
+conda activate isaac-sim
 
 cd ~/.local/share/ov/pkg/isaac-sim-2023.1.1
 source setup_conda_env.sh
