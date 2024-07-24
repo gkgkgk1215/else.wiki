@@ -4,6 +4,7 @@
 
 * It is recommended to install through Omniverse.
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
+* In the documentation, Isaac Lab is tested with Isaac Sim 4.0.0.
 
 ## Install NVIDIA Driver, CUDA
 
