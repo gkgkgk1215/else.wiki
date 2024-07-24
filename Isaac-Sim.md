@@ -58,7 +58,7 @@ print(torch.__version__)
 
 ## VS Code Setting (Option 1)
 
-* It works only for standalone examples
+* It works only for standalone examples (if running extension examples, it makes import error)
 * Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/manual_standalone_python.html#python-environment
 * File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-2023.1.1"
 * Command Palette--"interpreter"--Enter interpreter path--Find--Select "${ISAACSIM_PATH}/kit/python/python.bash"
@@ -69,6 +69,7 @@ print(torch.__version__)
 ## VS Code Setting (Option 2)
 
 * It works for only Isaac Sim 4.0.0
+* It works for any python script outside the project folder.
 * Reference: https://docs.omniverse.nvidia.com/isaacsim/latest/advanced_tutorials/tutorial_advanced_code_editors.html#running-python-code-from-external-editors
 * Launch Isaac Sim 4.0.0, Menu--Window--Extensions
 * Search "vscode" and enable omni.isaac.vscode (AUTOLOAD enabled)
