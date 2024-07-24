@@ -14,6 +14,7 @@
 ```bash
 # Isaac Sim root directory
 export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
+export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-4.0.0"
 # Isaac Sim python executable
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
@@ -93,6 +94,7 @@ git clone https://github.com/isaac-sim/IsaacLab.git
 ```bash
 cd IsaacLab
 ln -s /home/minho/.local/share/ov/pkg/isaac-sim-2023.1.1 _isaac_sim
+ln -s /home/minho/.local/share/ov/pkg/isaac-sim-4.0.0 _isaac_sim
 ```
 
 * Setting up the conda environment (optional)
