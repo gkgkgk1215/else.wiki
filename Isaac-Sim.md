@@ -56,12 +56,25 @@ print(torch.cuda.is_available())
 print(torch.__version__)
 ```
 
-## VS Code Setting
+## VS Code Setting (Option 1)
+
+* It works only for standalone examples
+* Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/manual_standalone_python.html#python-environment
 * File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-2023.1.1"
 * Command Palette--"interpreter"--Enter interpreter path--Find--Select "${ISAACSIM_PATH}/kit/python/python.bash"
 * Terminal--Run Task--"setup_python_env"--"Continue without scanning the task output.
 * Check ".standalone_examples.env" file is created in the ".vscode" folder.
 * Open ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.franka/follow_target_with_rmpflow.py and start debugging (F5)
+
+## VS Code Setting (Option 2)
+
+* It works for only Isaac Sim 4.0.0
+* Reference: https://docs.omniverse.nvidia.com/isaacsim/latest/advanced_tutorials/tutorial_advanced_code_editors.html#running-python-code-from-external-editors
+* Launch Isaac Sim 4.0.0, Menu--Window--Extensions
+* Search "vscode" and enable omni.isaac.vscode (AUTOLOAD enabled)
+* Menu--Window--VS Code
+* In the VS Code, add extension "Isaac Sim VS Code Edition"
+* Open it on your left side bar, and run
 
 # Isaac Lab
 
