@@ -34,7 +34,7 @@ ${ISAACSIM_PYTHON_EXE} -c "print('Isaac Sim configuration is now complete.')"
 ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.core/add_cubes.py
 ```
 
-## Setup Anaconda environment
+## Setup Anaconda environment (not necessary)
 * Create environment
 ```bash
 cd ${ISAACSIM_PATH}
