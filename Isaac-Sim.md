@@ -124,6 +124,14 @@ conda activate minho
 python source/standalone/tutorials/00_sim/create_empty.py
 ```
 
-### Orbit Surgical
+# Orbit Surgical
 
+* Reference:  https://github.com/orbit-surgical/orbit-surgical
+
+* Define the following environment variable to specify the path to your Isaac Lab installation directory:
+
+```bash
+# Set the IsaacLab_PATH environment variable to point to your Isaac Lab installation directory
+export IsaacLab_PATH="${HOME}/IsaacLab"
+```
 
