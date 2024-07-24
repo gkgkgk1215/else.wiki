@@ -93,7 +93,7 @@ git clone https://github.com/isaac-sim/IsaacLab.git
 
 ```bash
 cd IsaacLab
-ln -s /home/minho/.local/share/ov/pkg/isaac-sim-2023.1.1 _isaac_sim
+ln -s /home/minho/.local/share/ov/pkg/isaac-sim-2023.1.1 _isaac_sim (not tested)
 ln -s /home/minho/.local/share/ov/pkg/isaac-sim-4.0.0 _isaac_sim
 ```
 
