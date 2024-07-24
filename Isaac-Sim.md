@@ -100,6 +100,8 @@ ln -s /home/minho/.local/share/ov/pkg/isaac-sim-4.0.0 _isaac_sim
 * Setting up the conda environment (optional)
 
 ```bash
+conda remove --name minho --all
+conda create -n minho python=3.10
 ./isaaclab.sh --conda minho
 ```
 
