@@ -99,7 +99,7 @@ sudo udevadm control --reload-rules && sudo service udev restart && sudo udevadm
 Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
 ```bash
 cd TouchDriver_2023_01_12/
-./install_haptic_driver
+sudo ./install_haptic_driver
 ```
 Reboot the computer and the Touch device will be ready to use.
 
