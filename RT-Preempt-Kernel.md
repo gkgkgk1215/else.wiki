@@ -23,7 +23,7 @@ uname -r
 
 ```bash
 cd ~
-mkdir kernel && cd rtkernel
+mkdir kernel && cd kernel
 curl -SLO https://www.kernel.org/pub/linux/kernel/v5.x/linux-5.9.1.tar.xz
 curl -SLO https://www.kernel.org/pub/linux/kernel/v5.x/linux-5.9.1.tar.sign
 curl -SLO https://www.kernel.org/pub/linux/kernel/projects/rt/5.9/patch-5.9.1-rt20.patch.xz
@@ -41,11 +41,11 @@ xz -d *.xz
 - You can use gpg2 to verify the .tar archives:
 ```bash
 gpg2 --verify linux-*.tar.sign
-gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 647F28654894E3BD457199BE38DBBDC86092693E
+gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys [YOUR CODE HERE]
 gpg2 --verify linux-*.tar.sign
 
 gpg2 --verify patch-*.patch.sign
-gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys AD85102A6BE1CDFE9BCA84F36CEF3D27CA5B141E
+gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys [YOUR CODE HERE]
 gpg2 --verify patch-*.patch.sign
 ```
 
