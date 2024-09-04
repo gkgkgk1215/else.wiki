@@ -41,11 +41,11 @@ xz -d *.xz
 - You can use gpg2 to verify the .tar archives:
 ```bash
 gpg2 --verify linux-*.tar.sign
-gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys [YOUR CODE HERE]
+gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys [YOUR RSA KEYS HERE]
 gpg2 --verify linux-*.tar.sign
 
 gpg2 --verify patch-*.patch.sign
-gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys [YOUR CODE HERE]
+gpg2 --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys [YOUR RSA KEYS HERE]
 gpg2 --verify patch-*.patch.sign
 ```
 
