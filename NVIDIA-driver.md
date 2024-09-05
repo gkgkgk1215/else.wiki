@@ -1,3 +1,23 @@
+# Graphics Driver
+* My laptop: ASUS ROG GU603ZX uses NVIDIA Geforce 3080 Ti
+
+* Search suitable version of linux drivers on the NVIDA webpage
+
+* **(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
+
+* Binary installer is recommended for the use of PyTorch
+
+* For ASUS laptop (Rtx 3080 ti), download "NVIDIA-Linux-x86_64-535.183.01.run"
+
+* 535 supports RTX 3080 ti (laptop) driver:
+
+```bash
+sudo apt-get install nvidia-driver-535
+```
+
+* "apt installer" includes CUDA installation. CUDA 12.2 is included in 535
+
+
 * **It is recommended to install ROS prior to the followings.**
 
 Laptop: ASUS ROG GU603ZX uses NVIDIA Geforce 3080 Ti (2024. 07. 21)
