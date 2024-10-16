@@ -1,4 +1,4 @@
-# "TypeError: expected np.ndarray (got numpy.ndarray)"
+### TypeError: expected np.ndarray (got numpy.ndarray)
 
 * downgrade numpy:  pip uninstall numpy (twice)
 * install numpy:  pip install numpy==1.26.0
