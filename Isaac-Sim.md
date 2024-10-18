@@ -149,6 +149,7 @@ ${IsaacLab_PATH}/isaaclab.sh -p -m pip install -e source/extensions/orbit.surgic
 ```
 
 * Setup IDE
+
 To setup the IDE, please follow these instructions:
 
 1. Open the ORBIT-Surgical directory on Visual Studio Code IDE.
