@@ -144,8 +144,8 @@ git clone https://github.com/orbit-surgical/orbit-surgical
 * Install ORBIT-Surgical
 ```bash
 cd orbit-surgical/
-${ISAACLAB_PATH}/isaaclab.sh -p -m pip install -e source/extensions/orbit.surgical.assets
-${ISAACLAB_PATH}/isaaclab.sh -p -m pip install -e source/extensions/orbit.surgical.tasks
+${IsaacLab_PATH}/isaaclab.sh -p -m pip install -e source/extensions/orbit.surgical.assets
+${IsaacLab_PATH}/isaaclab.sh -p -m pip install -e source/extensions/orbit.surgical.tasks
 ```
 
 * Setup IDE
