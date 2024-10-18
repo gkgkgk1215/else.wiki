@@ -148,17 +148,16 @@ ${IsaacLab_PATH}/isaaclab.sh -p -m pip install -e source/extensions/orbit.surgic
 ${IsaacLab_PATH}/isaaclab.sh -p -m pip install -e source/extensions/orbit.surgical.tasks
 ```
 
-* Setup IDE
+### Set up IDE
 
 To setup the IDE, please follow these instructions:
 
-1. Open the ORBIT-Surgical directory on Visual Studio Code IDE.
-2. Run VSCode Tasks, by pressing Ctrl+Shift+P, selecting Tasks: Run Task and running the setup_python_env in the drop down menu. When running this task, you will be prompted to add the absolute path to your Isaac Sim installation.
+1. Open the `ORBIT-Surgical` directory on Visual Studio Code IDE.
+2. Run VSCode Tasks, by pressing `Ctrl+Shift+P`, selecting `Tasks: Run Task` and running the `setup_python_env` in the drop down menu. When running this task, you will be prompted to add the absolute path to your Isaac Sim installation.
 
-Set your conda environment as the default interpreter in VSCode by opening the command palette (Ctrl+Shift+P), choosing Python: Select Interpreter and selecting your conda environment.
+Set your `conda` environment as the default interpreter in VSCode by opening the command palette (`Ctrl+Shift+P`), choosing `Python: Select Interpreter` and selecting your `conda` environment.
 
 If everything executes correctly, it should create a file .python.env in the .vscode directory. The file contains the python paths to all the extensions provided by Isaac Sim and Omniverse. This helps in indexing all the python modules for intelligent suggestions while writing code.
-
 
 
 
