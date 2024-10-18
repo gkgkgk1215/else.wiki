@@ -82,7 +82,7 @@ print(torch.__version__)
 
 # Isaac Lab
 
-* Reference:  https://isaac-sim.github.io/IsaacLab/source/setup/installation/pip_installation.html
+* Reference:  https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/pip_installation.html
 
 * Clone
 ```bash
