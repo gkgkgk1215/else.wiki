@@ -105,9 +105,11 @@ conda create -n minho python=3.10
 
 * Installation
 
+If you choose to install in your conda env, you should "conda activate minho" before execuding the following lines.
+Installing Isaac Lab in the conda env causes the import issue when Isaac-Sim launching by Omniverse, since the Omniverse launcher uses the basic env. (w/o conda).
+
 ```bash
 sudo apt install cmake build-essential
-conda activate minho
 ./isaaclab.sh --install
 ```
 
