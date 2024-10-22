@@ -4,7 +4,7 @@
 
 * It is recommended to install through Omniverse. (Install Cache, Isaac Sim, and Kit)
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
-* In the documentation, Isaac Lab is tested with Isaac Sim 4.0.0.
+* In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
 
 ## Install NVIDIA Driver, CUDA
 
@@ -13,8 +13,7 @@
 * Environmental variables: Input the following lines in the bash file:
 ```bash
 # Isaac Sim root directory
-export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-2023.1.1"
-export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-4.0.0"
+export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-4.1.0"
 # Isaac Sim python executable
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
@@ -71,7 +70,7 @@ print(torch.__version__)
 
 ## VS Code Setting (Option 2)
 
-* It works for only Isaac Sim 4.0.0
+* It works for only Isaac Sim 4.1.0
 * It works for any python script outside the project folder.
 * Reference: https://docs.omniverse.nvidia.com/isaacsim/latest/advanced_tutorials/tutorial_advanced_code_editors.html#running-python-code-from-external-editors
 * Launch Isaac Sim 4.0.0, Menu--Window--Extensions
@@ -93,8 +92,7 @@ git clone https://github.com/isaac-sim/IsaacLab.git
 
 ```bash
 cd IsaacLab
-ln -s /home/minho/.local/share/ov/pkg/isaac-sim-2023.1.1 _isaac_sim (not tested)
-ln -s /home/minho/.local/share/ov/pkg/isaac-sim-4.0.0 _isaac_sim
+ln -s /home/minho/.local/share/ov/pkg/isaac-sim-4.1.0 _isaac_sim
 ```
 
 * Setting up the conda environment (optional)
