@@ -73,7 +73,7 @@ print(torch.__version__)
 * It works for only Isaac Sim 4.1.0
 * It works for any python script outside the project folder.
 * Reference: https://docs.omniverse.nvidia.com/isaacsim/latest/advanced_tutorials/tutorial_advanced_code_editors.html#running-python-code-from-external-editors
-* Launch Isaac Sim 4.0.0, Menu--Window--Extensions
+* Launch Isaac Sim 4.1.0, Menu--Window--Extensions
 * Search "vscode" and enable omni.isaac.vscode (AUTOLOAD enabled)
 * Menu--Window--VS Code
 * In the VS Code, add extension "Isaac Sim VS Code Edition"
