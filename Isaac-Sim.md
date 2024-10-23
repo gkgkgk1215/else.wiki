@@ -161,4 +161,32 @@ Set your `conda` environment as the default interpreter in VSCode by opening the
 If everything executes correctly, it should create a file .python.env in the .vscode directory. The file contains the python paths to all the extensions provided by Isaac Sim and Omniverse. This helps in indexing all the python modules for intelligent suggestions while writing code.
 
 
+### Verification using Teleoperation
+
+We provide interfaces for providing commands in SE(2) and SE(3) space for robot control. In case of SE(2) teleoperation, the returned command is the linear x-y velocity and yaw rate, while in SE(3), the returned command is a 6-D vector representing the change in pose.
+
+To play inverse kinematics (IK) control with a keyboard device:
+
+```bash
+${IsaacLab_PATH}/isaaclab.sh -p source/standalone/environments/teleoperation/teleop_se3_agent.py --task Isaac-Lift-Needle-PSM-IK-Rel-v0 --num_envs 1 --teleop_device keyboard
+```
+
+The script prints the teleoperation events configured. For keyboard, these are as follows:
+
+```
+Keyboard Controller for SE(3): Se3Keyboard
+    Reset all commands: L
+    Toggle gripper (open/close): K
+    Move arm along x-axis: W/S
+    Move arm along y-axis: A/D
+    Move arm along z-axis: Q/E
+    Rotate arm along x-axis: Z/X
+    Rotate arm along y-axis: T/G
+    Rotate arm along z-axis: C/V
+```
+
+### Other examples are in the reference Github:  https://github.com/orbit-surgical/orbit-surgical
+
+
+
 
