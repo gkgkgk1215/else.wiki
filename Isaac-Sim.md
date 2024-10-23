@@ -112,6 +112,7 @@ Installing Isaac Lab in the conda env causes the import issue when Isaac-Sim lau
 
 ```bash
 sudo apt install cmake build-essential
+conda activate minho
 pip install --upgrade pip
 ./isaaclab.sh --install
 ```
