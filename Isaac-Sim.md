@@ -147,7 +147,7 @@ git clone https://github.com/orbit-surgical/orbit-surgical
 
 * Install ORBIT-Surgical
 ```bash
-(conda activate minho)
+conda activate minho
 cd orbit-surgical/
 ./orbitsurgical.sh
 ```
