@@ -6,6 +6,7 @@
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
 * In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
 
+
 ## Install NVIDIA Driver, CUDA
 
 ## Verify the Isaac Sim installation
@@ -111,6 +112,7 @@ Installing Isaac Lab in the conda env causes the import issue when Isaac-Sim lau
 
 ```bash
 sudo apt install cmake build-essential
+pip install --upgrade pip
 ./isaaclab.sh --install
 ```
 
