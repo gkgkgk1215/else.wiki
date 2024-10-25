@@ -192,3 +192,6 @@ Keyboard Controller for SE(3): Se3Keyboard
 
 
 
+# Trouble Shooting
+
+### Verification using Teleoperation
