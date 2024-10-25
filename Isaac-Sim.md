@@ -187,11 +187,20 @@ Keyboard Controller for SE(3): Se3Keyboard
     Rotate arm along z-axis: C/V
 ```
 
-### Other examples are in the reference Github:  https://github.com/orbit-surgical/orbit-surgical
+* Other examples are in the reference Github:  https://github.com/orbit-surgical/orbit-surgical
 
 
 
 
 # Trouble Shooting
 
-### Verification using Teleoperation
+### No module named pip
+```bash
+cd ${ISAACSIM_PATH}
+./python.sh -m ensurepip
+./python.sh -m pip install numpy==1.22.2 (compatible version with Isaac Sim)
+```
+
+
+
+
