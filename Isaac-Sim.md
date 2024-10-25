@@ -64,8 +64,8 @@ print(torch.__version__)
 * It works only for standalone examples (if running extension examples, it makes import error)
 * Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/manual_standalone_python.html#python-environment
 * Reference:  https://github.com/knowledge-intelligence/KIMe-Tutorials/tree/main/IsaacSim
-* File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-2023.1.1"
-* Command Palette--"interpreter"--Enter interpreter path--Find--Select "${ISAACSIM_PATH}/kit/python/python.bash"
+* File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-4.1.0"
+* Command Palette--"interpreter"--Enter interpreter path--Find--Select "${ISAACSIM_PATH}/python.sh"
 * Terminal--Run Task--"setup_python_env"--"Continue without scanning the task output.
 * Check ".standalone_examples.env" file is created in the ".vscode" folder.
 * Open ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.franka/follow_target_with_rmpflow.py and start debugging (F5)
