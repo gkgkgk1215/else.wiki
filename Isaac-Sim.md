@@ -197,7 +197,7 @@ Keyboard Controller for SE(3): Se3Keyboard
 ### No module named pip
 ```bash
 cd ${ISAACSIM_PATH}
-./python.sh -m ensurepip
+./python.sh -m ensurepip (reinstall pip)
 ./python.sh -m pip install numpy==1.22.2 (compatible version with Isaac Sim)
 ```
 
