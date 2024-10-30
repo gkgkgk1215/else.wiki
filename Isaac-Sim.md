@@ -60,8 +60,6 @@ print(torch.__version__)
 ```
 
 ## VS Code Setting (Option 1)
-
-* It works only for standalone examples (if running extension examples, it makes import error)
 * Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/manual_standalone_python.html#python-environment
 * Reference:  https://github.com/knowledge-intelligence/KIMe-Tutorials/tree/main/IsaacSim
 * File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-4.1.0"
@@ -71,8 +69,7 @@ print(torch.__version__)
 * Open ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.franka/follow_target_with_rmpflow.py and start debugging (F5)
 
 ## VS Code Setting (Option 2)
-
-* It works for only Isaac Sim 4.1.0
+* It works for only Isaac Sim >= 4.1.0
 * It works for any python script outside the project folder.
 * Reference: https://docs.omniverse.nvidia.com/isaacsim/latest/advanced_tutorials/tutorial_advanced_code_editors.html#running-python-code-from-external-editors
 * Launch Isaac Sim 4.1.0, Menu--Window--Extensions
