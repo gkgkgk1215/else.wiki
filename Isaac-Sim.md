@@ -64,6 +64,14 @@ print(torch.__version__)
 * Reference:  https://github.com/knowledge-intelligence/KIMe-Tutorials/tree/main/IsaacSim
 * File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-4.1.0"
 * Command Palette--"interpreter"--Enter interpreter path--Find--Select "${ISAACSIM_PATH}/python.sh"
+* .vscode-launch.json:  add environmental variables:
+```bash
+"env": {
+    "RESOURCE_NAME": "IsaacSim",
+    "PYTHONPATH": "${workspaceFolder}/vsprojects"
+},
+```
+
 * Terminal--Run Task--"setup_python_env"--"Continue without scanning the task output.
 * Check ".standalone_examples.env" file is created in the ".vscode" folder.
 * Open ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.franka/follow_target_with_rmpflow.py and start debugging (F5)
