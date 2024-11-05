@@ -71,10 +71,9 @@ print(torch.__version__)
     "PYTHONPATH": "${workspaceFolder}/vsprojects:${workspaceFolder}/lecture"
 },
 ```
-
 * Terminal--Run Task--"setup_python_env"--"Continue without scanning the task output.
 * Check ".standalone_examples.env" file is created in the ".vscode" folder.
-* Open ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.franka/follow_target_with_rmpflow.py and start debugging (F5)
+* Open ${ISAACSIM_PATH}/standalone_examples/api/omni.isaac.franka/follow_target_with_rmpflow.py and start debugging (Ctrk+F5 or F5)
 
 ## VS Code Setting (Option 2)
 * It works for only Isaac Sim >= 4.1.0
