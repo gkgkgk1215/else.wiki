@@ -68,7 +68,7 @@ print(torch.__version__)
 ```bash
 "env": {
     "RESOURCE_NAME": "IsaacSim",
-    "PYTHONPATH": "${workspaceFolder}/vsprojects"
+    "PYTHONPATH": "${workspaceFolder}/vsprojects:${workspaceFolder}/lecture"
 },
 ```
 
