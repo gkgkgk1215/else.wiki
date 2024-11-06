@@ -214,6 +214,6 @@ cd ${ISAACSIM_PATH}
 ### UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
 * import matplotlib.pyplot as plt
 * plt.show() 함수 호출시 발생
-* 최신 버젼의 PyQt5를 설치해주면 됨. (Isaac Sim 환경에서는 `./python.sh -m pip install PyQt5==5.14.1`
+* 최신 버젼의 PyQt5를 설치해주면 됨. (Isaac Sim 환경에서는 `./python.sh -m pip install PyQt5==5.14.1`)
 
 
