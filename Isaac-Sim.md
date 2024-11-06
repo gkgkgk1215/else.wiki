@@ -211,6 +211,9 @@ cd ${ISAACSIM_PATH}
 * ground를 obstacle로 인식하도록 하거나 z-position 값이 음수가 되지 않도록 설정해야 함.
 * 유사하게, box를 생성하여 ground 아래로 끌어내리면 튕겨나감. 시뮬레이터 자체 physics가 그렇게 설정되어있는 듯.
 
-
+### UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+* import matplotlib.pyplot as plt
+* plt.show() 함수 호출시 발생
+* 최신 버젼의 PyQt5를 설치해주면 됨. (Isaac Sim 환경에서는 `./python.sh -m pip install PyQt5==5.14.1`
 
 
