@@ -207,7 +207,7 @@ cd ${ISAACSIM_PATH}
 ```
 
 ### Diverge when collide with ground
-* ground에 충돌시 반작용으로 로봇이 튕겨나오면서 발산함
+* ground에 충돌시 반작용으로 로봇이 튕겨나오면서 발산함 (ground는 'fixed' 특성을 가짐.)
 * ground를 obstacle로 인식하도록 하거나 z-position 값이 음수가 되지 않도록 설정해야 함.
 * 유사하게, box를 생성하여 ground 아래로 끌어내리면 튕겨나감. 시뮬레이터 자체 physics가 그렇게 설정되어있는 듯.
 
