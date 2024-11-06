@@ -217,5 +217,13 @@ cd ${ISAACSIM_PATH}
 * 최신 버젼의 PyQt5를 설치해주면 됨. (Isaac Sim 환경에서는 `./python.sh -m pip install PyQt5==5.14.1`)
 
 ### `imshow()` during launching `simulation_app`
-* 
+* simulation_app과 cv2.imshow()를 함께 사용할 수 없음. 아마도 Qt를 사용하면서 충돌이 있는듯.
+* 따라서 캡쳐한 이미지를 확인하고 싶으면, plt.show()를 활용해야 함.
+```bash
+import matplotlib.pyplot as plt
+...
+plt.imshow(seg_rgb)
+plt.show()
+```
+
 
