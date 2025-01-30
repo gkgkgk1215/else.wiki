@@ -55,6 +55,11 @@ https://github.com/gkgkgk1215/else/wiki/0___Environment-Setup
 * PyCharm은 설치한 후 WSL과 연동하여 사용
 
 # Intel Graphics Card
+
+https://docs.openvino.ai/2024/get-started/configurations/configurations-intel-gpu.html
+
+https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2023-0/configure-wsl-2-for-gpu-workflows.html
+
 ```bash
 sudo apt-get update && sudo apt-get install -y --no-install-recommends curl gpg gpg-agent
 curl https://repositories.intel.com/graphics/intel-graphics.key
