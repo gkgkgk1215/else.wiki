@@ -28,6 +28,13 @@ wsl --install -d Ubuntu-20.04
 explorer .
 ```
 
+* 설치된 우분투 삭제
+```bash
+wsl --list --all
+wsl unregister ubuntu-20.04
+```
+
+
 # ROS 설치
 
 ```bash
