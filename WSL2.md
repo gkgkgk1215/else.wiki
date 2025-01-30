@@ -53,3 +53,15 @@ d
 https://github.com/gkgkgk1215/else/wiki/0___Environment-Setup
 
 * PyCharm은 설치한 후 WSL과 연동하여 사용
+
+# Intel Graphics Card
+```bash
+sudo apt-get update && sudo apt-get install -y --no-install-recommends curl gpg gpg-agent
+curl https://repositories.intel.com/graphics/intel-graphics.key
+sudo gpg --dearmor --output /usr/share/keyrings/intel-graphics.gpg
+echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/intel-graphics.gpg] https://repositories.intel.com/graphics/ubuntu focal-legacy main'
+sudo tee /etc/apt/sources.list.d/intel.gpu.focal.list
+sudo apt-get update
+sudo apt-get install -y --no-install-recommends intel-opencl-icd intel-level-zero-gpu level-zero
+```
+
