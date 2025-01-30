@@ -4,12 +4,7 @@
 
 1. 시작--Windows 기능 켜기/끄기--Linux용 Windows 하위 시스템과 Windows 하이퍼바이져 플랫폼 체크함 (윈도우 다시시작)
 
-2. PowerShell을 관리자 권한으로 열어서 아래와 같이 입력:
-```bash
-wsl --install
-```
-
-* 우분투 설치
+2. 우분투 설치: PowerShell을 관리자 권한으로 열어서 아래와 같이 입력
 
 ```bash
 wsl --list --online
