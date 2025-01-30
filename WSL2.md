@@ -39,6 +39,7 @@ https://wiki.ros.org/noetic/Installation/Ubuntu
 ```bash
 wget https://repo.anaconda.com/archive/Anaconda3-2024.10-1-Linux-x86_64.sh
 chmod +x Anaconda3-2024.10-1-Linux-x86_64.sh
+...
 ```
 
 * 나머지는 리눅스와 동일
