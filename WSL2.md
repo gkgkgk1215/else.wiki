@@ -29,9 +29,6 @@ wsl --list --all
 wsl --unregister [distribution]
 ```
 
-또는 윈도우 앱 삭제와 동일하게 삭제가 가능함
-
-
 # ROS 설치
 
 https://wiki.ros.org/noetic/Installation/Ubuntu
