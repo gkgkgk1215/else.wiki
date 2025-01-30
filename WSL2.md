@@ -1,4 +1,4 @@
-##  윈도우에 WSL2 설치
+#  윈도우에 WSL2 설치
 
 참고: https://velog.io/@ung6860/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BDWindows11-WSL2-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0
 
@@ -9,7 +9,7 @@
 wsl --install
 ```
 
-## 우분투 설치
+# 우분투 설치
 ```bash
 wsl --list --online
 
@@ -26,7 +26,7 @@ wsl --install -d Ubuntu-20.04
 explorer .
 ```
 
-## ROS 설치
+# ROS 설치
 
 ```bash
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
