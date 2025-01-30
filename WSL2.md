@@ -9,11 +9,11 @@
 wsl --install
 ```
 
-** 우분투 설치
+## 우분투 설치
 ```bash
 wsl --list --online
 
-# 특정 버전
+* 특정 버전
 wsl --install -d Ubuntu-20.04
 ```
 
@@ -26,7 +26,7 @@ wsl --install -d Ubuntu-20.04
 explorer .
 ```
 
-** ROS 설치
+## ROS 설치
 
 ```bash
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
