@@ -1,4 +1,4 @@
-* 윈도우에 WSL2 설치
+** 윈도우에 WSL2 설치
 
 참고: https://velog.io/@ung6860/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BDWindows11-WSL2-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0
 
@@ -9,7 +9,7 @@
 wsl --install
 ```
 
-3) 우분투 설치
+** 우분투 설치
 ```bash
 wsl --list --online
 
@@ -19,11 +19,22 @@ wsl --install -d Ubuntu-20.04
 
 재부팅
 
-4) 우분투 콘솔 실행
+* 우분투 콘솔 실행
 
-5) 서로간의 파일 이동이 필요한 경우, 우분투 콘솔에서 아래와 같이 입력:
+* 서로간의 파일 이동이 필요한 경우, 우분투 콘솔에서 아래와 같이 입력:
 ```bash
 explorer .
+```
+
+** ROS 설치
+
+```bash
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+curl -sSL 'http://keyserver.ubuntu.com/pks/lookup?op=get&search=0xC1CF6E31E6BADE8868B172B4F42ED6FBAB17C654' | sudo apt-key add -
+sudo apt update
+sudo apt install -y ros-noetic-desktop python3-rosdep
+sudo rosdep init
+rosdep update
 ```
 
 
