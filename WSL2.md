@@ -62,10 +62,8 @@ https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/202
 
 ```bash
 sudo apt-get update && sudo apt-get install -y --no-install-recommends curl gpg gpg-agent
-curl https://repositories.intel.com/graphics/intel-graphics.key
-sudo gpg --dearmor --output /usr/share/keyrings/intel-graphics.gpg
-echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/intel-graphics.gpg] https://repositories.intel.com/graphics/ubuntu focal-legacy main'
-sudo tee /etc/apt/sources.list.d/intel.gpu.focal.list
+curl https://repositories.intel.com/graphics/intel-graphics.key | sudo gpg --dearmor --output /usr/share/keyrings/intel-graphics.gpg
+echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/intel-graphics.gpg] https://repositories.intel.com/graphics/ubuntu focal-legacy main' | sudo tee /etc/apt/sources.list.d/intel.gpu.focal.list
 sudo apt-get update
 sudo apt-get install -y --no-install-recommends intel-opencl-icd intel-level-zero-gpu level-zero
 ```
