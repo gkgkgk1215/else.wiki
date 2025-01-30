@@ -46,6 +46,29 @@ sudo rosdep init
 rosdep update
 ```
 
+# Git
+```bash
+sudo apt-get install git
+```
+
+# Anaconda
+* Install Anaconda
+```bash
+wget https://repo.anaconda.com/archive/Anaconda3-2024.10-1-Linux-x86_64.sh
+```
+
+* Create conda environments
+
+```bash
+conda create -n minho python=3.10
+cd /usr/lib/python3/dist-packages/
+cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
+```
+
+# Pycharm
+```bash
+sudo snap install pycharm-community --classic
+```
 
 
 
