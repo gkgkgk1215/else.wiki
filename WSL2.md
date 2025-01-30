@@ -68,4 +68,10 @@ https://joosblog.tistory.com/307
 export LIBGL_ALWAYS_SOFTWARE=1
 ```
 
+```bash
+sudo add-apt-repository ppa:kisak/kisak-mesa
+sudo apt update
+sudo apt-get install mesa-common-dev
+```
+
 
