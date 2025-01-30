@@ -70,8 +70,8 @@ export LIBGL_ALWAYS_SOFTWARE=1
 
 ```bash
 sudo add-apt-repository ppa:kisak/kisak-mesa
-sudo apt update
-sudo apt-get install mesa-common-dev
+sudo apt-get update
+sudo apt-get upgrade
 ```
 
 
