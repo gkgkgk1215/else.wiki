@@ -48,21 +48,18 @@ https://github.com/gkgkgk1215/else/wiki/0___Environment-Setup
 
 * PyCharm은 설치한 후 WSL과 연동하여 사용
 
-# Intel Graphics Card
-
-https://docs.openvino.ai/2024/get-started/configurations/configurations-intel-gpu.html
-
-https://www.intel.com/content/www/us/en/docs/oneapi/installation-guide-linux/2023-0/configure-wsl-2-for-gpu-workflows.html
-
-```bash
-sudo apt-get update && sudo apt-get install -y --no-install-recommends curl gpg gpg-agent
-curl https://repositories.intel.com/graphics/intel-graphics.key | sudo gpg --dearmor --output /usr/share/keyrings/intel-graphics.gpg
-echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/intel-graphics.gpg] https://repositories.intel.com/graphics/ubuntu focal-legacy main' | sudo tee /etc/apt/sources.list.d/intel.gpu.focal.list
-sudo apt-get update
-sudo apt-get install -y --no-install-recommends intel-opencl-icd intel-level-zero-gpu level-zero
-```
-
 # WSL2 삭제하고 재설치
 
 https://joosblog.tistory.com/307
+
+# Trouble Shooting
+
+## Rviz에서 mesh를 visualize하지 못함
+
+.bashrc에 아래의 설정을 추가하면 됨. 하지만 이는 GPU 대신 CPU를 사용하여 렌더링 하는 방법으로, 렌더링 해야 하는 object가 많을 때 부하가 많이 걸림.
+
+```bash
+export LIBGL_ALWAYS_SOFTWARE=true
+```
+
 
