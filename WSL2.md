@@ -37,41 +37,16 @@ wsl --unregister [distribution]
 
 # ROS 설치
 
-```bash
-sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-curl -sSL 'http://keyserver.ubuntu.com/pks/lookup?op=get&search=0xC1CF6E31E6BADE8868B172B4F42ED6FBAB17C654' | sudo apt-key add -
-sudo apt update
-sudo apt install -y ros-noetic-desktop python3-rosdep
-sudo rosdep init
-rosdep update
-```
+https://wiki.ros.org/noetic/Installation/Ubuntu
 
-# Git
-```bash
-sudo apt-get install git
-```
 
 # Anaconda
 * Install Anaconda
 ```bash
 wget https://repo.anaconda.com/archive/Anaconda3-2024.10-1-Linux-x86_64.sh
+chmod +x Anaconda3-2024.10-1-Linux-x86_64.sh
+d
 ```
 
-* Create conda environments
-
-```bash
-conda create -n minho python=3.10
-cd /usr/lib/python3/dist-packages/
-cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
-```
-
-# Pycharm
-```bash
-sudo snap install pycharm-community --classic
-```
-
-
-
-* Git, Conda는 윈도우 버전을 설치할 필요가 없음.
-
+* 나머지는 리눅스와 동일:  
 * PyCharm은 설치한 후 WSL과 연동하여 사용
