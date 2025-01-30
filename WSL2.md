@@ -31,7 +31,7 @@ explorer .
 * 설치된 우분투 삭제
 ```bash
 wsl --list --all
-wsl unregister ubuntu-20.04
+wsl unregister [Distribution]
 ```
 
 
