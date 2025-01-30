@@ -58,7 +58,7 @@ https://joosblog.tistory.com/307
 
 * 원인:  WSL을 통해 제공되는 Linux 그래픽 드라이버의 문제라고 함.
 
-* 원인:  WSL의 OpenGL 또는 Mesa 버전의 문제
+* 또는 원인:  WSL의 OpenGL 또는 Mesa 버전의 문제
 
 * .bashrc에 아래의 설정을 추가하여 GPU 하드웨어 렌더링을 비활성화함.
 
@@ -67,6 +67,8 @@ https://joosblog.tistory.com/307
 ```bash
 export LIBGL_ALWAYS_SOFTWARE=1
 ```
+
+* 아래와 같이 mesa를 업그레이드 하는 방법이 있다고는 하지만, 오히려 "MESA-LOADER: failed to open vgem" 에러가 뜨며 Rviz가 실행되지 않음.
 
 ```bash
 sudo add-apt-repository ppa:kisak/kisak-mesa
