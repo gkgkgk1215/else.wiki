@@ -48,5 +48,8 @@ chmod +x Anaconda3-2024.10-1-Linux-x86_64.sh
 d
 ```
 
-* 나머지는 리눅스와 동일:  
+* 나머지는 리눅스와 동일
+
+https://github.com/gkgkgk1215/else/wiki/0___Environment-Setup
+
 * PyCharm은 설치한 후 WSL과 연동하여 사용
