@@ -17,7 +17,7 @@ conda create -n minho python=3.10 (for Isaac Sim)
 Copy libraries for ROS, etc
 ```
 cd /usr/lib/python3/dist-packages/
-cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
+cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* yaml* _yaml* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
 ```
 
 # VS Code
