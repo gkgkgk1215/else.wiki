@@ -69,3 +69,7 @@ sudo apt-get update
 sudo apt-get install -y --no-install-recommends intel-opencl-icd intel-level-zero-gpu level-zero
 ```
 
+# WSL2 삭제하고 재설치
+
+https://joosblog.tistory.com/307
+
