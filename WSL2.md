@@ -56,9 +56,11 @@ https://joosblog.tistory.com/307
 
 ## Rviz에서 mesh를 visualize하지 못함
 
-.bashrc에 아래의 설정을 추가하여 GPU 하드웨어 렌더링을 비활성화함.
+* 원인:  WSL을 통해 제공되는 Linux 그래픽 드라이버의 문제
 
-하지만 이는 GPU 대신 CPU를 사용하여 렌더링 하는 방법으로, 렌더링 해야 하는 object가 많을 때 부하가 많이 걸림.
+* .bashrc에 아래의 설정을 추가하여 GPU 하드웨어 렌더링을 비활성화함.
+
+* 하지만 이는 GPU 대신 CPU를 사용하여 렌더링 하는 방법으로, 렌더링 해야 하는 object가 많을 때 부하가 많이 걸림.
 
 ```bash
 export LIBGL_ALWAYS_SOFTWARE=1
