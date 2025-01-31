@@ -1,6 +1,9 @@
 # ROS
 Install instructions [here](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
+# ROS2
+Install instructions [here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html#id3)
+
 # Anaconda Install
 Download shell script in the official [webpage](https://www.anaconda.com/products/individual)
 ```bash
