@@ -1,6 +1,6 @@
 - Reference: https://berkeleyautomation.github.io/yumipy/install/install.html#rapid-server-installation
 
-## Installation
+## RAPID Server Installation
 
 1. Connect YuMi (XP23 Service Port) to your machine via an Ethernet cable
 2. Set IP address
