@@ -2,15 +2,16 @@
 
 ### Installation
 
-- Connect YuMi (XP23 Service Port) to your machine via an Ethernet cable
-- Set IP address
+1. Connect YuMi (XP23 Service Port) to your machine via an Ethernet cable
+2. Set IP address
 > IP address: 192.168.125.2
 
 > Subnet mask: 255.255.255.0
 
 > Default Gateway: 192.168.125.1
 
-- Download ABB Robot Studio
+3. Download ABB Robot Studio
+
 
 - Open ABB Robot Studio > Controller Tab
 - Add Controller > One Click Connect
