@@ -4,7 +4,9 @@
 
 RAPID Server is a module that allows user to remotely control the ABB robot.
 
-There is other methods such as RWS(Robot Web Service), OPC UA(open62541), but scripting RAPID is faster than others.
+There is other methods such as RWS(Robot Web Service), ROS2+FastDDS, OPC UA(open62541),  but scripting RAPID is faster than others.
+
+If your controller allows EGM, it should be the best way for teleoperation with 1~10ms delay time.
 
 It can be installed through Online Mode of RobotStudio.
 
