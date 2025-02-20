@@ -4,6 +4,9 @@
 
 - RobotStudio는 ABB 로봇을 프로그래밍하고 시뮬레이션할 수 있는 소프트웨어입니다. 가상 환경에서 로봇을 프로그래밍하고 테스트할 수 있어 실제 로봇을 조작하기 전에 오류를 줄이고 최적화할 수 있습니다.
 
+- RobotWare is a family of controller software with powerful functions for controlling robots and peripheral equipment. (티칭 팬던트에 설치되어 있는 컨트롤 프로그램인 듯)
+
+
 ## RAPID Server Installation
 
 - RAPID Server is a module that allows user to remotely control the ABB robot.
