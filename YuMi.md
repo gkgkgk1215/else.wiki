@@ -32,13 +32,12 @@ To install the RAPID Server on the ABB YuMi:
 
  https://new.abb.com/products/robotics/software-and-digital/downloads
 
-4. Open ABB Robot Studio > Controller Tab
+4. In FlexPendant, Switch YuMi to Manual Mode
 
-5. Add Controller > One Click Connect
+5. Open Robot Studio > Controller > Add Controller > Connect to Controller
 
-
-- Switch YuMi to Manual Mode
-- In the controller tab, Request Write Access
+- Select the activated controller > OK > Log in as Default User
+- In the controller tree, Right click > Request Write Access > Grant Access at FlexPendant
 - Unzip RAPID/YuMi_Backup_Stable.zip
 - Backup down arrow > Restore from Backup > Select the unzipped folder
 - Proceed with restoring backup
