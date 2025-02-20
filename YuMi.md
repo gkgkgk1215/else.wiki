@@ -2,6 +2,10 @@
 
 ## RAPID Server Installation
 
+RAPID Server is a module that allows user to remotely control the ABB robot.
+
+It can be installed through Online Mode of RobotStudio.
+
 To install the RAPID Server on the ABB YuMi:
 
 
