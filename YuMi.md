@@ -36,3 +36,6 @@ To install the RAPID Server on the ABB YuMi:
 - Backup down arrow > Restore from Backup > Select the unzipped folder
 - Proceed with restoring backup
 
+## EGM Setting
+
+- 
