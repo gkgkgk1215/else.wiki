@@ -10,7 +10,7 @@
 
 > Default Gateway: 192.168.125.1
 
-3. Download ABB Robot Studio:
+3. Download ABB Robot Studio (Only supports Windows):
 
  https://new.abb.com/products/robotics/software-and-digital/downloads
 
