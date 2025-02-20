@@ -9,9 +9,9 @@ To install the RAPID Server on the ABB YuMi:
 2. Set IP address
      > IP address: 192.168.125.2
 
-> Subnet mask: 255.255.255.0
+     > Subnet mask: 255.255.255.0
 
-> Default Gateway: 192.168.125.1
+     > Default Gateway: 192.168.125.1
 
 3. Download ABB Robot Studio (Only supports Windows):
 
