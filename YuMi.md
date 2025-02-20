@@ -14,10 +14,11 @@
 
  https://new.abb.com/products/robotics/software-and-digital/downloads
 
+4. Open ABB Robot Studio > Controller Tab
+
+5. Add Controller > One Click Connect
 
 
-- Open ABB Robot Studio > Controller Tab
-- Add Controller > One Click Connect
 - Switch YuMi to Manual Mode
 - In the controller tab, Request Write Access
 - Unzip RAPID/YuMi_Backup_Stable.zip
