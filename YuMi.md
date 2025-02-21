@@ -55,7 +55,15 @@ To install the RAPID Server on the ABB YuMi:
 
 - Robot Studio > Connect Controller > Right Click > Restart (various options)
 
+- If select factory reset, you will need to set up for the gripper:  Menu > Smart Gripper > Activate Grippers
 
+- After activating gripper, you will need to reboot the FlexPendant
+
+## Three-position Enabling Device is Inactive
+
+- Release Emergency Stop button :)
+
+##
 
 
 
