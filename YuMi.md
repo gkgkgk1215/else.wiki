@@ -1,4 +1,5 @@
-- Reference: https://berkeleyautomation.github.io/yumipy/install/install.html#rapid-server-installation
+- Open Abb Driver: https://github.com/robotics/open_abb
+- AUTOLAB Wrapper: https://berkeleyautomation.github.io/yumipy/install/install.html#rapid-server-installation
 
 ## About RobotStudio
 
