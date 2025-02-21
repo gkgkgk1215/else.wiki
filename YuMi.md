@@ -48,3 +48,14 @@ To install the RAPID Server on the ABB YuMi:
 
    - Proceed with restoring backup
 
+
+## Trouble Shooting
+
+### Controller in System Failure
+
+- Robot Studio > Connect Controller > Right Click > Restart (various options)
+
+
+
+
+
