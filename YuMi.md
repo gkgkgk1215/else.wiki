@@ -1,13 +1,13 @@
 - Reference: https://berkeleyautomation.github.io/yumipy/install/install.html#rapid-server-installation
 
-## RobotStudio
+## About RobotStudio
 
 - RobotStudio는 ABB 로봇을 프로그래밍하고 시뮬레이션할 수 있는 소프트웨어입니다. 가상 환경에서 로봇을 프로그래밍하고 테스트할 수 있어 실제 로봇을 조작하기 전에 오류를 줄이고 최적화할 수 있습니다.
 
 - RobotWare is a family of controller software with powerful functions for controlling robots and peripheral equipment.
 
 
-## RAPID Server Installation
+## RAPID Server Installation (Only Supports on Windows)
 
 - RAPID Server is a module that allows user to remotely control the ABB robot.
 
@@ -36,12 +36,15 @@ To install the RAPID Server on the ABB YuMi:
 
 5. Open Robot Studio > Controller > Add Controller > Connect to Controller
 
-- Select the activated controller > OK > Log in as Default User
-- In the controller tree, Right click > Request Write Access > Grant Access at FlexPendant
-- Unzip RAPID/YuMi_Backup_Stable.zip
-- Backup down arrow > Restore from Backup > Select the unzipped folder
-- Proceed with restoring backup
+6. Select the activated controller > OK > Log in as Default User
 
-## EGM Setting
+7. In the controller tree, Right click > Request Write Access > Grant Access at FlexPendant
 
-- 
+8. Download repo:  https://github.com/BerkeleyAutomation/yumipy
+
+   - Unzip RAPID/YuMi_Backup_Stable.zip
+
+9. Controller > Backup > Restore Backup > Select the unzipped folder
+
+   - Proceed with restoring backup
+
