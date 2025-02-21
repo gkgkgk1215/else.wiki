@@ -6,6 +6,8 @@
 
 - RobotWare is a family of controller software with powerful functions for controlling robots and peripheral equipment.
 
+- Default Version of RobotWare is 6.15.07.00 in SurGLab (2025. 1.)
+
 
 ## RAPID Server Installation (Only Supports on Windows)
 
