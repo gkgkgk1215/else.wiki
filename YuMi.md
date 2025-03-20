@@ -55,13 +55,19 @@ To install the RAPID Server on the ABB YuMi:
 
 7. In the controller tree, Right click > Request Write Access > Grant Access at FlexPendant
 
-8. Download repo:  https://github.com/BerkeleyAutomation/yumipy
+8. Controller Tab > File Transfer
 
-   - Unzip RAPID/YuMi_Backup_Stable.zip
+Copy all files in the [abb_driver/rapid](https://github.com/ros-industrial/abb_driver) directory to a "ROS" subdirectory under the system's HOME directory (e.g. /<system>/HOME/ROS/*)
 
-9. Controller > Backup > Restore Backup > Select the unzipped folder
+9. Configuration > Controller > Task
 
-   - Proceed with restoring backup
+10. Configuration > I/O System > Signal
+
+11. Configuration > I/O System > System Output
+
+12. Configuration > Controller > Automatic Loading of Modules
+
+13. Reboot the Controller
 
 
 ## Trouble Shooting
