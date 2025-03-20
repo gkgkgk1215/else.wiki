@@ -1,7 +1,7 @@
 - Open Abb Driver: https://github.com/robotics/open_abb
-- AUTOLAB Wrapper: https://berkeleyautomation.github.io/yumipy/install/install.html#rapid-server-installation
 - ROS Wiki: https://wiki.ros.org/abb_driver
 - ROS Server Install Tutorial:  https://wiki.ros.org/action/show/abb_driver/Tutorials?action=show&redirect=abb%2FTutorials
+- AUTOLAB Wrapper: https://berkeleyautomation.github.io/yumipy/install/install.html#rapid-server-installation
 
 ## About RobotStudio
 
