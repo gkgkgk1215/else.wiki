@@ -61,15 +61,15 @@ Copy all files in the [abb_driver/rapid](https://github.com/ros-industrial/abb_d
 
 9. Create Tasks:  Configuration > Controller > Task
 
-> * NOTES:
+> NOTES:
 
-> * The T_ROB1 motion task probably already exists on your controller.
+> The T_ROB1 motion task probably already exists on your controller.
 
-> * If T_ROB1 has existing motion-control modules, you may need to rename the main() routine in ROS_Motion.mod to ROS_main(). In this case, set the Entry point for T_ROB1 task to ROS_main().
+> If T_ROB1 has existing motion-control modules, you may need to rename the main() routine in ROS_Motion.mod to ROS_main(). In this case, set the Entry point for T_ROB1 task to ROS_main().
 
-> * For multi-robot controllers, specify the desired robot (e.g. rob1) for each task
+> For multi-robot controllers, specify the desired robot (e.g. rob1) for each task
 
-> * SEMISTATIC tasks will auto-start when controller is booted. They are visible, but cannot be easily seen for troubleshooting. For debug or development purposes, it may be desired to set both ROS_*Server tasks to Type=NORMAL.
+> SEMISTATIC tasks will auto-start when controller is booted. They are visible, but cannot be easily seen for troubleshooting. For debug or development purposes, it may be desired to set both ROS_*Server tasks to Type=NORMAL.
 
 10. Create Signals:  Configuration > I/O System > Signal
 
