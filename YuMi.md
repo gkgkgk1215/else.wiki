@@ -9,6 +9,14 @@
 
 - Default Version of RobotWare is 6.15.07.00 in SurGLab (2025. 1.)
 
+## About IRC5 Controller
+
+- IRC5는 ABB에서 만든 5세대 로봇 컨트롤러라고 함
+
+- YuMi는 IRC5C 라는 Compact Version of IRC5를 사용하고 있음
+
+- 기존 IRC5 컨트롤러보다 작고 경량화된 버전으로, 기능은 유사하지만 크기와 일부 성능 차이가 있음
+
 
 ## RAPID Server Installation (Only Supports on Windows)
 
@@ -65,8 +73,6 @@ To install the RAPID Server on the ABB YuMi:
 ## Three-position Enabling Device is Inactive
 
 - Release Emergency Stop button :)
-
-##
 
 
 
