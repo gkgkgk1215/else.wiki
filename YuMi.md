@@ -20,7 +20,7 @@
 - 기존 IRC5 컨트롤러보다 작고 경량화된 버전으로, 기능은 유사하지만 크기와 일부 성능 차이가 있음
 
 
-## RAPID Server Installation (Only Supports on Windows)
+## RAPID Server Installation for ROS (Only Supports on Windows)
 
 - RAPID는 YuMi에 심을 수 있는 프로그래밍 언어라고 보면 됨.
 
@@ -59,13 +59,23 @@ To install the RAPID Server on the ABB YuMi:
 
 Copy all files in the [abb_driver/rapid](https://github.com/ros-industrial/abb_driver) directory to a "ROS" subdirectory under the system's HOME directory (e.g. /<system>/HOME/ROS/*)
 
-9. Configuration > Controller > Task
+9. Create Tasks:  Configuration > Controller > Task
 
-10. Configuration > I/O System > Signal
+NOTES:
 
-11. Configuration > I/O System > System Output
+The T_ROB1 motion task probably already exists on your controller.
 
-12. Configuration > Controller > Automatic Loading of Modules
+If T_ROB1 has existing motion-control modules, you may need to rename the main() routine in ROS_Motion.mod to ROS_main(). In this case, set the Entry point for T_ROB1 task to ROS_main().
+
+For multi-robot controllers, specify the desired robot (e.g. rob1) for each task
+
+SEMISTATIC tasks will auto-start when controller is booted. They are visible, but cannot be easily seen for troubleshooting. For debug or development purposes, it may be desired to set both ROS_*Server tasks to Type=NORMAL.
+
+10. Create Signals:  Configuration > I/O System > Signal
+
+11. Tie Signals to the System Outputs:  Configuration > I/O System > System Output
+
+12. Load Modules to Tasks:  Configuration > Controller > Automatic Loading of Modules
 
 13. Reboot the Controller
 
