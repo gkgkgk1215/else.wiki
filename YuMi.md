@@ -20,6 +20,8 @@
 
 ## RAPID Server Installation (Only Supports on Windows)
 
+- RAPID는 YuMi에 심을 수 있는 프로그래밍 언어라고 보면 됨.
+
 - RAPID Server is a module that allows user to remotely control the ABB robot.
 
 - There is other methods such as RWS(Robot Web Service), ROS2+FastDDS, OPC UA(open62541),  but scripting RAPID is faster than others.
