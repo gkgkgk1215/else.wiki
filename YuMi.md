@@ -36,7 +36,7 @@ To install the RAPID Server on the ABB YuMi:
 
 
 1. Connect YuMi (XP23 Service Port) to your machine via an Ethernet cable
-2. Set IP address
+2. Set IP address (desktop for communication)
      > IP address: 192.168.125.2
 
      > Subnet mask: 255.255.255.0
