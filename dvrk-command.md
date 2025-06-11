@@ -15,11 +15,11 @@ rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML 
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -s 46927
 
 
-*** IO Check
+## IO Check
 
 rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-ECM-438610.xml
 
 
-*** Console
+## Console
 
 
