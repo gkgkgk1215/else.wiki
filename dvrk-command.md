@@ -1,6 +1,6 @@
 https://dvrk.readthedocs.io/2.3.0/index.html
 
-``Generate config
+## Generate config
 
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM1 -g Si -H dRA1 -s 615178
 
