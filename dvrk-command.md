@@ -19,6 +19,8 @@ rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR 
 
 rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
 
+~/catkin_ws/devel/bin/sawRobotIO1394QtConsole -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
+
 
 ## Console
 
