@@ -22,11 +22,20 @@ rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daV
 ~/catkin_ws/devel/bin/sawRobotIO1394QtConsole -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
 
 
+
+sudo apt install python-is-python3
+
 qladisp
 
 qlacommand -c close-relays
 
 sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM2-432789.xml
+
+rosrun dvrk_robot dvrk_console_json -j console-PSM2.json
+
+rosrun dvrk_python dvrk_arm_test.py -a PSM2
+
+
 
 ESPM LED should be steady in green
 
