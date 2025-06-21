@@ -18,6 +18,11 @@
 
 You will need:
  1 ESPM board per SUJ
+***
+`12
+
+***
+
  1 ESPM board per PSM(or ECM)
 
 These boards are responsible for updating the firmware of each arm at every boot. You must ensure that the appropriate version of the firmware is correctly copied to the Micro SD card inserted in each ESPM board.
