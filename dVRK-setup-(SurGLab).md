@@ -16,13 +16,9 @@
 2. Place the 4 DVRK controllers in this space.
 3. (IMPORTANT) Check the number of custom ESPM boards you have:
 
-> You will need:
-
-One ESPM board per SUJ,
-
-One per PSM or ECM,
-
-And one per controller.
+You will need:
+> 1 ESPM board per SUJ
+> 1 ESPM board per PSM(or ECM)
 
 These boards are responsible for updating the firmware of each arm at every boot. You must ensure that the appropriate version of the firmware is correctly copied to the Micro SD card inserted in each ESPM board.
 
