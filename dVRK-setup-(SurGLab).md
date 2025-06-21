@@ -42,6 +42,7 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 2. Find the thick cables that comes from the MTM to the controller.
 3. Connect the cables to the controller.
 
+
 # Software
 
 ### Install
@@ -50,7 +51,22 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 ```
 sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion gfortran libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev python3-vcstool python3-catkin-tools python3-osrf-pycommon
 ```
-3. 
+3. Install dvrk packages
+```
+# this depends on the ROS version you're using
+source /opt/ros/noetic/setup.bash
+mkdir -p ~/catkin_ws/src           # create the catkin workspace
+cd ~/catkin_ws                     # go in the workspace
+catkin init                        # create files for catkin build tool
+catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release # all code should be compiled in release mode
+cd src                             # go in source directory to pull code
+# make sure you use the correct vcs file
+vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros1-dvrk-devel.vcs --recursive
+catkin build --summary             # ... and finally compile everything
+source ~/catkin_ws/devel/setup.bash
+```
+
+4.
 
 
 
