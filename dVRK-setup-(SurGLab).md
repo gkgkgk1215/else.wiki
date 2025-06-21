@@ -31,7 +31,7 @@ https://github.com/jhu-cisst/mechatronics-embedded/releases/latest/download/fpga
 ***
 
 4. Remove the plastic cover on the PSM/ECM and connect the ESPM board. Make sure the cable with the yellow marking must be oriented toward the board.
-5. Remove the platic cover on the SUJ and connect the ESPM board. Make sure the cable with the yellow marking must be oriented toward the board.
+5. Remove the platic cover on the SUJ and connect the ESPM board. With the internal board of the SUJ facing you, plug the ESPM board into the connector located on the left side. Make sure the cable with the yellow marking must be oriented toward the board.
 6. Before powering on the system, connect the controller’s dSIB board, safety chain, FireWire (or Ethernet) cable, and power cable. (Refer to the dVRK Wiki for details.)
 7. Turn on the power of the controller. Each ESPM board's LED will briefly turn on (approximately 1 second) and then turn off.
 In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a blue LED.
@@ -78,7 +78,21 @@ if [ -f ~/catkin_ws/devel/cisstvars.sh ]; then
 fi
 ```
 
-5. 
+5. Use a ROS launch file to start the dVRK in simulated mode with the patient cart only:
+```
+source ~/catkin_ws/devel/setup.bash
+roslaunch dvrk_model patient_cart.launch generation:=Classic
+```
+
+### Connection Check
+
+1. `qladisp`
+2. `
+
+
+
+### Calibration
+
 
 
 
