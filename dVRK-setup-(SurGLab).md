@@ -20,8 +20,6 @@
 
 1. Remove all electronic components in the base of the patient cart, including battery, power supply, FPGA circuit etc
 2. Place the 4 DVRK controllers in this space.
-
-***
 3. (**IMPORTANT**) Check the number of custom ESPM boards you have:
 
 * You will need:  1 ESPM board per SUJ and 1 ESPM board per PSM(or ECM). The ESPM boards are provided by JHU.
@@ -32,7 +30,6 @@
 https://github.com/jhu-cisst/mechatronics-embedded/releases/latest/download/fpgav3-micro-sd.zip
 * For the boards attached to the SUJ, use the firmware provided by JHU.
 * Each controller also has a Micro SD card, and the same firmware as PSM/ECM should be copied onto it.
-***
 
 4. Remove the plastic cover on the PSM/ECM and connect the ESPM board. Make sure the cable with the yellow marking must be oriented toward the board.
 5. Remove the platic cover on the SUJ and connect the ESPM board. With the internal board of the SUJ facing you, plug the ESPM board into the connector located on the left side. Make sure the cable with the yellow marking must be oriented toward the board.
