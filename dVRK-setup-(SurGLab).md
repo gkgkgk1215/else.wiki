@@ -12,7 +12,7 @@
 
 # Hardware Setup
 
-## For PSM/ECM/SUJ
+### For PSM/ECM/SUJ
 
 1. Remove all electronic components in the base of the patient cart, including battery, power supply, FPGA circuit etc
 2. Place the 4 DVRK controllers in this space.
