@@ -44,7 +44,7 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 
 # Software
 
-## Install
+### Install
 1. Install ROS
 2. Install dependencies
 `sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion gfortran libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev python3-vcstool python3-catkin-tools python3-osrf-pycommon`
