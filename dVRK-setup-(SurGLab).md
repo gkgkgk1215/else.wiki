@@ -86,6 +86,10 @@ roslaunch dvrk_model patient_cart.launch generation:=Classic
 
 ### Connection Check
 
+0. Python setting:
+```
+sudo apt install python-is-python3
+```
 1. Check connection to the QLA board: `qladisp`
 2. Generate config file:
 ```
@@ -96,16 +100,25 @@ rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a ECM -
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -s 60581
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -s 46927
 ```
-3. 
+3. Close relay:
+```
+qlacommand -c close-relays
+```
+4. Potentiometer Calibration:
+```
+sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM2-432789.xml
+```
+5. Run console:
+```
+rosrun dvrk_robot dvrk_console_json -j console-PSM2.json
+```
+6. (Warning) Test arm:
+```
+rosrun dvrk_python dvrk_arm_test.py -a PSM2
+```
 
-
-
-
-### Calibration
-
-
-
-
-
-
-
+# Else
+```
+rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
+~/catkin_ws/devel/bin/sawRobotIO1394QtConsole -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
+```
