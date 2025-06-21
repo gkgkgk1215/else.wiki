@@ -16,7 +16,7 @@
 2. Place the 4 DVRK controllers in this space.
 3. (IMPORTANT) Check the number of custom ESPM boards you have:
 
-`You will need:`
+> You will need:
 
 One ESPM board per SUJ,
 
