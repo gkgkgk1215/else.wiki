@@ -115,7 +115,7 @@ qlacommand -c close-relays
 ```
 4. Potentiometer Calibration:
 ```
-sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM2-432789.xml
+sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
 ```
 5. Run console:
 ```
