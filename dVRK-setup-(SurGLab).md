@@ -93,7 +93,7 @@ source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_model patient_cart.launch generation:=Classic
 ```
 
-### Connection Check
+### Calibration
 
 0. Python setting:
 ```
@@ -129,11 +129,13 @@ sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_confi
 sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-MTMR-46927.xml
 ```
 
-5. Run console:
+### Running
+
+* Run console:
 ```
 rosrun dvrk_robot dvrk_console_json -j ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/console-PSM2.json
 ```
-6. (Warning) Test arm:
+* (Warning) Test arm:
 ```
 rosrun dvrk_python dvrk_arm_test.py -a PSM2
 ```
