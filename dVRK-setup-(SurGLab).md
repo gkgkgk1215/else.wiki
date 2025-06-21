@@ -86,8 +86,18 @@ roslaunch dvrk_model patient_cart.launch generation:=Classic
 
 ### Connection Check
 
-1. `qladisp`
-2. `
+1. Check connection to the QLA board: `qladisp`
+2. Generate config file:
+```
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM1 -g Si -H dRA1 -s 615178
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM2 -g Si -H dRA1 -s 432789
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM3 -g Si -H dRA1 -s 640216
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a ECM -g Si -H dRA1 -s 342471
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -s 60581
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -s 46927
+```
+3. 
+
 
 
 
