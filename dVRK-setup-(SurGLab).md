@@ -4,7 +4,7 @@
 * dVRK Wiki (community): https://research.intusurg.com/index.php/Main_Page
 * dVRK repo by JHU:  https://github.com/jhu-dvrk
 
-***
+
 
 # System Version
 
@@ -12,7 +12,7 @@
 * We replaced the existing arms with 1 PSM and 1 ECM provided by IS, ensuring compatibility with the dVRK system.
 * Current configuration: Si ver. for PSM&ECM, Classic ver. for MTM
 
-***
+
 
 # Hardware Setup
 
@@ -46,7 +46,7 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 2. Find the thick cables that comes from the MTM to the controller.
 3. Connect the cables to the controller.
 
-***
+
 
 # Software
 
@@ -121,7 +121,8 @@ rosrun dvrk_robot dvrk_console_json -j console-PSM2.json
 ```
 rosrun dvrk_python dvrk_arm_test.py -a PSM2
 ```
-***
+
+
 # Else
 ```
 rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
