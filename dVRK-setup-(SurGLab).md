@@ -69,7 +69,13 @@ catkin build --summary             # ... and finally compile everything
 source ~/catkin_ws/devel/setup.bash
 ```
 
-4. Add the following lines at the end of your `~/.bashrc` file:
+4. Install dvrk packages
+```
+cd ~/catkin_ws/src
+git clone https://github.com/gkgkgk1215/dvrk_config_dgist.git
+```
+
+5. Add the following lines at the end of your `~/.bashrc` file:
 ```
 # for ROS
 if [ -f ~/catkin_ws/devel/setup.bash ]; then
@@ -81,7 +87,7 @@ if [ -f ~/catkin_ws/devel/cisstvars.sh ]; then
 fi
 ```
 
-5. Use a ROS launch file to start the dVRK in simulated mode with the patient cart only:
+6. Use a ROS launch file to start the dVRK in simulated mode with the patient cart only:
 ```
 source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_model patient_cart.launch generation:=Classic
@@ -113,7 +119,7 @@ sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM2-432789
 ```
 5. Run console:
 ```
-rosrun dvrk_robot dvrk_console_json -j console-PSM2.json
+rosrun dvrk_robot dvrk_console_json -j ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/console-PSM2.json
 ```
 6. (Warning) Test arm:
 ```
