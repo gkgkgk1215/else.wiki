@@ -37,3 +37,21 @@ https://github.com/jhu-cisst/mechatronics-embedded/releases/latest/download/fpga
 In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a blue LED.
 
 
+## For MTM
+1. Remove the plastic cover on the back of the master console.
+2. Find the thick cables that comes from the MTM to the controller.
+3. Connect the cables to the controller.
+
+# Software
+
+## Install
+1. Install ROS
+2. Install dependencies
+`sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion gfortran libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev python3-vcstool python3-catkin-tools python3-osrf-pycommon`
+
+
+
+
+
+
+
