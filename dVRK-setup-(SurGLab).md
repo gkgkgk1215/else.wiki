@@ -12,13 +12,15 @@
 
 # Hardware Setup
 
+## For PSM/ECM/SUJ
+
 1. Remove all electronic components in the base of the patient cart, including battery, power supply, FPGA circuit etc
 2. Place the 4 DVRK controllers in this space.
 
 ***
 3. (**IMPORTANT**) Check the number of custom ESPM boards you have:
 
-* You will need:  1 ESPM board per SUJ and 1 ESPM board per PSM(or ECM)
+* You will need:  1 ESPM board per SUJ and 1 ESPM board per PSM(or ECM). The ESPM boards are provided by JHU.
 * These boards are responsible for updating the firmware of each arm at **every boot**.
 * You must ensure that the appropriate version of the firmware is correctly copied to the Micro SD card inserted in each ESPM board.
 * For the boards attached to PSM/ECM, copy the firmware from the following link:
@@ -28,7 +30,10 @@ https://github.com/jhu-cisst/mechatronics-embedded/releases/latest/download/fpga
 * Each controller also has a Micro SD card, and the same firmware as PSM/ECM should be copied onto it.
 ***
 
-4. Remove the plastic cover on the robot arm (PSM) and connect the custom ESPM board (by JHU). Make sure the cable with the yellow marking must be oriented toward the board.
-5. Remove the platic cover on the robot arm (
+4. Remove the plastic cover on the PSM/ECM and connect the ESPM board. Make sure the cable with the yellow marking must be oriented toward the board.
+5. Remove the platic cover on the SUJ and connect the ESPM board. Make sure the cable with the yellow marking must be oriented toward the board.
+6. Before powering on the system, connect the controller’s dSIB board, safety chain, FireWire (or Ethernet) cable, and power cable. (Refer to the dVRK Wiki for details.)
+7. Turn on the power of the controller. Each ESPM board's LED will briefly turn on (approximately 1 second) and then turn off.
+In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a blue LED.
 
 
