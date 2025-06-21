@@ -19,7 +19,9 @@
 ### For PSM/ECM/SUJ
 
 1. **Clean-up**: Remove all electronic components in the base of the patient cart, including battery, power supply, FPGA circuit etc
+
 2-1. **Controller**: Place the 4 DVRK controllers in this space. Open each controller and set the board ID.
+
 2-2. **dSIB board**: Connect the controller’s dSIB board, safety chain, FireWire (or Ethernet) cable, and power cable. (Refer to the dVRK Wiki for details.) Use #4-40x3/8inch (L=9.5mm) screw to tighten dSIB board to the back of the controller. 
 
 3. **(IMPORTANT) ESPM setting**: Check the number of custom ESPM boards you have:
