@@ -4,11 +4,13 @@
 * dVRK Wiki (community): https://research.intusurg.com/index.php/Main_Page
 * dVRK repo by JHU:  https://github.com/jhu-dvrk
 
+
 # System Version
 
 * Original version: da Vinci S full system (clinical)
 * We replaced the existing arms with 1 PSM and 1 ECM provided by IS, ensuring compatibility with the dVRK system.
 * Current configuration: Si ver. for PSM&ECM, Classic ver. for MTM
+
 
 # Hardware Setup
 
