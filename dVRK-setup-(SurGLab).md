@@ -66,8 +66,19 @@ catkin build --summary             # ... and finally compile everything
 source ~/catkin_ws/devel/setup.bash
 ```
 
-4.
+4. Add the following lines at the end of your `~/.bashrc` file:
+```
+# for ROS
+if [ -f ~/catkin_ws/devel/setup.bash ]; then
+  . ~/catkin_ws/devel/setup.bash
+fi
+# for cisst (optional)
+if [ -f ~/catkin_ws/devel/cisstvars.sh ]; then
+  . ~/catkin_ws/devel/cisstvars.sh
+fi
+```
 
+5. 
 
 
 
