@@ -108,7 +108,7 @@ rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a ECM -
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -s 60581
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -s 46927
 ```
-* We need to modify the file. In 'PSM1-615178.json', uncomment the following line and change underscore to hipen:
+* We need to modify the file. In 'PSM(x)-(serial_number).json', uncomment the following line and change underscore to hipen:
 ```
 Before:  // , "mounting_pitch": -0.78540 // -45 for Si PSM1 on SUJ
 After:   , "mounting-pitch": -0.78540 // -45 for Si PSM1 on SUJ
