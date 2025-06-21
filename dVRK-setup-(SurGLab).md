@@ -18,7 +18,7 @@
 ***
 3. (**IMPORTANT**) Check the number of custom ESPM boards you have:
 
-You will need:
+### You will need:
 * 1 ESPM board per SUJ
 * 1 ESPM board per PSM(or ECM)
 
