@@ -43,7 +43,9 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 
 ## For MTM
 1. **Cover:** Remove the plastic covers on the side/back of the master console.
-2. **Clean-up:** Remove all electric components at the back, including battery, power supply, PCB boards, etc. We only need large cables connected to MTM. But **NEVER CUT** electrical wires.
+2. **Clean-up:** Remove all electric components at the back, including battery, power supply, PCB boards, etc. Please refer to the document, **S_Console_Disassembly** from dVRK community.
+
+We only need large cables connected to MTM. But **NEVER CUT** electrical wires.
 3. Connect the thick cables that comes from the MTM to the controller.
 4. Update the micro-SD card in the MTM controller. (one card for each controller)
 5. Check connection of the safety chain, firewire, etc.
