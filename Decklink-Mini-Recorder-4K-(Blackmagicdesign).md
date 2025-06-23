@@ -13,6 +13,7 @@ sudo dpkg -i *
 
 # Install SDK
 
+* (IMPORTANT) "SDK Version" should be same as "Driver Version"
 * Developer--Desktop--SDK and Software--SDK--Download
 * Download the driver and extract (Blackmagic_DeckLink_SDK_12.4.2.zip)
 * Compile and check the list of device:
