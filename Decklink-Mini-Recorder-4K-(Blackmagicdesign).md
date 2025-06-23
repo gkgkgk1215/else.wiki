@@ -36,6 +36,19 @@ ls /dev/blackmagic
 
 * You can quickly test the frame grabber using `MediaExpress` which should be installed along the drivers. You can also select the video input using `BlackmagicDesktopVideoSetup` (also installed along drivers).
 
+* Check in the "MediaExpress" that you see the image streaming. Change the source and check the images are properly showing.
+* If only one source is working, debug using ffmpeg. In my case, the issue was fixed while installing 'nasm' and the following dependencies:  (debugging with GPT was really helpful)
+```
+sudo apt update
+sudo apt install nasm
+
+and
+
+sudo apt install yasm pkg-config libavdevice-dev libavfilter-dev libavformat-dev \
+libswscale-dev libavcodec-dev libavutil-dev libfreetype6-dev
+```
+
+
 # Install ROS package for streaming (gstreamer, gscam)
 * 
 
