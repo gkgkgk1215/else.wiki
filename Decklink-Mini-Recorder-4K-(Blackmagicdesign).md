@@ -14,12 +14,17 @@ sudo dpkg -i *
 # Install SDK
 
 * Developer--Desktop--SDK and Software--SDK--Download
-* Download the driver and extract (Blackmagic_DeckLink_SDK_14.4.zip)
+* Download the driver and extract (Blackmagic_DeckLink_SDK_12.4.2.zip)
 * Compile and check the list of device:
 ```
-cd ~/Downloads/Blackmagic_DeckLink_SDK_14.4/Blackmagic DeckLink SDK 14.4/Linux/Samples
+cd ~/Downloads/Blackmagic_DeckLink_SDK_12.4.2/Blackmagic\ DeckLink\ SDK\ 12.4.2/Linux/Samples/
 make
-cd ~/Downloads/Blackmagic_DeckLink_SDK_14.4/Blackmagic DeckLink SDK 14.4/Linux/Samples/bin/x86_64
+```
+* Test Device
+```
+cd ~/Downloads/Blackmagic_DeckLink_SDK_12.4.2/Blackmagic\ DeckLink\ SDK\ 12.4.2/Linux/Samples/bin/x86_64
 ./DeviceList
+./Capture -d 0 -m -1
+./CaptureStills -d 0 -m -1 -n 10 -i 60 ~/Pictures/
 ```
 
