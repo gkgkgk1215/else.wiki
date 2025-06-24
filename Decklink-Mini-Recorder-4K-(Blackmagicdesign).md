@@ -49,7 +49,8 @@ libswscale-dev libavcodec-dev libavutil-dev libfreetype6-dev
 ```
 
 
-# Install ROS package for streaming (gstreamer, gscam)
+# gstreamer
+
 * To test if the drivers are working and the cards are working, use gstreamer 1.0 or greater. You will also need the proper gstreamer plugins installed:
 ```
 sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad
@@ -75,6 +76,8 @@ gst-launch-1.0 decklinkvideosrc device-number=0 ! videoconvert ! autovideosink
 gst-launch-1.0 decklinkvideosrc device-number=1 ! videoconvert ! autovideosink
 ```
 
+# ROS
 
+### gscam
 
 
