@@ -56,9 +56,9 @@ sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.
 ```
 * Once gstreamer is installed, you can use a few command lines to test the drivers:
 
-`gst-inspect-1.0 decklinkvideosrc` will show you the different parameters for the DeckLink gstreamer plugin
+> `gst-inspect-1.0 decklinkvideosrc` will show you the different parameters for the DeckLink gstreamer plugin
 
-`gst-launch-1.0` can be used to launch the streamer and pipe it to see the video live on the computer.
+> `gst-launch-1.0` can be used to launch the streamer and pipe it to see the video live on the computer.
 
 For example, we used `gst-launch-1.0 -v decklinkvideosrc mode=0 connection=sdi device-number=0 ! videoconvert ! autovideosink`.
 
