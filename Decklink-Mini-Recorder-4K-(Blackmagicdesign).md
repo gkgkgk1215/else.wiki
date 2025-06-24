@@ -78,6 +78,29 @@ gst-launch-1.0 decklinkvideosrc device-number=1 ! videoconvert ! autovideosink
 
 # ROS
 
-### gscam
+## gscam
+
+* Install packages:
+```
+sudo apt update
+sudo apt install ros-noetic-image-transport ros-noetic-camera-info-manager gstreamer1.0-tools gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
+```
+
+* Clone gscam from repo:
+```
+cd ~/catkin_ws/src
+git clone https://github.com/hap1961/gscam.git
+cd ~/catkin_ws/src/gscam
+git checkout noetic-devel
+
+cd ~/catkin_ws
+rosdep install --from-paths src --ignore-src -r -y
+catkin build
+```
+
+* Run using dvrk_video package
+```
+export GSCAM_CONFIG="v4l2src device=/dev/video0 ! video/x-raw, width=640, height=480, framerate=30/1 ! videoconvert ! rosimagesink"
+
 
 
