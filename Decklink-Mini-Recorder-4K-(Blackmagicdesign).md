@@ -100,7 +100,21 @@ catkin build
 
 * Run using dvrk_video package
 ```
-export GSCAM_CONFIG="v4l2src device=/dev/video0 ! video/x-raw, width=640, height=480, framerate=30/1 ! videoconvert ! rosimagesink"
+roslaunch dvrk_video gscam_decklink.launch
+or
+roslaunch dvrk_video gscam_decklink_stereo.launch stereo_rig_name:=dvrk
+```
+
+In another terminal you can check the image using:
+```
+rosrun image_view image_view image:=/dvrk/left/image_raw/compressed
+or
+rosrun rqt_image_view rqt_image_view
+```
+
+
+
+
 
 
 
