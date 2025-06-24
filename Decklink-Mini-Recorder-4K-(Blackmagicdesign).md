@@ -50,6 +50,28 @@ libswscale-dev libavcodec-dev libavutil-dev libfreetype6-dev
 
 
 # Install ROS package for streaming (gstreamer, gscam)
-* 
+* To test if the drivers are working and the cards are working, use gstreamer 1.0 or greater. You will also need the proper gstreamer plugins installed:
+```
+sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad
+```
+* Once gstreamer is installed, you can use a few command lines to test the drivers:
+
+`gst-inspect-1.0 decklinkvideosrc` will show you the different parameters for the DeckLink gstreamer plugin
+
+`gst-launch-1.0` can be used to launch the streamer and pipe it to see the video live on the computer. For example, we used `gst-launch-1.0 -v decklinkvideosrc mode=0 connection=sdi device-number=0 ! videoconvert ! autovideosink`.
+
+`mode=0` is for auto-detection and is optional
+
+`connection=sdi` is to force to use an SDI input if your card has different types of inputs. This is optional.
+
+`device-number=0` is to select which input to use if you have multiple inputs
+
+On a DeckLink Duo, we found that one can see the stereo video using two text terminals:
+```
+gst-launch-1.0 decklinkvideosrc device-number=0 ! videoconvert ! autovideosink
+gst-launch-1.0 decklinkvideosrc device-number=1 ! videoconvert ! autovideosink
+```
+
+
 
 
