@@ -76,9 +76,7 @@ gst-launch-1.0 decklinkvideosrc device-number=0 ! videoconvert ! autovideosink
 gst-launch-1.0 decklinkvideosrc device-number=1 ! videoconvert ! autovideosink
 ```
 
-# ROS
-
-## gscam
+# ROS package: gscam
 
 * Install packages:
 ```
