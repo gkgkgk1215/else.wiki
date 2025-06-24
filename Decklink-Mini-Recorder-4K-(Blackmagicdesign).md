@@ -58,7 +58,9 @@ sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.
 
 `gst-inspect-1.0 decklinkvideosrc` will show you the different parameters for the DeckLink gstreamer plugin
 
-`gst-launch-1.0` can be used to launch the streamer and pipe it to see the video live on the computer. For example, we used `gst-launch-1.0 -v decklinkvideosrc mode=0 connection=sdi device-number=0 ! videoconvert ! autovideosink`.
+`gst-launch-1.0` can be used to launch the streamer and pipe it to see the video live on the computer.
+
+For example, we used `gst-launch-1.0 -v decklinkvideosrc mode=0 connection=sdi device-number=0 ! videoconvert ! autovideosink`.
 
 `mode=0` is for auto-detection and is optional
 
@@ -67,6 +69,7 @@ sudo apt install gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.
 `device-number=0` is to select which input to use if you have multiple inputs
 
 On a DeckLink Duo, we found that one can see the stereo video using two text terminals:
+
 ```
 gst-launch-1.0 decklinkvideosrc device-number=0 ! videoconvert ! autovideosink
 gst-launch-1.0 decklinkvideosrc device-number=1 ! videoconvert ! autovideosink
