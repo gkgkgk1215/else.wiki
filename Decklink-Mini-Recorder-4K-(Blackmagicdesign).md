@@ -101,6 +101,8 @@ catkin build
 roslaunch dvrk_video gscam_decklink.launch
 or
 roslaunch dvrk_video gscam_decklink_stereo.launch stereo_rig_name:=dvrk
+or
+roslaunch decklink_stereo_goovis.launch stereo_rig_name:=dvrk
 ```
 
 In another terminal you can check the image using:
