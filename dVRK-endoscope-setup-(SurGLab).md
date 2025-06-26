@@ -1,5 +1,5 @@
-* Official Webpage:  https://www.blackmagicdesign.com/
 * Model:  Decklink Mini Recorder 4K (Blackmagicdesign)
+* Official Webpage:  https://www.blackmagicdesign.com/
 
 # Install Linux Driver
 
