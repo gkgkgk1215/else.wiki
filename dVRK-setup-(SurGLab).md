@@ -185,6 +185,17 @@ rosrun dvrk_robot dvrk_console_json -j console-MTMR.json -K -C
 rosrun dvrk_python dvrk_calibrate_potentiometers.py -t scales -a MTMR -c sawRobotIO1394-MTMR-46927.xml (in another terminal)
 ```
 
+* Calibrate Offset
+```
+rosrun dvrk_robot dvrk_console_json -j console-MTML.json -K -C
+
+rosrun dvrk_python dvrk_calibrate_potentiometers.py -t offsets -a MTML -c sawRobotIO1394-MTML-60581.xml (in another terminal)
+
+rosrun dvrk_robot dvrk_console_json -j console-MTMR.json -K -C
+
+rosrun dvrk_python dvrk_calibrate_potentiometers.py -t offsets -a MTMR -c sawRobotIO1394-MTMR-46927.xml (in another terminal)
+```
+
 
 * Calibrate MTM Gripper
 ```
