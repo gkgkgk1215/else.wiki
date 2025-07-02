@@ -160,21 +160,30 @@ rosrun dvrk_python dvrk_arm_test.py -a PSM2
 
 ### MTM Calibration
 
-* Generate config files
+* Generate Config Files
 ```
 dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
 
 dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927\
 ```
 
-* Calibrate motor current
+* Calibrate Motor Current
 ```
 sawRobotIO1394CurrentCalibration -c sawRobotIO1394-MTML-60581.xml
 
 sawRobotIO1394CurrentCalibration -c sawRobotIO1394-MTMR-46927.xml
 ```
 
-* Calibrate MTM gripper
+* Calibrate Scale
+```
+rosrun dvrk_robot dvrk_console_json -j console-MTMR.json -K -C
+
+rosrun dvrk_python dvrk_calibrate_potentiometers.py -t scales -a MTMR -c sawRobotIO1394-MTMR-46927.xml (in another terminal)
+```
+
+
+
+* Calibrate MTM Gripper
 ```
 sawIntuitiveResearchKitGripperCalibration -c sawRobotIO1394-MTML-gripper-60581.xml
 
