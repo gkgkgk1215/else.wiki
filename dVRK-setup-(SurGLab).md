@@ -176,11 +176,14 @@ sawRobotIO1394CurrentCalibration -c sawRobotIO1394-MTMR-46927.xml
 
 * Calibrate Scale
 ```
+rosrun dvrk_robot dvrk_console_json -j console-MTML.json -K -C
+
+rosrun dvrk_python dvrk_calibrate_potentiometers.py -t scales -a MTML -c sawRobotIO1394-MTML-60581.xml (in another terminal)
+
 rosrun dvrk_robot dvrk_console_json -j console-MTMR.json -K -C
 
 rosrun dvrk_python dvrk_calibrate_potentiometers.py -t scales -a MTMR -c sawRobotIO1394-MTMR-46927.xml (in another terminal)
 ```
-
 
 
 * Calibrate MTM Gripper
@@ -203,3 +206,7 @@ rosrun dvrk_robot dvrk_console_json -j console-MTMR.json
 rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
 ~/catkin_ws/devel/bin/sawRobotIO1394QtConsole -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
 ```
+
+# Trouble Shooting
+* MTM is not able to home: potentiometer issue. Mine was the second issue mentioned in the following video: https://www.youtube.com/watch?v=w1Cm5DAo1_k
+* 
