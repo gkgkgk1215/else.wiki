@@ -146,12 +146,6 @@ sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_confi
 ```
 sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-ECM-342471.xml
 ```
-```
-sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-MTML-60581.xml
-```
-```
-sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-MTMR-46927.xml
-```
 
 ### Running
 
@@ -166,7 +160,33 @@ rosrun dvrk_python dvrk_arm_test.py -a PSM2
 
 ### MTM Calibration
 
-* 
+* Generate config files
+```
+dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
+
+dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927\
+```
+
+* Calibrate motor current
+```
+sawRobotIO1394CurrentCalibration -c sawRobotIO1394-MTML-60581.xml
+
+sawRobotIO1394CurrentCalibration -c sawRobotIO1394-MTMR-46927.xml
+```
+
+* Calibrate MTM gripper
+```
+sawIntuitiveResearchKitGripperCalibration -c sawRobotIO1394-MTML-gripper-60581.xml
+
+sawIntuitiveResearchKitGripperCalibration -c sawRobotIO1394-MTMR-gripper-46927.xml
+```
+
+* Test 
+```
+rosrun dvrk_robot dvrk_console_json -j console-MTML.json
+
+rosrun dvrk_robot dvrk_console_json -j console-MTMR.json
+```
 
 
 # Else
