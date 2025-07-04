@@ -219,5 +219,7 @@ rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daV
 ```
 
 # Trouble Shooting
-* MTM is not able to home: potentiometer issue. Mine was the second issue mentioned in the following video: https://www.youtube.com/watch?v=w1Cm5DAo1_k
+### MTM is not able to home
 * 
+
+
