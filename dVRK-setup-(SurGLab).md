@@ -236,5 +236,4 @@ m_trajectory_j.goal_tolerance.at(JNT_WRIST_ROLL) = 6.0 * cmnPI_180; // roll has 
 m_trajectory_j.goal_tolerance.at(4) = 4.0 * cmnPI_180; // roll has low encoder resolution
 ```
 * Recompile ``catkin build`` to reflect the change.
-* 
 
