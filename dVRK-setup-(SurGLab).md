@@ -41,7 +41,7 @@ https://github.com/jhu-cisst/mechatronics-embedded/releases/latest/download/fpga
 In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a blue LED.
 
 
-## For MTM & Video
+## For Surgeon's Console
 1. **Cover:** Remove the plastic covers on the side/back of the master console.
 2. **Clean-up:** Remove all electric components at the back, including battery, power supply, PCB boards, etc. Please refer to the document, **S_Console_Disassembly** from dVRK community. We only need large cables connected to MTM. But **NEVER CUT** electrical wires.
 
