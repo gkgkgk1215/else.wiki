@@ -16,7 +16,7 @@
 
 # Hardware Setup
 
-### For PSM/ECM/SUJ
+## For PSM/ECM/SUJ
 
 1. **Clean-up**: Remove all electronic components in the base of the patient cart, including battery, power supply, FPGA circuit etc
 
@@ -52,7 +52,7 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 
 # Software
 
-### Install
+## Install
 1. Install ROS
 2. Install dependencies (Ubuntu 20.04 with ROS Noetic)
 ```
@@ -97,7 +97,7 @@ source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_model patient_cart.launch generation:=Classic
 ```
 
-### PSM/ECM Calibration
+## PSM/ECM Calibration
 
 0. Python setting:
 ```
@@ -147,24 +147,13 @@ sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_confi
 sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-ECM-342471.xml
 ```
 
-### Running
-
-* Run console:
-```
-rosrun dvrk_robot dvrk_console_json -j ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/console-PSM2.json
-```
-* (Warning) Test arm:
-```
-rosrun dvrk_python dvrk_arm_test.py -a PSM2
-```
-
-### MTM Calibration
+## MTM Calibration
 
 * Generate Config Files
 ```
 dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
 
-dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927\
+dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927
 ```
 
 * Calibrate Motor Current
@@ -212,14 +201,34 @@ rosrun dvrk_robot dvrk_console_json -j console-MTMR.json
 ```
 
 
-# Else
+# Command
+*
+## Running
+
+* Run console:  
 ```
-rosrun saw_robot_io_1394_ros robot_io_console -c src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
-~/catkin_ws/devel/bin/sawRobotIO1394QtConsole -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
+rosrun dvrk_robot dvrk_console_json -j console-PSM2.json
 ```
+* ``console.json`` Reference:  https://github.com/dvrk-config/dvrk_config_jhu/tree/main
+
+* Test arm:
+```
+rosrun dvrk_python dvrk_arm_test.py -a PSM2
+```
+
+* Else
+```
+rosrun saw_robot_io_1394_ros robot_io_console -c sawRobotIO1394-PSM2-432789.xml
+~/catkin_ws/devel/bin/sawRobotIO1394QtConsole -c sawRobotIO1394-PSM2-432789.xml
+```
+
+# Hand-eye Calibration
+* Coordinate System: https://dvrk.readthedocs.io/devel/pages/development/frames/suj.html
+* JHU repo:  https://github.com/jhu-dvrk/dvrk_camera_registration
+
 
 # Trouble Shooting
 ### MTM is not able to home
-* 
+* Open file:  ``gedit ~/catkin_ws/src/cisst-saw/sawIntuitiveResearchKit/core/components/code/mtsIntuitiveResearchKitMTM.cpp``
 
 
