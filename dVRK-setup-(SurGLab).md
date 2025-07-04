@@ -228,7 +228,14 @@ rosrun saw_robot_io_1394_ros robot_io_console -c sawRobotIO1394-PSM2-432789.xml
 
 
 # Trouble Shooting
-### MTM is not able to home
-* Open file:  ``gedit ~/catkin_ws/src/cisst-saw/sawIntuitiveResearchKit/core/components/code/mtsIntuitiveResearchKitMTM.cpp``
+## MTM is not able to home.
+* Open file and modify homing tolerance:
+```
+gedit ~/catkin_ws/src/cisst-saw/sawIntuitiveResearchKit/core/components/code/mtsIntuitiveResearchKitMTM.cpp
+
+m_trajectory_j.goal_tolerance.SetAll(3.0 * cmnPI_180); // hard coded to 3 degrees
+m_trajectory_j.goal_tolerance.at(JNT_WRIST_ROLL) = 6.0 * cmnPI_180; // roll has low encoder resolution
+m_trajectory_j.goal_tolerance.at(4) = 4.0 * cmnPI_180; // roll has low encoder resolution
+```
 
 
