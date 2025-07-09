@@ -14,7 +14,7 @@
 
 
 
-# Hardware Setup for PSM/ECM/SUJ
+# Hardware Setup for Patient Cart
 
 1. **Clean-up**: Remove all electronic components in the base of the patient cart, including battery, power supply, FPGA circuit etc
 
