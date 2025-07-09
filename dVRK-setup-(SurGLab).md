@@ -20,18 +20,20 @@
 
 1. **Clean-up**: Remove all electronic components in the base of the patient cart, including battery, power supply, FPGA circuit etc
 
-2-1. **Controller**: Place the 4 DVRK controllers in this space. Open each controller and set the board ID.
+2-1. **Controller**: Place the 4 DVRK controllers in this space. Open the housing of each controller and set the board ID.
 
 2-2. **dSIB board**: Connect the controller’s dSIB board, safety chain, FireWire (or Ethernet) cable, and power cable. (Refer to the dVRK Wiki for details.) Use #4-40x3/8inch (L=9.5mm) screw to tighten dSIB board to the back of the controller. 
 
 3. **(IMPORTANT) ESPM setting**: Check the number of custom ESPM boards you have:
 
 * You will need:  1 ESPM board per SUJ and 1 ESPM board per PSM(or ECM). The ESPM boards are provided by JHU.
+* In our case, we have 8 ESPM board in total for 4 SUJ and 3 PSM with 1 ECM.
 * These boards are responsible for updating the firmware of each arm at **every boot**.
 * You must ensure that the appropriate version of the firmware is correctly copied to the Micro SD card inserted in each ESPM board.
 * For the boards attached to PSM/ECM, copy the firmware from the following link:
 
 https://github.com/jhu-cisst/mechatronics-embedded/releases/latest/download/fpgav3-micro-sd.zip
+
 * For the boards attached to the SUJ, use the firmware provided by JHU.
 * Each controller also has a Micro SD card, and the same firmware as PSM/ECM should be copied onto it.
 
