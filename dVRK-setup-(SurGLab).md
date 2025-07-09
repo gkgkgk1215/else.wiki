@@ -110,25 +110,17 @@ rosrun dvrk_python dvrk_arm_test.py -a PSM1
 
 # PSM/ECM Calibration
 
-1. Generate config file:
+1. Generate config files and copy the output files to the config folder:
 ```
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM1 -g Si -H dRA1 -s 615178
-```
-```
+
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM2 -g Si -H dRA1 -s 432789
-```
-```
+
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM3 -g Si -H dRA1 -s 640216
-```
-```
+
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a ECM -g Si -H dRA1 -s 342471
 ```
-```
-rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
-```
-```
-rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927
-```
+
 * We need to modify the file. In 'PSM(x)-(serial_number).json', uncomment the following line and change underscore to hipen:
 ```
 Before:  // , "mounting_pitch": -0.78540 // -45 for Si PSM1 on SUJ
@@ -142,25 +134,26 @@ qlacommand -c close-relays
 ```
 4. Potentiometer Calibration:
 ```
-sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM1-615178.xml
+sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM1-615178.xml
 ```
 ```
-sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM2-432789.xml
+sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM2-432789.xml
 ```
 ```
-sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-PSM3-640216.xml
+sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM3-640216.xml
 ```
 ```
-sawIntuitiveResearchKitSiPotentiometersCalibration -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/sawRobotIO1394-ECM-342471.xml
+sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-ECM-342471.xml
 ```
 
-## MTM Calibration
+
+# MTM Calibration
 
 * Generate Config Files
 ```
-dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
 
-dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927
 ```
 
 * Calibrate Motor Current
