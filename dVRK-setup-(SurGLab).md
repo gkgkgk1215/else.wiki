@@ -66,7 +66,8 @@ cd ~/catkin_ws                     # go in the workspace
 catkin init                        # create files for catkin build tool
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release # all code should be compiled in release mode
 cd src
-                             # go in source directory to pull code
+
+# go in source directory to pull code
 # make sure you use the correct vcs file
 vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros1-dvrk-devel.vcs --recursive
 catkin build --summary             # ... and finally compile everything
