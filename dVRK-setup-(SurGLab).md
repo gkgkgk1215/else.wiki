@@ -135,35 +135,34 @@ qlacommand -c close-relays
 4. Potentiometer Calibration:
 ```
 sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM1-615178.xml
-```
-```
+
 sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM2-432789.xml
-```
-```
+
 sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-PSM3-640216.xml
-```
-```
+
 sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-ECM-342471.xml
 ```
+
+5. Follow the guideline provided in the dVRK Wiki.
 
 
 # MTM Calibration
 
-* Generate Config Files
+1. Generate config files and copy the output files to the config folder:
 ```
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
 
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927
 ```
 
-* Calibrate Motor Current
+2. Calibrate motor current:
 ```
 sawRobotIO1394CurrentCalibration -c sawRobotIO1394-MTML-60581.xml
 
 sawRobotIO1394CurrentCalibration -c sawRobotIO1394-MTMR-46927.xml
 ```
 
-* Calibrate Scale
+3. Calibrate potentiometer scale:
 ```
 rosrun dvrk_robot dvrk_console_json -j console-MTML.json -K -C
 
@@ -174,7 +173,7 @@ rosrun dvrk_robot dvrk_console_json -j console-MTMR.json -K -C
 rosrun dvrk_python dvrk_calibrate_potentiometers.py -t scales -a MTMR -c sawRobotIO1394-MTMR-46927.xml (in another terminal)
 ```
 
-* Calibrate Offset
+4. Calibrate potentiometer offset:
 ```
 rosrun dvrk_robot dvrk_console_json -j console-MTML.json -K -C
 
@@ -185,55 +184,44 @@ rosrun dvrk_robot dvrk_console_json -j console-MTMR.json -K -C
 rosrun dvrk_python dvrk_calibrate_potentiometers.py -t offsets -a MTMR -c sawRobotIO1394-MTMR-46927.xml (in another terminal)
 ```
 
-
-* Calibrate MTM Gripper
+5. Calibrate grippers:
 ```
 sawIntuitiveResearchKitGripperCalibration -c sawRobotIO1394-MTML-gripper-60581.xml
 
 sawIntuitiveResearchKitGripperCalibration -c sawRobotIO1394-MTMR-gripper-46927.xml
 ```
 
-* Test 
+6. Run console to test signals from MTMs:
 ```
 rosrun dvrk_robot dvrk_console_json -j console-MTML.json
 
 rosrun dvrk_robot dvrk_console_json -j console-MTMR.json
 ```
 
+# Hand-eye Calibration
 
-# Command
-## Running
-* Run console:  
+* Coordinate System: https://dvrk.readthedocs.io/devel/pages/development/frames/suj.html
+
+* JHU repo:  https://github.com/jhu-dvrk/dvrk_camera_registration
+
+# References
+
+* To run console:
 ```
 rosrun dvrk_robot dvrk_console_json -j console-PSM2.json
+rosrun dvrk_robot dvrk_console_json -j console-SUJ-ECM-MTML-PSM2-MTMR-PSM1-PSM3-Teleop.json
+...
 ```
+
 * ``console.json`` Reference:  https://github.com/dvrk-config/dvrk_config_jhu/tree/main
 
-* Test arm:
+* To test each arm:
 ```
 rosrun dvrk_python dvrk_arm_test.py -a PSM2
 ```
 
-* Else
+* To test IO(not tested yet):
 ```
 rosrun saw_robot_io_1394_ros robot_io_console -c sawRobotIO1394-PSM2-432789.xml
-~/catkin_ws/devel/bin/sawRobotIO1394QtConsole -c sawRobotIO1394-PSM2-432789.xml
 ```
-
-# Hand-eye Calibration
-* Coordinate System: https://dvrk.readthedocs.io/devel/pages/development/frames/suj.html
-* JHU repo:  https://github.com/jhu-dvrk/dvrk_camera_registration
-
-
-# Trouble Shooting
-## MTM is not able to home.
-* Open file and modify homing tolerance to 4 deg or more:
-```
-gedit ~/catkin_ws/src/cisst-saw/sawIntuitiveResearchKit/core/components/code/mtsIntuitiveResearchKitMTM.cpp
-
-m_trajectory_j.goal_tolerance.SetAll(3.0 * cmnPI_180); // hard coded to 3 degrees
-m_trajectory_j.goal_tolerance.at(JNT_WRIST_ROLL) = 6.0 * cmnPI_180; // roll has low encoder resolution
-m_trajectory_j.goal_tolerance.at(4) = 4.0 * cmnPI_180; // roll has low encoder resolution
-```
-* Recompile ``catkin build`` to reflect the change.
 
