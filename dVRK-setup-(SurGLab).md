@@ -117,10 +117,10 @@ rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM3 
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a ECM -g Si -H dRA1 -s 342471
 ```
 ```
-rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/m060581.cal -s 60581
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTML -g Classic -H DQLA -c m060581.cal -s 60581
 ```
 ```
-rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c ~/catkin_ws/src/dvrk_config_dgist/dgist-daVinci-Si/m046927.cal -s 46927
+rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a MTMR -g Classic -H DQLA -c m046927.cal -s 46927
 ```
 * We need to modify the file. In 'PSM(x)-(serial_number).json', uncomment the following line and change underscore to hipen:
 ```
