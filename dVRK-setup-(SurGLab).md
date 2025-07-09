@@ -72,7 +72,7 @@ catkin build --summary             # ... and finally compile everything
 source ~/catkin_ws/devel/setup.bash
 ```
 
-4. Install dvrk packages
+4. Install config files
 ```
 cd ~/catkin_ws/src
 git clone https://github.com/gkgkgk1215/dvrk_config_dgist.git
