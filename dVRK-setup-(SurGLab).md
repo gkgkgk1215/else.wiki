@@ -52,6 +52,10 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 
 # Install dVRK Software
 
+0. Python setting:
+```
+sudo apt install python-is-python3
+```
 1. Install ROS
 2. Install dependencies (Ubuntu 20.04 with ROS Noetic)
 ```
@@ -97,13 +101,15 @@ fi
 source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_model patient_cart.launch generation:=Classic
 ```
+7. In a second terminal, use a Python test script to make an arm move
+```
+source ~/catkin_ws/devel/setup.bash
+rosrun dvrk_python dvrk_arm_test.py -a PSM1
+```
+
 
 # PSM/ECM Calibration
 
-0. Python setting:
-```
-sudo apt install python-is-python3
-```
 1. Generate config file:
 ```
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM1 -g Si -H dRA1 -s 615178
