@@ -198,12 +198,6 @@ rosrun dvrk_robot dvrk_console_json -j console-MTML.json
 rosrun dvrk_robot dvrk_console_json -j console-MTMR.json
 ```
 
-# Hand-eye Calibration
-
-* Coordinate System: https://dvrk.readthedocs.io/devel/pages/development/frames/suj.html
-
-* JHU repo:  https://github.com/jhu-dvrk/dvrk_camera_registration
-
 # References
 
 * To run console:
