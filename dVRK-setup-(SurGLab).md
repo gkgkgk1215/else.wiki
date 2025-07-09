@@ -96,7 +96,7 @@ source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_model patient_cart.launch generation:=Classic
 ```
 
-## PSM/ECM Calibration
+# PSM/ECM Calibration
 
 0. Python setting:
 ```
