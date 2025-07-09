@@ -50,7 +50,7 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 5. Check connection of the safety chain, firewire, etc.
 
 
-# Software Install
+# Install dVRK Software
 
 1. Install ROS
 2. Install dependencies (Ubuntu 20.04 with ROS Noetic)
