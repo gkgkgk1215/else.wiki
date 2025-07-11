@@ -19,7 +19,9 @@ conda create -n isaac python=3.10 (for Isaac Sim)
 conda create -n minho python=3.8 (for dVRK, etc)
 ```
 
-Add `export PYTHONPATH=/opt/ros/noetic/lib/python3/dist-packages` to `activate.d` file
+Add the following line to `activate.d` file:
+`export PYTHONPATH=/opt/ros/noetic/lib/python3/dist-packages:/usr/lib/python3/dist-packages`
+
 ```
 mkdir -p ~/anaconda3/envs/minho/etc/conda/activate.d
 gedit ~/anaconda3/envs/minho/etc/conda/activate.d/env_vars.sh
