@@ -29,7 +29,7 @@ gedit ~/anaconda3/envs/minho/etc/conda/activate.d/env_vars.sh
 
 Install dependencies for rospy, catkin
 ```
-pip install pyyaml, rospkg
+pip install pyyaml rospkg
 ```
 
 Install PyKDL
@@ -55,6 +55,16 @@ sudo apt-get update
 cd /usr/lib/python3/dist-packages/
 cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* yaml* _yaml* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
 ```
+
+Remove env:
+```
+conda env list
+conda deactivate
+conda remove --name minho --all
+```
+
+
+
 
 # VS Code
 * Download .deb files from the website:  https://code.visualstudio.com/download
