@@ -18,7 +18,19 @@ Create conda environment (Don't run this line if you want to install DeepLabCut 
 conda create -n isaac python=3.10 (for Isaac Sim)
 conda create -n minho python=3.8 (for dVRK, etc)
 ```
-Copy libraries for ROS, etc
+
+Add `export PYTHONPATH=/opt/ros/noetic/lib/python3/dist-packages` to `activate.d` file
+```
+mkdir -p ~/anaconda3/envs/minho/etc/conda/activate.d
+gedit ~/anaconda3/envs/minho/etc/conda/activate.d/env_vars.sh
+```
+
+Install dependencies for rospy, catkin
+```
+pip install pyyaml, rospkg
+```
+
+(DEPRECATED) Copy libraries for ROS, etc
 ```
 cd /usr/lib/python3/dist-packages/
 cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* yaml* _yaml* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
