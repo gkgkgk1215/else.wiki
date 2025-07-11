@@ -32,6 +32,24 @@ Install dependencies for rospy, catkin
 pip install pyyaml, rospkg
 ```
 
+Install PyKDL
+```
+sudo apt-get update
+sudo apt-get install python3-pykdl  (normally, PyKDL is already installed in your system if you successfully installed ROS.)
+
+dpkg -L python3-pykdl  (find path that the package is in)
+ln -s /usr/lib/python3/dist-packages/PyKDL*.so /home/minho/anaconda3/envs/minho/lib/python3.10/site-packages/
+```
+
+For ROS Noetic, you might have an issue with GPG key of ROS repo.
+```
+sudo apt-key del F42ED6FBAB17C654
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+sudo gedit /etc/apt/sources.list.d/ros-latest.list
+sudo apt-get update
+```
+
+
 (DEPRECATED) Copy libraries for ROS, etc
 ```
 cd /usr/lib/python3/dist-packages/
