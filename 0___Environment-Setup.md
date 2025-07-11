@@ -1,6 +1,14 @@
 # ROS
 Install instructions [here](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
+Since ROS Noetic is deprecated, when you `sudo apt-get update`, you might have an issue with GPG key of ROS repo.
+```
+sudo apt-key del F42ED6FBAB17C654
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+sudo gedit /etc/apt/sources.list.d/ros-latest.list
+sudo apt-get update
+```
+
 # ROS2
 Install instructions [here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html#id3)
 
@@ -15,52 +23,21 @@ cd ~/
 ```
 Create conda environment (Don't run this line if you want to install DeepLabCut since it create another env.)
 ```
-conda create -n isaac python=3.10 (for Isaac Sim)
+conda create -n isaac python=3.10 (for Isaac Sim. 3.10 are not compatible with PyKDL, etc)
 conda create -n minho python=3.8 (for dVRK, etc)
 ```
 
-Add the following line to `activate.d` file:
-`export PYTHONPATH=/opt/ros/noetic/lib/python3/dist-packages:/usr/lib/python3/dist-packages`
-
-```
-mkdir -p ~/anaconda3/envs/minho/etc/conda/activate.d
-gedit ~/anaconda3/envs/minho/etc/conda/activate.d/env_vars.sh
-```
-
-Install dependencies for rospy, catkin
-```
-pip install pyyaml rospkg
-```
-
-Install PyKDL
-```
-sudo apt-get update
-sudo apt-get install python3-pykdl  (normally, PyKDL is already installed in your system if you successfully installed ROS.)
-
-dpkg -L python3-pykdl  (find path that the package is in)
-ln -s /usr/lib/python3/dist-packages/PyKDL*.so /home/minho/anaconda3/envs/minho/lib/python3.10/site-packages/
-```
-
-For ROS Noetic, you might have an issue with GPG key of ROS repo.
-```
-sudo apt-key del F42ED6FBAB17C654
-sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
-sudo gedit /etc/apt/sources.list.d/ros-latest.list
-sudo apt-get update
-```
-
-
-(DEPRECATED) Copy libraries for ROS, etc
+You can copy libraries for ROS, etc.
 ```
 cd /usr/lib/python3/dist-packages/
-cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* yaml* _yaml* ~/anaconda3/envs/minho/lib/python3.10/site-packages/ -rf
+cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* yaml* _yaml* ~/anaconda3/envs/minho/lib/python3.8/site-packages/ -rf
 ```
 
 Remove env:
 ```
 conda env list
 conda deactivate
-conda remove --name minho --all
+conda remove -n minho --all
 ```
 
 
