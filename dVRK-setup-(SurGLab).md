@@ -1,6 +1,6 @@
 # Reference
 
-* dVRK Wiki (official):  https://dvrk.readthedocs.io/devel/index.html
+* dVRK Wiki (official):  https://dvrk.readthedocs.io/2.3.0/
 * dVRK Wiki (community): https://research.intusurg.com/index.php/Main_Page
 * dVRK repo by JHU:  https://github.com/jhu-dvrk
 
