@@ -73,7 +73,7 @@ cd src
 
 # go in source directory to pull code
 # make sure you use the correct vcs file
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros1-dvrk-devel.vcs --recursive
+vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros1-dvrk-2.3.1.vcs --recursive
 catkin build --summary             # ... and finally compile everything
 source ~/catkin_ws/devel/setup.bash
 ```
