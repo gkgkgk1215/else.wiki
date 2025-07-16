@@ -99,6 +99,7 @@ catkin build
 
 * Run using dvrk_video package
 ```
+source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_video gscam_decklink.launch
 or
 roslaunch dvrk_video gscam_decklink_stereo.launch stereo_rig_name:=dvrk
