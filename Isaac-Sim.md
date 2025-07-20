@@ -71,7 +71,7 @@ print(torch.__version__)
 ```
 
 ## VS Code Setting (Option 1)
-* Reference:  https://docs.omniverse.nvidia.com/isaacsim/latest/manual_standalone_python.html#python-environment
+* Reference:  https://docs.isaacsim.omniverse.nvidia.com/4.5.0/development_tools/vscode.html#vs-code-configuration-files
 * Reference:  https://github.com/knowledge-intelligence/KIMe-Tutorials/tree/main/IsaacSim
 * File--Open Folder:  Select "~/.local/share/ov/pkg/isaac-sim-4.1.0"
 * Command Palette--"interpreter"--Enter interpreter path--Find--Select "${ISAACSIM_PATH}/python.sh"
@@ -89,7 +89,8 @@ print(torch.__version__)
 ## VS Code Setting (Option 2)
 * It works for only Isaac Sim >= 4.1.0
 * It works for any python script outside the project folder.
-* Reference: https://docs.omniverse.nvidia.com/isaacsim/latest/advanced_tutorials/tutorial_advanced_code_editors.html#running-python-code-from-external-editors
+* Reference: https://docs.isaacsim.omniverse.nvidia.com/4.5.0/development_tools/vscode.html#id1
+
 * Launch Isaac Sim 4.1.0, Menu--Window--Extensions
 * Search "vscode" and enable omni.isaac.vscode (AUTOLOAD enabled)
 * Menu--Window--VS Code
