@@ -40,6 +40,13 @@ tar -xvzf "isaac-sim-assets-3@4.5.0-rc.36+release.19112.f59b3005.zip" -C C:\isaa
 
 * While installing, it is required to select "Just Me" and "Add Miniconda3 to my PATH environment variable" option.
 
+* Accept terms of service
+```
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/msys2
+```
+
 * Download Isaac Lab: https://github.com/isaac-sim/IsaacLab.git
 
 * Move the files to C:\IsaacLab
@@ -52,6 +59,25 @@ cd IsaacLab
 mklink /D _isaac_sim "C:\isaacsim"
 ```
 
-* 
+* Create conda env
+```
+isaaclab.bat --conda env_isaaclab
+conda activate env_isaaclab
+```
+
+* Install IsaacLab (ignore the dependency error, `nvidia-sri-usd` ...)
+```
+isaaclab.bat --install
+```
+
+* Check the installation of IsaacLab
+```
+:: Option 1: Using the isaaclab.bat executable
+:: note: this works for both the bundled python and the virtual environment
+isaaclab.bat -p scripts\tutorials\00_sim\create_empty.py
+
+:: Option 2: Using python in your virtual environment
+python scripts\tutorials\00_sim\create_empty.py
+```
 
 
