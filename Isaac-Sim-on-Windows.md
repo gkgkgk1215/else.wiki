@@ -80,4 +80,10 @@ isaaclab.bat -p scripts\tutorials\00_sim\create_empty.py
 python scripts\tutorials\00_sim\create_empty.py
 ```
 
+* Test training
+```
+isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Ant-v0 --headless
+isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless'
+```
+
 
