@@ -22,7 +22,8 @@ isaac-sim.selector.bat
 * If error regarding torch, install and upgrade:
 ```
 cd \isaacsim
-python.bat -m pip install torch
+python.bat -m pip install --upgrade pip
+python.bat -m pip install pillow torch
 pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
 ```
 
