@@ -38,6 +38,8 @@ tar -xvzf "isaac-sim-assets-3@4.5.0-rc.36+release.19112.f59b3005.zip" -C C:\isaa
 
 * Download Miniconda and install:  https://www.anaconda.com/download
 
+* While installing, it is required to select "Just Me" and "Add Miniconda3 to my PATH environment variable" option.
+
 * Download Isaac Lab: https://github.com/isaac-sim/IsaacLab.git
 
 * Move the files to C:\IsaacLab
