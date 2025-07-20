@@ -19,6 +19,13 @@ post_install.bat
 isaac-sim.selector.bat
 ```
 
+* If error regarding torch, install and upgrade:
+```
+cd \isaacsim
+python.bat -m pip install torch
+pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
+
+
 ## Install Assets
 
 * https://docs.isaacsim.omniverse.nvidia.com/4.5.0/installation/install_faq.html
