@@ -36,20 +36,20 @@ tar -xvzf "isaac-sim-assets-3@4.5.0-rc.36+release.19112.f59b3005.zip" -C C:\isaa
 
 * Download Git and install: https://git-scm.com/downloads
 
+* Download Miniconda and install:  https://www.anaconda.com/download
+
 * Download Isaac Lab: https://github.com/isaac-sim/IsaacLab.git
 
 * Move the files to C:\IsaacLab
 
 * Install Isaac Lab: https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/binaries_installation.html
 
-* Create symbolic link:
+* Create symbolic link (admin permission might be required):
 ```
-:: enter the cloned repository
 cd IsaacLab
-:: create a symbolic link - requires launching Command Prompt with Administrator access
-mklink /D _isaac_sim path_to_isaac_sim
-:: For example: mklink /D _isaac_sim C:/isaacsim
+mklink /D _isaac_sim "C:\isaacsim"
 ```
 
+* 
 
 
