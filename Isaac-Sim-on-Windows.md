@@ -24,7 +24,7 @@ isaac-sim.selector.bat
 cd \isaacsim
 python.bat -m pip install torch
 pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
-
+```
 
 ## Install Assets
 
