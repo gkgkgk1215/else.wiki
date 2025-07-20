@@ -65,7 +65,12 @@ isaaclab.bat --conda env_isaaclab
 conda activate env_isaaclab
 ```
 
-* Install Cuda Toolkit:  https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
+* Install Cuda Toolkit: 
+```
+pip install --upgrade --pre torch --index-url https://download.pytorch.org/whl/nightly/cu128
+```
+
+* (Deprecated) Install Cuda Toolkit:  https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
 
 * Install IsaacLab (ignore the dependency error, `nvidia-sri-usd` ...)
 ```
