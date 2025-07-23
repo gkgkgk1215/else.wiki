@@ -8,6 +8,8 @@ sudo lshw -C network
 
 ## For kernel 5.13
 
+* ``backport-iwlwifi-dkms``는 구형 커널에서 최신 무선 칩셋을 쓰기 위한 방법입니다.
+
 * 해당 드라이버를 설치하려면 인텔에서 배포하는 최신의 dkms를 적용해야하는데 아래의 지원 목록에 따르면 AX211 모델은 커널 버전 5.14에 적용되므로 커널 버전 5.13인 20.04 버전에서는 설치되지 않는다고 함:
 
  https://wireless.docs.kernel.org/en/latest/en/users/drivers/iwlwifi.html
@@ -31,5 +33,15 @@ sudo dpkg -i backport-iwlwifi-dkms_9858-0ubuntu3_all.deb
  
 * Ubuntu 20.04 + HWE 커널(현재 5.15.0-139)이면 커널은 괜찮지만, 펌웨어가 없으면 작동하지 않습니다. 
 
-* 
+* 따라서 펌웨어를 다운받아야 함. 아래의 사이트로 접속하여 ``iwlwifi-ty-a0-gf-a0-73.ucode`` 파일을 검색하여 개별 다운로드.
+
+https://gitlab.com/kernel-firmware/linux-firmware/
+
+* Update firmware:
+```bash
+cd ~/Downloads
+sudo cp iwlwifi-ty-a0-gf-a0-73.ucode /lib/firmware/
+sudo update-initramfs -u
+sudo reboot
+```
 
