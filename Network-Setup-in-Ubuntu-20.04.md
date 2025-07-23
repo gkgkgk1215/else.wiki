@@ -25,7 +25,7 @@ cd ~/Downloads
 sudo dpkg -i backport-iwlwifi-dkms_9858-0ubuntu3_all.deb
 ```
 
-# For kernel 5.15
+## For kernel 5.15
 
 * If you installed HWE kernel from the cmd ``sudo apt install --install-recommends linux-generic-hwe-20.04``, your kernel should be 5.15.0-139-generic (you can check by ``uname -r``)
 
