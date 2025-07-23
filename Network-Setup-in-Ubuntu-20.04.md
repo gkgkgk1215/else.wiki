@@ -25,8 +25,11 @@ sudo dpkg -i backport-iwlwifi-dkms_9858-0ubuntu3_all.deb
 
 # For kernel 5.15
 
-* If you installed HWE kernel from the cmd ``sudo apt install --install-recommends linux-generic-hwe-20.04``, your kernel should be 5.15.xx (``uname -r``)
+* If you installed HWE kernel from the cmd ``sudo apt install --install-recommends linux-generic-hwe-20.04``, your kernel should be 5.15.0-139-generic (you can check by ``uname -r``)
 
+* 이 칩셋은 리눅스 커널 5.15 이상 + 전용 펌웨어 파일(iwlwifi-ty-a0-gf-a0-*.ucode)이 있어야 작동합니다.
+ 
+* Ubuntu 20.04 + HWE 커널(현재 5.15.0-139)이면 커널은 괜찮지만, 펌웨어가 없으면 작동하지 않습니다. 
 
-
+* 
 
