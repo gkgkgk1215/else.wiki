@@ -45,7 +45,7 @@ sudo update-initramfs -u
 sudo reboot
 ```
 
-# Wireless
+# Wired
 
 *  Realtek RTL8125 유선 랜카드 드라이버 설치 방법 (Ubuntu 기준)
 
