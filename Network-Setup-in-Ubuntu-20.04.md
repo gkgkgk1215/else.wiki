@@ -55,10 +55,10 @@ sudo apt update
 sudo apt install build-essential dkms linux-headers-$(uname -r) git
 ```
 
-* Realtime driver download and install:
+* Realtime driver download and extract:  https://www.realtek.com/Download/List?cate_id=584
+
+* Install:
 ```bash
-git clone https://github.com/kelebek333/rtl8125-driver.git
-cd rtl8125-driver
 sudo ./autorun.sh
 sudo reboot
 ```
