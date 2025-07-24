@@ -1,10 +1,10 @@
-## Check Chipset
+# Check Chipset
 
 ```bash
-lspci -nnk | grep 0280 -A3
-
 sudo lshw -C network
 ```
+
+# Wifi
 
 ## For kernel 5.13
 
@@ -42,6 +42,24 @@ https://gitlab.com/kernel-firmware/linux-firmware/
 cd ~/Downloads
 sudo cp iwlwifi-ty-a0-gf-a0-73.ucode /lib/firmware/
 sudo update-initramfs -u
+sudo reboot
+```
+
+# Wireless
+
+*  Realtek RTL8125 유선 랜카드 드라이버 설치 방법 (Ubuntu 기준)
+
+* Essential package install:
+```bash
+sudo apt update
+sudo apt install build-essential dkms linux-headers-$(uname -r) git
+```
+
+* Realtime driver download and install:
+```bash
+git clone https://github.com/kelebek333/rtl8125-driver.git
+cd rtl8125-driver
+sudo ./autorun.sh
 sudo reboot
 ```
 
