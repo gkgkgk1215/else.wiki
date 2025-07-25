@@ -1,5 +1,6 @@
 # Graphics Driver
-* My laptop: ASUS ROG GU603ZX uses NVIDIA Geforce 3080 Ti
+
+* My laptop: ASUS ROG GU603ZX uses RTX 3080 Ti, ASUS ROG G835LW uses RTX 5080
 
 * Search suitable version of linux drivers on the NVIDA webpage
 
@@ -9,13 +10,14 @@
 
 * For ASUS laptop (Rtx 3080 ti), download "NVIDIA-Linux-x86_64-535.183.01.run"
 
-* 535 supports RTX 3080 ti (laptop) driver:
+* 535 supports RTX 3080 ti (laptop) driver, 550 or 570 supports RTX 5080 (laptop) driver:
 
 ```bash
-sudo apt-get install nvidia-driver-535
+sudo apt install nvidia-driver-535
+sudo apt install nvidia-driver-570 (or 550)
 ```
 
-* "apt installer" includes CUDA installation. CUDA 12.2 is included in 535
+* "apt installer" includes CUDA installation. CUDA 12.2 is included in 535.
 
 
 * **It is recommended to install ROS prior to the followings.**
