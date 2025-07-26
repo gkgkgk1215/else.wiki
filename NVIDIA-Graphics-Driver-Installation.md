@@ -46,13 +46,12 @@ sudo update-initramfs -u
 
 ```bash
 sudo reboot
+```
 
 # Samsung NT900-X5N (using apt)
 
 * Model: Geforce 940MX
 
-
-```
 
 ### Install NVIDIA graphics driver
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
@@ -149,7 +148,7 @@ sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-lice
 
 * Driver: RTX 5080 Laptop
 
-* using apt:
+* using apt (not working):
 ```bash
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
@@ -166,7 +165,9 @@ sudo reboot
 ```
 
 
-* Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
+* using binary
+
+*Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
 
 ```bash
 sudo apt install build-essential
