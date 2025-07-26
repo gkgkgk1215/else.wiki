@@ -8,7 +8,7 @@
 
 * "apt installer" includes CUDA installation. CUDA 12.2 is included in 535.
 
-* **It is recommended to install ROS prior to the followings.**
+* **It is recommended to install ROS prior to install graphics driver.**
 
 
 # Samsung NT900-X5N (using apt)
