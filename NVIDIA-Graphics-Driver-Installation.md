@@ -2,8 +2,6 @@
 
 * ASUS ROG GU603ZX uses RTX 3080 Ti (2024. 07. 21)
 
-* ASUS ROG G835LW uses RTX 5080 (2025. 7. 26)
-
 * Search suitable version of linux drivers on the NVIDA webpage
 
 * **(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
@@ -145,5 +143,22 @@ sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-lice
 
 * Reboot your computer and you’re good to go.. 🙂
 
-
 **Reference**: https://altinukshini.wordpress.com/2011/07/28/how-to-install-nvidia-drivers-in-ubuntu-linux/
+
+# ASUS ROG G835LW
+
+* 2025. 7. 26
+
+* RTX 5080 Laptop
+
+* Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
+
+```bash
+sudo apt install build-essential
+cd ~/Downloads
+chmod +x NVIDIA-Linux-x86_64-570.172.08.run
+sudo ./NVIDIA-Linux-x86_64-570.172.08.run
+```
+
+* 
+
