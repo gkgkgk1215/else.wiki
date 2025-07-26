@@ -10,18 +10,13 @@
 
 * **It is recommended to install ROS prior to install graphics driver.**
 
-
-# Samsung NT900-X5N (using apt)
-
-* Model: Geforce 940MX
-
-### Pre-setup
+# Pre-setup
 
 * Uninstall any previously installed Nvidia drivers & Nouveau driver
 
 ```bash
-sudo apt-get remove nvidia* && sudo apt autoremove
-sudo apt-get install dkms build-essential linux-headers-generic
+sudo apt remove --purge `^nvidia.*` && sudo apt autoremove
+sudo apt install build-essential linux-headers-$(uname -r) dkms
 ```
 
 * Open configuration file and blacklist Nouveau
@@ -51,6 +46,12 @@ sudo update-initramfs -u
 
 ```bash
 sudo reboot
+
+# Samsung NT900-X5N (using apt)
+
+* Model: Geforce 940MX
+
+
 ```
 
 ### Install NVIDIA graphics driver
