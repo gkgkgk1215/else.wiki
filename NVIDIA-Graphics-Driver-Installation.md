@@ -1,4 +1,4 @@
-# Graphics Driver
+# Model
 
 * My laptop: ASUS ROG GU603ZX uses RTX 3080 Ti, ASUS ROG G835LW uses RTX 5080
 
