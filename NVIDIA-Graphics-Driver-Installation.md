@@ -147,7 +147,7 @@ sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-lice
 
 # ASUS ROG G835LW
 
-* 2025. 7. 26
+* Date: 2025. 7. 26
 
 * RTX 5080 Laptop
 
