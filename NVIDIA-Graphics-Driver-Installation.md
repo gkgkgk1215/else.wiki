@@ -153,7 +153,7 @@ sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-lice
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 ubuntu-drivers devices
-sudo apt install nvidia-driver-570
+sudo apt install nvidia-driver-575
 sudo reboot
 ```
 
