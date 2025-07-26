@@ -2,6 +2,8 @@
 
 * ASUS ROG GU603ZX uses RTX 3080 Ti
 
+* ASUS ROG G835LW uses RTX 5080
+
 * Search suitable version of linux drivers on the NVIDA webpage
 
 * **(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
