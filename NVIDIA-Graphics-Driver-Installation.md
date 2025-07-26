@@ -159,7 +159,7 @@ sudo apt autoremove
 sudo reboot
 
 sudo ubuntu-drivers list --gpgpu
-sudo apt install build-essential linux-headers-$(uname -r) gcc-14
+sudo apt install build-essential
 sudo ubuntu-drivers install
 sudo reboot
 ```
