@@ -155,6 +155,9 @@ sudo apt update
 cat /proc/driver/nvidia/version
 
 sudo apt remove --purge '^nvidia.*'
+sudo apt autoremove
+sudo reboot
+
 sudo ubuntu-drivers list --gpgpu
 sudo ubuntu-drivers install
 sudo reboot
