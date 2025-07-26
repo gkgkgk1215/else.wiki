@@ -22,7 +22,9 @@ sudo apt install nvidia-driver-535
 * **It is recommended to install ROS prior to the followings.**
 
 
-# Install using apt
+# Samsung NT900-X5N
+
+* Model: Geforce 940MX
 
 ### Pre-setup
 
@@ -63,7 +65,6 @@ sudo reboot
 ```
 
 ### Install NVIDIA graphics driver
-* Tested with my laptop (Samsung NT900-X5N, Geforce 940MX)
 * Stop lightdm (GUI) and login to console (Ctrl+Alt+F1)
 
 ```bash
