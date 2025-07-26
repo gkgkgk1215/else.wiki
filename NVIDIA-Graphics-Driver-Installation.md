@@ -1,6 +1,4 @@
-# Model
-
-* ASUS ROG GU603ZX uses RTX 3080 Ti (2024. 07. 21)
+# Reference
 
 * Search suitable version of linux drivers on the NVIDA webpage
 
@@ -22,7 +20,7 @@ sudo apt install nvidia-driver-535
 * **It is recommended to install ROS prior to the followings.**
 
 
-# Samsung NT900-X5N
+# Samsung NT900-X5N (using apt)
 
 * Model: Geforce 940MX
 
@@ -91,7 +89,11 @@ sudo reboot
 nvidia-smi
 ```
 
-# Install from source
+# ASUS ROG GU603ZX (from source)
+
+* Date:  2024. 07. 21
+
+* Mode: RTX 3080 Ti
 
 * First, go to the Nvidia website and download the newest Nvidia driver compatible with your graphics card series.
 
