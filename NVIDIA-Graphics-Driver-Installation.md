@@ -6,16 +6,7 @@
 
 * Binary installer is recommended for the use of PyTorch
 
-* For ASUS laptop (Rtx 3080 ti), download "NVIDIA-Linux-x86_64-535.183.01.run"
-
-* 535 supports RTX 3080 ti (laptop) driver:
-
-```bash
-sudo apt install nvidia-driver-535
-```
-
 * "apt installer" includes CUDA installation. CUDA 12.2 is included in 535.
-
 
 * **It is recommended to install ROS prior to the followings.**
 
@@ -96,6 +87,8 @@ nvidia-smi
 * Mode: RTX 3080 Ti
 
 * First, go to the Nvidia website and download the newest Nvidia driver compatible with your graphics card series.
+
+* For RTX 3080 Ti, "NVIDIA-Linux-x86_64-535.183.01.run"
 
 * Reboot Ubuntu
 
