@@ -1,8 +1,8 @@
 # Model
 
-* ASUS ROG GU603ZX uses RTX 3080 Ti
+* ASUS ROG GU603ZX uses RTX 3080 Ti (2024. 07. 21)
 
-* ASUS ROG G835LW uses RTX 5080
+* ASUS ROG G835LW uses RTX 5080 (2025. 7. 26)
 
 * Search suitable version of linux drivers on the NVIDA webpage
 
@@ -23,7 +23,6 @@ sudo apt install nvidia-driver-535
 
 * **It is recommended to install ROS prior to the followings.**
 
-Laptop: ASUS ROG GU603ZX uses NVIDIA Geforce 3080 Ti (2024. 07. 21)
 
 # Install using apt
 
