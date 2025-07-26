@@ -145,11 +145,22 @@ sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-lice
 
 **Reference**: https://altinukshini.wordpress.com/2011/07/28/how-to-install-nvidia-drivers-in-ubuntu-linux/
 
+
 # ASUS ROG G835LW
 
 * Date: 2025. 7. 26
 
-* RTX 5080 Laptop
+* Driver: RTX 5080 Laptop
+
+* using apt:
+```bash
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+ubuntu-drivers devices
+sudo apt install nvidia-driver-570
+sudo reboot
+```
+
 
 * Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
 
