@@ -153,6 +153,8 @@ sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-lice
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 cat /proc/driver/nvidia/version
+
+sudo apt remove --purge '^nvidia.*'
 sudo ubuntu-drivers list --gpgpu
 sudo ubuntu-drivers install
 sudo reboot
