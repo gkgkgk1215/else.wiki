@@ -137,7 +137,7 @@ sudo reboot
 
 * **Pre-setup**
 
-*Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
+* Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
 
 ```bash
 sudo apt install build-essential
