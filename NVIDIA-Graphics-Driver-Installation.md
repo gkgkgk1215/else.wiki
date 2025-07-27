@@ -2,13 +2,12 @@
 
 * Search suitable version of linux drivers on the NVIDA webpage
 
-* **(Caution) apt installer includes CUDA 12.2 version, not officially supported by PyTorch**
+* **(Caution) apt installer includes CUDA, but not officially supported by PyTorch**
 
 * Binary installer is recommended for the use of PyTorch
 
-* "apt installer" includes CUDA installation. CUDA 12.2 is included in 535.
-
 * **It is recommended to install ROS prior to install graphics driver.**
+
 
 # Pre-setup
 
@@ -90,34 +89,8 @@ nvidia-smi
 
 * For RTX 3080 Ti, "NVIDIA-Linux-x86_64-535.183.01.run"
 
-* Reboot Ubuntu
 
-* Before login, Screen Choose “Recovery mode” on the grub menu.
-
-* And then chose “root console”
-
-* Open module blacklist as admin:
-
-```bash
-$ sudo nano /etc/modprobe.d/blacklist.conf
-```
-
-* Add this line in the end: `blacklist nouveau`
-
-* Uninstall any previously installed Nvidia drivers:
-
-```bash
-$ sudo apt-get --purge remove nvidia-*
-```
-
-* Disable the Kernel Nouveau.
-
-```bash
-$ echo options nouveau modeset=0 | sudo tee -a /etc/modprobe.d/nouveau-kms.conf
-$ update-initramfs -u
-```
-
-* Reboot Ubuntu again and enter “root console” following the above steps.
+* Select “Recovery mode” on the grub menu and “root console”.
 
 * Change to init 3
 
@@ -130,11 +103,6 @@ init 3
 ```bash
 sudo apt-get install build-essential
 sudo ./NVIDIA-XXXXX.run
-```
-
-* (Not tested) You can add the following options.
-```bash
-sudo ./NVIDIA-Linux-x86_64-535.183.01.run --ui=none --no-questions --accept-license --disable-nouveau --no-cc-version-check --install-libglvnd
 ```
 
 * Reboot your computer and you’re good to go.. 🙂
@@ -167,6 +135,8 @@ sudo reboot
 
 * using binary
 
+* **Pre-setup**
+
 *Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
 
 ```bash
@@ -176,5 +146,16 @@ chmod +x NVIDIA-Linux-x86_64-570.172.08.run
 sudo ./NVIDIA-Linux-x86_64-570.172.08.run
 ```
 
-* 
+* Reboot and select “Recovery mode” on the grub menu and “root console”.
 
+* Change to init 3
+
+```bash
+init 3
+```
+
+* Install the Driver:
+
+```bash
+sudo ./NVIDIA-XXXXX.run
+```
