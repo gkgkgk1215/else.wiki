@@ -2,7 +2,7 @@
 
 * Isaac Sim:  https://docs.isaacsim.omniverse.nvidia.com/4.5.0/index.html
 * Isaac Sim Github:  https://github.com/isaac-sim/IsaacSim
-* Download Isaac Sim 4.5
+* Download and extract Isaac Sim 4.5:
 ```bash
 mkdir ~/isaacsim
 cd ~/Downloads
