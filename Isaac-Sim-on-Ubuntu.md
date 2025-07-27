@@ -17,7 +17,6 @@ cd ~/isaacsim
 * Orbit Surgical:  https://github.com/orbit-surgical/orbit-surgical
 
 
-* It is recommended to install through Omniverse. (Install Cache, Isaac Sim, and Kit)
 * "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
 * In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
 
