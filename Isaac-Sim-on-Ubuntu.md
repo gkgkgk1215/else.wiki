@@ -12,8 +12,6 @@
 * In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
 
 
-## Install NVIDIA Driver, CUDA
-
 ## Verify the Isaac Sim installation
 
 * Environmental variables: Input the following lines in the bash file:
