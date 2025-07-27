@@ -1,6 +1,7 @@
 # Isaac Sim
 
 * Isaac Sim:  https://docs.isaacsim.omniverse.nvidia.com/4.5.0/index.html
+* Isaac Sim Github:  https://github.com/isaac-sim/IsaacSim
 * Download Isaac Sim 4.5
 ```bash
 mkdir ~/isaacsim
@@ -10,8 +11,16 @@ cd ~/isaacsim
 ./post_install.sh
 ./isaac-sim.selector.sh
 ```
+* If error occurs due to IOMMU, it is because of Intel VT-d technology. You can turn off the VT-d via BIOS setting or the following GRUB setting.
+```bash
+sudo nano /etc/default/grub
+```
+* Modify the following line:
+```bash
+GRUB_CMDLINE_LINUX_DEFULAT="quiet splash intel_iommu=off"
+```
 
-* Isaac Sim Github:  https://github.com/isaac-sim/IsaacSim
+
 * Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
 * Isaac Lab Github: https://github.com/isaac-sim/IsaacLab
 * Orbit Surgical:  https://github.com/orbit-surgical/orbit-surgical
