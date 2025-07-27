@@ -1,6 +1,16 @@
 # Isaac Sim
 
 * Isaac Sim:  https://docs.isaacsim.omniverse.nvidia.com/4.5.0/index.html
+* Download Isaac Sim 4.5
+```bash
+mkdir ~/isaacsim
+cd ~/Downloads
+unzip "isaac-sim-standalone@4.5.0-rc.36+release.19112.f59b3005.gl.linux-x86_64.release.zip" -d ~/isaacsim
+cd ~/isaacsim
+./post_install.sh
+./isaac-sim.selector.sh
+```
+
 * Isaac Sim Github:  https://github.com/isaac-sim/IsaacSim
 * Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
 * Isaac Lab Github: https://github.com/isaac-sim/IsaacLab
