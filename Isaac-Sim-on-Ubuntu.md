@@ -2,7 +2,10 @@
 
 * Isaac Sim:  https://docs.isaacsim.omniverse.nvidia.com/4.5.0/index.html
 * Isaac Sim Github:  https://github.com/isaac-sim/IsaacSim
-* Download and extract Isaac Sim 4.5:
+
+* "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
+
+* For source installation, download and extract Isaac Sim 4.5:
 ```bash
 mkdir ~/isaacsim
 cd ~/Downloads
@@ -26,12 +29,10 @@ GRUB_CMDLINE_LINUX_DEFULAT="quiet splash intel_iommu=off"
 * Orbit Surgical:  https://github.com/orbit-surgical/orbit-surgical
 
 
-* "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
+
 * In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
 
-## Verify NVIDIA drivers and CUDA
 
-* asdf
 
 ## Verify the Isaac Sim installation
 
