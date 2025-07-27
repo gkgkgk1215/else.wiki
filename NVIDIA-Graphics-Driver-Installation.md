@@ -6,8 +6,6 @@
 
 * Binary installer is recommended for the use of PyTorch
 
-* **It is recommended to install ROS prior to install graphics driver.**
-
 
 # Pre-setup
 
