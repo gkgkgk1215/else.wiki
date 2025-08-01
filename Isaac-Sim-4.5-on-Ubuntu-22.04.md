@@ -39,7 +39,7 @@ GRUB_CMDLINE_LINUX_DEFULAT="quiet splash intel_iommu=off"
 * Environmental variables: Input the following lines in the bash file:
 ```bash
 # Isaac Sim root directory
-export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac-sim-4.1.0"
+export ISAACSIM_PATH="${HOME}/isaacsim"
 # Isaac Sim python executable
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
