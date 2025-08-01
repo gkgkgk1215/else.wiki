@@ -46,8 +46,8 @@ export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 
 * Isaac Sim requires numpy >= 1.22, < 1.26:
 ```bash
-~/.local/share/ov/pkg/isaac-sim-4.1.0/python.sh -m pip uninstall numpy
-~/.local/share/ov/pkg/isaac-sim-4.1.0/python.sh -m pip install numpy==1.23.5
+~/isaacsim/python.sh -m pip uninstall numpy
+~/isaacsim/python.sh -m pip install numpy==1.23.5
 ```
 
 * Check that the simulator runs as expected:
