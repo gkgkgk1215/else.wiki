@@ -50,6 +50,16 @@ export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ~/isaacsim/python.sh -m pip install numpy==1.23.5
 ```
 
+* For 50 series GPUs, please use the latest PyTorch nightly build instead of PyTorch 2.5.1, which comes with Isaac Sim:
+```bash
+~/isaacsim/python.sh -m pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
+```
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+torchaudio 2.5.0+cu118 requires torch==2.5.0, but you have torch 2.9.0.dev20250731+cu128 which is incompatible.
+
+
+
+
 * Check that the simulator runs as expected:
 ```bash
 source ~/.bashrc
