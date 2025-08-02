@@ -135,15 +135,7 @@ sudo reboot
 
 * **Pre-setup**
 
-* Download and install:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
-
-```bash
-sudo apt install build-essential
-cd ~/Downloads
-chmod +x NVIDIA-Linux-x86_64-570.172.08.run
-sudo ./NVIDIA-Linux-x86_64-570.172.08.run -m=kernel-open
-
-```
+* Download:  Linux x64 (AMD64/EM64T) Display Driver 570.172.08 | Linux 64-bit
 
 * Reboot and select “Recovery mode” on the grub menu and “root console”.
 
@@ -156,5 +148,14 @@ init 3
 * Install the Driver:
 
 ```bash
-sudo ./NVIDIA-XXXXX.run
+sudo apt install build-essential
+cd ~/Downloads
+chmod +x NVIDIA-Linux-x86_64-570.172.08.run
+sudo ./NVIDIA-Linux-x86_64-570.172.08.run -m=kernel-open
 ```
+
+* When uninstall the driver, the same process until "init 3"
+```bash
+sudo bash /usr/bin/nvidia-uninstall
+```
+
