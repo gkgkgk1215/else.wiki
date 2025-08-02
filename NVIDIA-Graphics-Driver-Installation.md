@@ -156,6 +156,6 @@ sudo ./NVIDIA-Linux-x86_64-570.172.08.run -m=kernel-open
 
 * When uninstall the driver, the same process until "init 3"
 ```bash
-sudo bash /usr/bin/nvidia-uninstall
+sudo /usr/bin/nvidia-uninstall
 ```
 
