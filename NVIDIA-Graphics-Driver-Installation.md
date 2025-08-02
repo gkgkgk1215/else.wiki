@@ -141,7 +141,8 @@ sudo reboot
 sudo apt install build-essential
 cd ~/Downloads
 chmod +x NVIDIA-Linux-x86_64-570.172.08.run
-sudo ./NVIDIA-Linux-x86_64-570.172.08.run
+sudo ./NVIDIA-Linux-x86_64-570.172.08.run -m=kernel-open
+
 ```
 
 * Reboot and select “Recovery mode” on the grub menu and “root console”.
