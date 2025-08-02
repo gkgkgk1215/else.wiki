@@ -145,7 +145,7 @@ sudo reboot
 init 3
 ```
 
-* Install the Driver:
+* Install the Driver (all working in 570.133, 570.172, 575.64):
 
 ```bash
 sudo apt install build-essential
