@@ -25,6 +25,7 @@ sudo reboot
 
 
 # Wifi
+* ASUS ROG G835LW에서는 AX211 모델이라고 함. 드라이버 및 펌웨어 설치가 필요
 
 ## For kernel 5.13
 
