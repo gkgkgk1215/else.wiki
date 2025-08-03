@@ -2,6 +2,7 @@
 
 ```bash
 sudo lshw -C network
+lspci -nnk | grep -A3 -i network
 ```
 
 # Wired
