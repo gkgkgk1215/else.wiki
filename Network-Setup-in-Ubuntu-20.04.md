@@ -70,12 +70,15 @@ sudo reboot
 
 
 ✅ 리눅스에서 AX211을 제대로 쓰려면?
+
 ✔️ 필수 조건 2가지:
+
 iwlwifi 모듈 (Intel 무선 드라이버)
 
 iwlmei 모듈 (AX211 전용 Management Engine Interface 연동 모듈) ✅ 중요
 
 ❗ 왜 커널 업그레이드가 필요한가?
+
 **기존 커널(예: 5.15)**에는 iwlmei 모듈이 포함되지 않았음
 
 AX211은 iwlmei가 없으면 드라이버가 완전히 로드되지 않아 Wi-Fi 사용 불가
