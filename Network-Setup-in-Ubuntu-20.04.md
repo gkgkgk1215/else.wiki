@@ -35,7 +35,7 @@ sudo apt update
 sudo apt install -y mainline 
 ```
 
-* Download and update kernel 6.2
+* Download and update kernel 6.5
 
 * Reboot the updated kernel
 
