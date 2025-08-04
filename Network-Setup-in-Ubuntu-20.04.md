@@ -41,7 +41,7 @@ sudo apt install -y mainline
 
 
 
-## For kernel 5.13
+## For kernel 5.13 (not working)
 
 * ``backport-iwlwifi-dkms``는 구형 커널에서 최신 무선 칩셋을 쓰기 위한 방법입니다.
 
@@ -62,7 +62,7 @@ sudo dpkg -i backport-iwlwifi-dkms_9858-0ubuntu3_all.deb
 
 
 
-## For kernel 5.15
+## For kernel 5.15 (not working)
 
 * If you installed HWE kernel from the cmd ``sudo apt install --install-recommends linux-generic-hwe-20.04``, your kernel should be 5.15.0-139-generic (you can check by ``uname -r``)
 
