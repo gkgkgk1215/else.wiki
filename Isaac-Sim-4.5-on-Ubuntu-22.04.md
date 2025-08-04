@@ -124,14 +124,13 @@ cd ~ && git clone https://github.com/isaac-sim/IsaacLab.git
 
 * Create conda env
 ```bash
-conda remove --name isaac --all
-conda create -n isaac python=3.10
-./isaaclab.sh --conda isaac
+conda remove --name env_isaaclab --all
+./isaaclab.sh --conda env_isaaclab
 ```
 
 * Installation
 ```bash
-conda activate isaac
+conda activate env_isaaclab
 ./isaaclab.sh --install
 ```
 
@@ -140,10 +139,10 @@ conda activate isaac
 ```bash
 # Option 1: Using the isaaclab.sh executable
 # note: this works for both the bundled python and the virtual environment
-./isaaclab.sh -p source/standalone/tutorials/00_sim/create_empty.py
+./isaaclab.sh -p scripts/tutorials/00_sim/create_empty.py
 
 # Option 2: Using python in your virtual environment
-python source/standalone/tutorials/00_sim/create_empty.py
+python scripts/tutorials/00_sim/create_empty.py
 ```
 
 # Orbit Surgical
