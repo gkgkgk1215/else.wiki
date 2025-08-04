@@ -19,6 +19,7 @@ sudo apt install build-essential dkms linux-headers-$(uname -r) git
 
 * Install:
 ```bash
+cd ~/Downloads/r8125-9.016.00/
 sudo ./autorun.sh
 sudo reboot
 ```
