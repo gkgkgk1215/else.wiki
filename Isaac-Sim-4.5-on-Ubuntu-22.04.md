@@ -182,6 +182,14 @@ cd ~
 git clone https://github.com/orbit-surgical/orbit-surgical
 ```
 
+* Before install, Isaac Sim 4.5 requires to modify the file structure.
+In ''source/extensions/orbit.surgica.ext'' folder, create ''pyproject.toml'' that contains the following:
+```bash
+[build-system]
+requires = ["setuptools", "wheel", "toml"]
+build-backend = "setuptools.build_meta"
+```
+
 * Install ORBIT-Surgical
 ```bash
 conda activate env_isaaclab
