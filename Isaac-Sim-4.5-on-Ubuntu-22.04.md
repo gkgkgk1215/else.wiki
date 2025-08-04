@@ -57,23 +57,6 @@ ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/isaacsim.core.ap
 ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/isaacsim.robot.manipulators/franka/follow_target_with_rmpflow.py
 ```
 
-## Setup Anaconda environment (not necessary)
-* Create environment
-```bash
-cd ${ISAACSIM_PATH}
-conda remove --name isaac-sim --all
-conda env create -f environment.yml
-conda activate isaac-sim
-source setup_conda_env.sh
-```
-
-
-## Install PyTorch (deprecated)
-```bash
-(testing) conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch-nightly -c nvidia
-pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
-```
-
 * Verify PyTorch
 ```bash
 import torch
@@ -122,6 +105,12 @@ sudo apt install git cmake build-essential
 cd ~ && git clone https://github.com/isaac-sim/IsaacLab.git
 ```
 
+* Create a symbolic link
+```bash
+cd IsaacLab
+ln -s ${HOME}/isaacsim _isaac_sim
+```
+
 * Create conda env
 ```bash
 conda remove --name env_isaaclab --all
@@ -134,6 +123,11 @@ conda activate env_isaaclab
 ./isaaclab.sh --install
 ```
 
+* For 50 series GPUs, please use the latest PyTorch nightly build instead of PyTorch 2.5.1, which comes with Isaac Sim:
+```
+pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
+```
+
 ## Verify the Isaac Lab installation
 
 ```bash
@@ -144,6 +138,7 @@ conda activate env_isaaclab
 # Option 2: Using python in your virtual environment
 python scripts/tutorials/00_sim/create_empty.py
 ```
+
 
 # Orbit Surgical
 * Reference:  https://github.com/orbit-surgical/orbit-surgical
