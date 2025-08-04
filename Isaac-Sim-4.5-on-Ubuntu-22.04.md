@@ -110,12 +110,7 @@ print(torch.__version__)
 
 
 
-
-
-
-
-
-## Isaac Lab 2.0
+# Isaac Lab 2.0
 
 * In the documentation, Isaac Lab is tested with Isaac Sim 4.5
 * Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
