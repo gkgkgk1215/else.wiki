@@ -3,8 +3,6 @@
 * Isaac Sim:  https://docs.isaacsim.omniverse.nvidia.com/4.5.0/index.html
 * Isaac Sim Github:  https://github.com/isaac-sim/IsaacSim
 
-* "Pip" installation is not working on Ubuntu 20.04 due to the GLIBC version not matching.
-
 * For source installation, download and extract Isaac Sim 4.5:
 ```bash
 mkdir ~/isaacsim
@@ -132,6 +130,58 @@ print(torch.__version__)
 * Isaac Lab Github: https://github.com/isaac-sim/IsaacLab
 * Orbit Surgical:  https://github.com/orbit-surgical/orbit-surgical
 * In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
+
+
+## Isaac Lab 2.0
+
+* Download Isaac Lab: https://github.com/isaac-sim/IsaacLab.git
+```bash
+sudo apt install git cmake build-essential
+cd ~ && git clone https://github.com/isaac-sim/IsaacLab.git
+```
+
+* Install Isaac Lab: https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/binaries_installation.html
+```bash
+
+
+```
+
+* Create conda env
+```
+isaaclab.bat --conda env_isaaclab
+conda activate env_isaaclab
+```
+
+* (may not required) Install Cuda Toolkit:  https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
+
+
+* Install IsaacLab (ignore the dependency error, `nvidia-sri-usd` ...)
+```
+isaaclab.bat --install
+```
+
+* For 50 series GPUs, please use the latest PyTorch nightly build instead of PyTorch 2.5.1, which comes with Isaac Sim:
+```
+pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
+```
+
+* Check the installation of IsaacLab
+```
+:: Option 1: Using the isaaclab.bat executable
+:: note: this works for both the bundled python and the virtual environment
+isaaclab.bat -p scripts\tutorials\00_sim\create_empty.py
+
+:: Option 2: Using python in your virtual environment
+python scripts\tutorials\00_sim\create_empty.py
+```
+
+* Test training
+```
+isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Ant-v0 --headless
+isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless'
+```
+
+
 
 
 # Isaac Lab
