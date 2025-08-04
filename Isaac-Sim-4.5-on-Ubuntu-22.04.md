@@ -32,16 +32,6 @@ simulation_app = SimulationApp({
 ```
 
 
-* Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
-* Isaac Lab Github: https://github.com/isaac-sim/IsaacLab
-* Orbit Surgical:  https://github.com/orbit-surgical/orbit-surgical
-
-
-
-* In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
-
-
-
 ## Verify the Isaac Sim installation
 
 * Environmental variables: Input the following lines in the bash file:
@@ -134,6 +124,15 @@ print(torch.__version__)
 * Menu--Window--VS Code
 * In the VS Code, add extension "Isaac Sim VS Code Edition"
 * Open it on your left side bar, and run
+
+
+
+
+* Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
+* Isaac Lab Github: https://github.com/isaac-sim/IsaacLab
+* Orbit Surgical:  https://github.com/orbit-surgical/orbit-surgical
+* In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
+
 
 # Isaac Lab
 
