@@ -39,6 +39,23 @@ sudo apt install -y mainline
 
 * Reboot the updated kernel
 
+* Download firmware:
+```bash
+cd /lib/firmware
+sudo wget https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/plain/iwlwifi-ty-a0-gf-a0-77.ucode -O iwlwifi-ty-a0-gf-a0-77.ucode
+sudo update-initramfs -u
+sudo reboot
+```
+
+* Check the module load:
+```bash
+modprobe iwlwifi
+dmesg | grep iwl
+modprobe iwlmei
+dmesg | grep iwl
+```
+```
+
 
 
 ## For kernel 5.13 (not working)
