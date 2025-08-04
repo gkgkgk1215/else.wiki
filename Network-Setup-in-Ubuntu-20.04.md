@@ -28,6 +28,15 @@ sudo reboot
 # Wifi
 * ASUS ROG G835LW에서는 AX211 모델이라고 함. 드라이버 및 펌웨어 설치가 필요
 
+* Kernel update:
+```bash
+sudo add-apt-repository ppa:cappelikan/ppa 
+sudo apt update 
+sudo apt install -y mainline 
+```
+
+
+
 ## For kernel 5.13
 
 * ``backport-iwlwifi-dkms``는 구형 커널에서 최신 무선 칩셋을 쓰기 위한 방법입니다.
