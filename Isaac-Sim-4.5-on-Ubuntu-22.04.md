@@ -142,6 +142,13 @@ pip install --upgrade --pre torch torchvision --index-url https://download.pytor
 python scripts/tutorials/00_sim/create_empty.py
 ```
 
+* Test training
+```
+./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Ant-v0 --headless
+./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless
+```
+
+
 
 # Orbit Surgical
 * Reference:  https://github.com/orbit-surgical/orbit-surgical
