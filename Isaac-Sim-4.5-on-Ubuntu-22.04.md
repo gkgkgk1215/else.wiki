@@ -12,12 +12,9 @@ cd ~/isaacsim
 ./post_install.sh
 ./isaac-sim.selector.sh
 ```
-* If error occurs due to IOMMU, it is because of Intel VT-d technology. You can turn off the VT-d via BIOS setting or the following GRUB setting.
+* If error occurs due to IOMMU, it is because of Intel VT-d technology. You can turn off the VT-d via BIOS setting and modify the following line in the GRUB setting.
 ```bash
 sudo nano /etc/default/grub
-```
-* Modify the following line:
-```bash
 GRUB_CMDLINE_LINUX_DEFULAT="quiet splash intel_iommu=off"
 ```
 
