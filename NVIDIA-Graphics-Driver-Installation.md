@@ -114,7 +114,7 @@ sudo ./NVIDIA-XXXXX.run
 
 * Driver: RTX 5080 Laptop
 
-* using apt (not working):
+## Using apt (not working):
 ```bash
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
@@ -131,7 +131,7 @@ sudo reboot
 ```
 
 
-* using binary
+## Using binary
 
 * **Pre-setup**
 
