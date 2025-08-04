@@ -55,9 +55,17 @@ ${ISAACSIM_PYTHON_EXE} ${ISAACSIM_PATH}/standalone_examples/api/isaacsim.robot.m
 ```
 
 * For 50 series GPUs, please use the latest PyTorch nightly build instead of PyTorch 2.5.1, which comes with Isaac Sim:
-```
+```bash
 cd ~/isaacsim
 ./python.sh -m pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
+```
+
+* Remove old CUDA package 11 to avoid collision:
+```bash
+./python.sh -m pip list | grep -i cuda
+./python.sh -m pip uninstall nvidia-cuda-cupti-cu11  
+./python.sh -m pip uninstall nvidia-cuda-nvrtc-cu11  
+./python.sh -m pip uninstall nvidia-cuda-runtime-cu11
 ```
 
 * Verify PyTorch
@@ -129,6 +137,14 @@ conda activate env_isaaclab
 * For 50 series GPUs, please use the latest PyTorch nightly build instead of PyTorch 2.5.1, which comes with Isaac Sim:
 ```
 pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
+```
+
+* Remove old CUDA package 11 to avoid collision:
+```bash
+pip list | grep -i cuda
+pip uninstall nvidia-cuda-cupti-cu11  
+pip uninstall nvidia-cuda-nvrtc-cu11  
+pip uninstall nvidia-cuda-runtime-cu11
 ```
 
 ## Verify the Isaac Lab installation
