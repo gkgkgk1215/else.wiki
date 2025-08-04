@@ -20,6 +20,7 @@ sudo nano /etc/default/grub
 ```bash
 GRUB_CMDLINE_LINUX_DEFULAT="quiet splash intel_iommu=off"
 ```
+
 * RTX 50 series have the known issue during real-time rendering in Ubuntu 22.04. To detour this, you need to set "Path tracing" and "Samples per pixel per frame" options at the beginning. Otherwise, the renderings will be noisy and blurred: 
 ```bash
 simulation_app = SimulationApp({
@@ -28,7 +29,6 @@ simulation_app = SimulationApp({
     "headless": False,
 })
 ```
-
 
 ## Verify the Isaac Sim installation
 
@@ -39,21 +39,6 @@ export ISAACSIM_PATH="${HOME}/isaacsim"
 # Isaac Sim python executable
 export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 ```
-
-* Isaac Sim requires numpy >= 1.22, < 1.26:
-```bash
-~/isaacsim/python.sh -m pip uninstall numpy
-~/isaacsim/python.sh -m pip install numpy==1.23.5
-```
-
-* For 50 series GPUs, please use the latest PyTorch nightly build instead of PyTorch 2.5.1, which comes with Isaac Sim:
-```bash
-~/isaacsim/python.sh -m pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
-```
-ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
-torchaudio 2.5.0+cu118 requires torch==2.5.0, but you have torch 2.9.0.dev20250731+cu128 which is incompatible.
-
-
 
 
 * Check that the simulator runs as expected:
@@ -126,15 +111,17 @@ print(torch.__version__)
 
 
 
-* Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
-* Isaac Lab Github: https://github.com/isaac-sim/IsaacLab
-* Orbit Surgical:  https://github.com/orbit-surgical/orbit-surgical
-* In the documentation, Isaac Lab is tested with Isaac Sim 4.1.0.
+
+
 
 
 ## Isaac Lab 2.0
 
-* Download Isaac Lab: https://github.com/isaac-sim/IsaacLab.git
+* In the documentation, Isaac Lab is tested with Isaac Sim 4.5
+* Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
+* Isaac Lab Github: https://github.com/isaac-sim/IsaacLab
+
+* Download Isaac Lab:
 ```bash
 sudo apt install git cmake build-essential
 cd ~ && git clone https://github.com/isaac-sim/IsaacLab.git
@@ -180,8 +167,6 @@ python scripts\tutorials\00_sim\create_empty.py
 isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Ant-v0 --headless
 isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless'
 ```
-
-
 
 
 # Isaac Lab
@@ -232,7 +217,6 @@ python source/standalone/tutorials/00_sim/create_empty.py
 ```
 
 # Orbit Surgical
-
 * Reference:  https://github.com/orbit-surgical/orbit-surgical
 
 * Define the following environment variable to specify the path to your Isaac Lab installation directory:
