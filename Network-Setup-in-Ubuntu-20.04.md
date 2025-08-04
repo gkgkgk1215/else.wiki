@@ -44,7 +44,7 @@ sudo apt install -y mainline
 mkdir ~/tmp
 cd ~/tmp
 git clone https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
-sudo cp iwlwifi-gl-c0-fm-c0-8*.ucode /lib/firmware/
+sudo cp linux-firmware/iwlwifi-gl-c0-fm-c0-8*.ucode /lib/firmware/
 ls /lib/firmware/iwlwifi-gl-c0-fm-c0-8*.ucode
 
 sudo update-initramfs -u
