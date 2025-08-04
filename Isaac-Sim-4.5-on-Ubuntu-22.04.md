@@ -127,81 +127,16 @@ sudo apt install git cmake build-essential
 cd ~ && git clone https://github.com/isaac-sim/IsaacLab.git
 ```
 
-* Install Isaac Lab: https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/binaries_installation.html
-```bash
-
-
-```
-
 * Create conda env
-```
-isaaclab.bat --conda env_isaaclab
-conda activate env_isaaclab
-```
-
-* (may not required) Install Cuda Toolkit:  https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_local
-
-
-* Install IsaacLab (ignore the dependency error, `nvidia-sri-usd` ...)
-```
-isaaclab.bat --install
-```
-
-* For 50 series GPUs, please use the latest PyTorch nightly build instead of PyTorch 2.5.1, which comes with Isaac Sim:
-```
-pip install --upgrade --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
-```
-
-* Check the installation of IsaacLab
-```
-:: Option 1: Using the isaaclab.bat executable
-:: note: this works for both the bundled python and the virtual environment
-isaaclab.bat -p scripts\tutorials\00_sim\create_empty.py
-
-:: Option 2: Using python in your virtual environment
-python scripts\tutorials\00_sim\create_empty.py
-```
-
-* Test training
-```
-isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Ant-v0 --headless
-isaaclab.bat -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless'
-```
-
-
-# Isaac Lab
-
-* Reference:  https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/pip_installation.html
-
-* Clone
 ```bash
-git clone https://github.com/isaac-sim/IsaacLab.git
-```
-
-* Create Isaac Sim Symbolic Link
-
-```bash
-cd IsaacLab
-ln -s /home/minho/.local/share/ov/pkg/isaac-sim-4.1.0 _isaac_sim
-```
-
-* Setting up the conda environment (optional)
-
-```bash
-conda remove --name minho --all
-conda create -n minho python=3.10
-./isaaclab.sh --conda minho
+conda remove --name isaac --all
+conda create -n isaac python=3.10
+./isaaclab.sh --conda isaac
 ```
 
 * Installation
-
-If you choose to install in your conda env, you should `conda activate minho` before execuding the following lines.
-
-Installing Isaac Lab in the conda env causes the import issue when Isaac-Sim launching by Omniverse, since the Omniverse launcher uses the basic env. (w/o conda).
-
 ```bash
-sudo apt install cmake build-essential
-conda activate minho
+conda activate isaac
 ./isaaclab.sh --install
 ```
 
