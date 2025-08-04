@@ -22,6 +22,14 @@ sudo nano /etc/default/grub
 ```bash
 GRUB_CMDLINE_LINUX_DEFULAT="quiet splash intel_iommu=off"
 ```
+* RTX 50 series have the known issue during real-time rendering in Ubuntu 22.04. To detour this, you need to set "Path tracing" and "Samples per pixel per frame" options at the beginning. Otherwise, the renderings will be noisy and blurred: 
+```bash
+simulation_app = SimulationApp({
+    "renderer": "PathTracing",
+    "samples_per_pixel_per_frame": 1,
+    "headless": False,
+})
+```
 
 
 * Isaac Lab:  https://isaac-sim.github.io/IsaacLab/main/index.html
