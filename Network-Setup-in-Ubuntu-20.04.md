@@ -50,10 +50,9 @@ sudo reboot
 * Check the module load:
 ```bash
 modprobe iwlwifi
-dmesg | grep iwl
+sudo dmesg | grep iwl
 modprobe iwlmei
-dmesg | grep iwl
-```
+sudo dmesg | grep iwl
 ```
 
 
