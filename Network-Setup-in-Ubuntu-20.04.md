@@ -35,6 +35,10 @@ sudo apt update
 sudo apt install -y mainline 
 ```
 
+* Download and update kernel 6.2
+
+* Reboot the updated kernel
+
 
 
 ## For kernel 5.13
