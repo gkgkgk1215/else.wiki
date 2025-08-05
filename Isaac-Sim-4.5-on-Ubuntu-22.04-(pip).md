@@ -54,8 +54,16 @@ python scripts/tutorials/00_sim/create_empty.py
 
 * Reference:  https://github.com/orbit-surgical/orbit-surgical
 
+* Add the following lines to ".bashrc"
+```bash
+# Set the IsaacLab_PATH environment variable to point to your Isaac Lab installation directory
+export IsaacLab_PATH="${HOME}/IsaacLab"
+```
+
 * Installation
 ```bash
 cd ~ && git clone https://github.com/orbit-surgical/orbit-surgical
+cd orbit-surgical && ./orbitsurgical.sh
 ```
 
+* 
