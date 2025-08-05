@@ -27,9 +27,25 @@ isaacsim isaacsim.exp.full.kit
 
 # Isaac Lab
 
-* 
+* Installation
 ```bash
 sudo apt install git cmake build-essential
 cd ~ && git clone https://github.com/isaac-sim/IsaacLab.git
 cd ~/IsaacLab && ./isaaclab.sh --install
+```
+
+* Verification
+```bash
+# Option 1: Using the isaaclab.sh executable
+# note: this works for both the bundled python and the virtual environment
+./isaaclab.sh -p scripts/tutorials/00_sim/create_empty.py
+
+# Option 2: Using python in your virtual environment
+python scripts/tutorials/00_sim/create_empty.py
+```
+
+* Train your robot
+```bash
+./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Ant-v0 --headless
+./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless
 ```
