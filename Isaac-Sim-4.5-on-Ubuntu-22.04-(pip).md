@@ -49,3 +49,13 @@ python scripts/tutorials/00_sim/create_empty.py
 ./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Ant-v0 --headless
 ./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless
 ```
+
+# Orbitsurgical
+
+* Reference:  https://github.com/orbit-surgical/orbit-surgical
+
+* Installation
+```bash
+cd ~ && git clone https://github.com/orbit-surgical/orbit-surgical
+```
+
