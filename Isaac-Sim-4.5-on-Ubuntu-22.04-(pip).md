@@ -31,5 +31,5 @@ isaacsim isaacsim.exp.full.kit
 ```bash
 sudo apt install git cmake build-essential
 cd ~ && git clone https://github.com/isaac-sim/IsaacLab.git
-./isaaclab.sh --install
+cd ~/IsaacLab && ./isaaclab.sh --install
 ```
