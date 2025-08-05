@@ -14,6 +14,8 @@ pip install --upgrade pip
 pip install 'isaacsim[all,extscache]==4.5.0' --extra-index-url https://pypi.nvidia.com
 ```
 
+* The installation path can be queried with the command ```pip show isaacsim```.
+
 * Verification
 ```bash
 conda activate env_isaaclab
@@ -65,5 +67,3 @@ export IsaacLab_PATH="${HOME}/IsaacLab"
 cd ~ && git clone https://github.com/orbit-surgical/orbit-surgical
 cd orbit-surgical && ./orbitsurgical.sh
 ```
-
-* 
