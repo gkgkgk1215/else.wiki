@@ -103,3 +103,9 @@ cd orbit-surgical && ./orbitsurgical.sh
 cd ~/orbit-surgical
 ${IsaacLab_PATH}/isaaclab.sh -p source/standalone/environments/teleoperation/teleop_se3_agent.py --task Isaac-Lift-Needle-PSM-IK-Rel-v0 --num_envs 1 --teleop_device keyboard
 ```
+
+# IDE Setting in PyCharm
+
+* Set PyCharm interpreter as env_isaaclab in conda
+
+* If unresolved module with red underline, setting-project structure-add content root (~/IsaacLab/source/isaaclab)
