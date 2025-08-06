@@ -54,7 +54,7 @@ python scripts/tutorials/00_sim/create_empty.py
 
 # Setup Python Path  
 
-* (Necessary) Add the following lines to ".bashrc"
+* (Necessary with conda) Add the following lines to ".bashrc"
 ```bash
 # Isaac Sim root directory
 export ISAACSIM_PATH="${HOME}/anaconda3/envs/env_isaaclab/lib/python3.10/site-packages/isaacsim"
