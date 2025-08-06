@@ -66,7 +66,7 @@ export ISAACSIM_PYTHON_PATH="${HOME}/anaconda3/envs/env_isaaclab/bin"
 export IsaacLab_PATH="${HOME}/IsaacLab"
 ```
 
-* Create soft link inside IsaacLab folder. The shell script(```isaaclab.sh```) refers ```_isaac_sim``` folder to use Isaac Sim python script(```python.sh```):
+* Create soft link inside IsaacLab folder. The shell script(```isaaclab.sh```) refers ```_isaac_sim``` folder to use Isaac Sim python script(```python.sh```) which is under conda environment:
 ```bash
 ln -s ${ISAACSIM_PYTHON_PATH}/python ${ISAACSIM_PYTHON_PATH}/python.sh
 ln -s ${ISAACSIM_PYTHON_PATH} ${IsaacLab_PATH}/_isaac_sim
