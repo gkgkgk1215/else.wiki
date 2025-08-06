@@ -92,10 +92,15 @@ ln -s ${ISAACSIM_PYTHON_PATH} ${IsaacLab_PATH}/_isaac_sim
 
 * Reference:  https://github.com/orbit-surgical/orbit-surgical
 
-* Installation
+* Installation (PATH setup)
 ```bash
 cd ~ && git clone https://github.com/orbit-surgical/orbit-surgical
 cd orbit-surgical && ./orbitsurgical.sh
+```
+
+* If you move the ```orbit-surgical``` directory, then you need to re-setup the path, for example,:
+```bash
+cd ~/pycharmprojects/orbit-surgical && ./orbitsurgical.sh
 ```
 
 * Verification
