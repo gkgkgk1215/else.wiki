@@ -52,18 +52,40 @@ python scripts/tutorials/00_sim/create_empty.py
 ./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless
 ```
 
-# Orbitsurgical
-
-* Reference:  https://github.com/orbit-surgical/orbit-surgical
+# Setup Python path to link Isaac Lab with Isaac Sim 
 
 * Add the following lines to ".bashrc"
 ```bash
+# Isaac Sim root directory
+export ISAACSIM_PATH="${HOME}/anaconda3/envs/env_isaaclab/lib/python3.10/site-packages/isaacsim"
+
+# Isaac Sim python directory
+export ISAACSIM_PYTHON_PATH="${HOME}/anaconda3/envs/env_isaaclab/bin"
+
 # Set the IsaacLab_PATH environment variable to point to your Isaac Lab installation directory
 export IsaacLab_PATH="${HOME}/IsaacLab"
 ```
+
+* Create soft link
+```bash
+ln -s ${ISAACSIM_PYTHON_PATH}/python ${ISAACSIM_PYTHON_PATH}/python.sh
+ln -s ${ISAACSIM_PYTHON_PATH} ${IsaacLab_PATH}/_isaac_sim
+```
+
+* ```isaaclab.sh``` script refers ```_isaac_sim``` folder to use Isaac Sim python script(```python.sh```).
+
+# Orbitsurgical
+
+* Reference:  https://github.com/orbit-surgical/orbit-surgical
 
 * Installation
 ```bash
 cd ~ && git clone https://github.com/orbit-surgical/orbit-surgical
 cd orbit-surgical && ./orbitsurgical.sh
+```
+
+* Verification
+```bash
+cd ~/orbit-surgical
+${IsaacLab_PATH}/isaaclab.sh -p source/standalone/environments/teleoperation/teleop_se3_agent.py --task Isaac-Lift-Needle-PSM-IK-Rel-v0 --num_envs 1 --teleop_device keyboard
 ```
