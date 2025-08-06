@@ -52,7 +52,9 @@ python scripts/tutorials/00_sim/create_empty.py
 ./isaaclab.sh -p scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless
 ```
 
-# Setup Python path to link Isaac Lab with Isaac Sim 
+# Setup Python Path  
+
+* This section is to link Isaac Lab with Isaac Sim. You need this for coding in Pycharm
 
 * Add the following lines to ".bashrc"
 ```bash
