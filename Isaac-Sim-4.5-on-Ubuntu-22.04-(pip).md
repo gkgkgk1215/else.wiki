@@ -54,9 +54,7 @@ python scripts/tutorials/00_sim/create_empty.py
 
 # Setup Python Path  
 
-* This section is to link Isaac Lab with Isaac Sim. You need this for coding in Pycharm
-
-* Add the following lines to ".bashrc"
+* (Necessary) Add the following lines to ".bashrc"
 ```bash
 # Isaac Sim root directory
 export ISAACSIM_PATH="${HOME}/anaconda3/envs/env_isaaclab/lib/python3.10/site-packages/isaacsim"
@@ -66,9 +64,12 @@ export ISAACSIM_PYTHON_PATH="${HOME}/anaconda3/envs/env_isaaclab/bin"
 
 # Set the IsaacLab_PATH environment variable to point to your Isaac Lab installation directory
 export IsaacLab_PATH="${HOME}/IsaacLab"
+
+# Set to use the IsaacLab modules
+export PYTHONPATH=${ISAACLAB_PATH}/source
 ```
 
-* Create soft link inside IsaacLab folder. The shell script(```isaaclab.sh```) refers ```_isaac_sim``` folder to use Isaac Sim python script(```python.sh```) which is under conda environment:
+* (Not necessary) If you want to run "python" outside conda, you should create soft link inside IsaacLab folder. The shell script(```isaaclab.sh```) refers ```_isaac_sim``` folder to use Isaac Sim python script(```python.sh```) which is under conda environment:
 ```bash
 ln -s ${ISAACSIM_PYTHON_PATH}/python ${ISAACSIM_PYTHON_PATH}/python.sh
 ln -s ${ISAACSIM_PYTHON_PATH} ${IsaacLab_PATH}/_isaac_sim
