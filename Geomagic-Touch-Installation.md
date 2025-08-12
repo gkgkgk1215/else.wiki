@@ -8,7 +8,7 @@
 * [My Dropbox(TDD-COMPort-version)](https://www.dropbox.com/s/q5mngwt0f8i07ei/TouchDriver2022_04_04.tgz?dl=0)
 * [My Dropbox(TDD-HID-version)](https://www.dropbox.com/s/83wdb2clu2sbv0p/TouchDriver2023_01_12.tgz?dl=0)
 
-### Install Touch Device Driver (USB-COMPort-Version)
+# Install Touch Device Driver (USB-COMPort-Version)
 * [Installation Guide](https://www.dropbox.com/s/cto17jzac2u6ytp/TDD_Installation%2BInstructions_2022.pdf?dl=0)
 * Faster way:
 Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
@@ -93,7 +93,7 @@ sudo udevadm control --reload-rules && sudo service udev restart && sudo udevadm
 * Disclaimer: Every time user disconnects and re connects the USB device or the system to which the device is connected goes into hibernation or sleep mode, the user needs to set read/write/execute (Chmod 777) permissions to the COM port.
 
 
-### Install Touch Device Driver (USB-HID-Version)
+# Install Touch Device Driver (USB-HID-Version)
 
 * Faster way:
 Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
