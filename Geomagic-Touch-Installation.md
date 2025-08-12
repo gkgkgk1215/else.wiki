@@ -120,7 +120,7 @@ It seems the HID devices save the configuration within the device, so no need to
 Also, no need to authorize the device by "chmod ..." for every boot.
 
 
-### Install Openhaptics
+# Install Openhaptics
 * Simply, run install script
 ```bash
 sudo ~/openhaptics_3.4-0-developer-edition-amd64/install
@@ -128,7 +128,7 @@ sudo ~/openhaptics_3.4-0-developer-edition-amd64/install
 
 * Reboot the computer before running the device
 
-### Install ncurses library (graphics library)
+# Install ncurses library (graphics library)
 This is required to run geomagic touch rospackage.
 
 ```bash
