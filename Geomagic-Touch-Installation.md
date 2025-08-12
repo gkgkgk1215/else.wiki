@@ -58,7 +58,7 @@ sudo chmod 777 /dev/ttyACM0 (ACM1, ACM2, ACM3, etc)
 should give you access to com port devices without having to CHMOD each time.
 
 ```bash
-sudo adduser surglab dialout
+sudo adduser minho dialout
 ```
 or
 ```bash
