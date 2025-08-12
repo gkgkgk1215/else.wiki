@@ -138,8 +138,6 @@ sudo apt-get install libncurses5-dev libncursesw5-dev
 
 * ROS wrapper for Geomagic Touch
 ```bash
-sudo apt-get install libncurses5-dev
-
 cd ~/catkin_ws/src
 git clone https://github.com/gkgkgk1215/omni.git
 cd ..
