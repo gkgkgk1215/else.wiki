@@ -29,7 +29,7 @@ conda create -n isaac python=3.10 (for Isaac Sim. 3.10 are not compatible with P
 conda create -n minho python=3.8 (for dVRK, etc)
 
 conda install -n base -c conda-forge mamba (for mainly ROS2)
-mamba install -c conda-forge libstdcxx-ng>=13 libgcc-ng>=13 (for ROS2)
+mamba install --override-channels -c conda-forge libstdcxx-ng=14 libgcc-ng=14 -y (for ROS2)
 ```
 
 You can copy libraries for ROS, etc. (only for ROS, not ROS2)
