@@ -27,9 +27,10 @@ Create conda environment (Don't run this line if you want to install DeepLabCut 
 ```
 conda create -n isaac python=3.10 (for Isaac Sim. 3.10 are not compatible with PyKDL, etc)
 conda create -n minho python=3.8 (for dVRK, etc)
+conda install -n base -c conda-forge mamba (for mainly ROS2)
 ```
 
-You can copy libraries for ROS, etc.
+You can copy libraries for ROS, etc. (only for ROS, not ROS2)
 ```
 cd /usr/lib/python3/dist-packages/
 cp sip* rospkg* catkin_pkg* pypars* PyKDL* PyQt5* defusedxml Cryptodome* gnupg* yaml* _yaml* ~/anaconda3/envs/minho/lib/python3.8/site-packages/ -rf
