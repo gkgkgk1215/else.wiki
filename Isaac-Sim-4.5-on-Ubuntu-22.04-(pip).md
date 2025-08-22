@@ -30,7 +30,7 @@ isaacsim isaacsim.exp.full.kit
 # Rendering Issue
 
 * RTX 50 series have the known issue during real-time rendering in Ubuntu 22.04. To detour this, you need to set "Path tracing" and "Samples per pixel per frame" options at the beginning. Otherwise, the renderings will be noisy and blurred:
-
+* But this is ad hoc solution. The rendering is getting much slower.
 
 ```bash
 simulation_app = SimulationApp({
