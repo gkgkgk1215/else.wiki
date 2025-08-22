@@ -20,7 +20,7 @@ pip install isaacsim[all,extscache]==5.0.0 --extra-index-url https://pypi.nvidia
 
 * Verification
 ```bash
-conda activate env_isaaclab
+conda activate env_isaaclab (or env_isaaclab5)
 
 # note: you can pass the argument "--help" to see all arguments possible.
 isaacsim
