@@ -5,7 +5,7 @@
 * Install Isaac Sim 4.5 (5.0)
 ```bash
 conda create -n env_isaaclab python=3.10  # for 4.5 
-conda create -n env_isaaclab python=3.11  # for 5.0
+conda create -n env_isaaclab5 python=3.11  # for 5.0
 conda activate env_isaaclab
 
 pip install torch==2.7.0 torchvision==0.22.0 --index-url https://download.pytorch.org/whl/cu128
