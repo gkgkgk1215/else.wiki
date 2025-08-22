@@ -123,5 +123,11 @@ ${IsaacLab_PATH}/isaaclab.sh -p source/standalone/environments/teleoperation/tel
 
   https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/install_ros.html# 
 
+* If you need rclpy in Python 3.11 env, you will always run the source in advance:
+
+```bash
+source ~/IsaacSim-ros_workspaces/build_ws/humble/humble_ws/install/local_setup.bash
+source ~/IsaacSim-ros_workspaces/build_ws/humble/isaac_sim_ros_ws/install/local_setup.bash
+```
 
 
