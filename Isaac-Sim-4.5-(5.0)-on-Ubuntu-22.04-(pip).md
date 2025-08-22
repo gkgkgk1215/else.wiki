@@ -114,5 +114,14 @@ ${IsaacLab_PATH}/isaaclab.sh -p source/standalone/environments/teleoperation/tel
 # IDE Setting in PyCharm
 
 * Set PyCharm interpreter as env_isaaclab in conda
-
 * If unresolved module with red underline, setting-project structure-add content root (~/IsaacLab/source/isaaclab)
+
+# rclpy in Python 3.11
+
+* ROS2 humble is basically installed with Python 3.11 in Ubuntu 22.04.
+* After ROS2 installation, you will need to install docker and then IsaacSim WS for ROS:
+
+  https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/install_ros.html# 
+
+
+
