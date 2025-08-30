@@ -25,7 +25,8 @@ cd ~/
 ```
 Create conda environment (Don't run this line if you want to install DeepLabCut since it create another env.)
 ```
-conda create -n isaac python=3.10 (for Isaac Sim. 3.10 are not compatible with PyKDL, etc)
+conda create -n isaac python=3.11 (for Isaac Sim. 5.x)
+conda create -n isaac python=3.10 (for Isaac Sim. 4.x)
 conda create -n minho python=3.8 (for dVRK, etc)
 
 conda install -n base -c conda-forge mamba (for mainly ROS2)
