@@ -119,9 +119,39 @@ ${IsaacLab_PATH}/isaaclab.sh -p source/standalone/environments/teleoperation/tel
 # rclpy in Python 3.11
 
 * ROS2 humble is basically installed with Python 3.11 in Ubuntu 22.04.
+
 * After ROS2 installation, you will need to install docker and then IsaacSim WS for ROS:
 
-  https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/install_ros.html# 
+https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/install_ros.html#enabling-rclpy-custom-ros-2-packages-and-workspaces-with-python-3-11
+
+* Install Docker
+```bash
+for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
+
+# Add Docker's official GPG key:
+sudo apt-get update
+sudo apt-get install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+# Add the repository to Apt sources:
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}") stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt-get update
+
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
+
+* Install IsaacSim ROS Workspace
+
+```bash
+cd ~ && git clone https://github.com/isaac-sim/IsaacSim-ros_workspaces.git
+cd ~/IsaacSim-ros_workspaces && sudo ./build_ros.sh -d humble -v 22.04
+```
+
 
 * If you need rclpy in Python 3.11 env, you will always run the source in advance:
 
