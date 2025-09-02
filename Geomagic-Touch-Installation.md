@@ -148,6 +148,12 @@ catkin_make
 * If libncurses.so.5 error occurs,
 ```bash
 find /usr/lib/ -name *ncurses*
+
+sudo apt update
+sudo apt install libncurses5
+
+or
+
 sudo ln -s /usr/lib/x86_64-linux-gnu/libncursesw.so.6.2 /usr/lib/libncurses.so.5
 sudo ln -s /usr/lib/x86_64-linux-gnu/libncursesw.so.6.2 /usr/lib/libtinfo.so.5
 ```
