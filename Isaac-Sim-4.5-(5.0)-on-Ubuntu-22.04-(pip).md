@@ -166,4 +166,9 @@ source ~/IsaacSim-ros_workspaces/build_ws/humble/isaac_sim_ros_ws/install/local_
 conda update -c conda-forge libstdcxx-ng libgcc-ng
 ```
 
+# Install dependencies for ROS2
 
+```bash
+pip install lark 
+sudo apt install ros-humble-xacro
+```
