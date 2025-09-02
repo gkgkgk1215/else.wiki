@@ -160,4 +160,10 @@ source ~/IsaacSim-ros_workspaces/build_ws/humble/humble_ws/install/local_setup.b
 source ~/IsaacSim-ros_workspaces/build_ws/humble/isaac_sim_ros_ws/install/local_setup.bash
 ```
 
+* If you have 'GLIBCXX_3.4.30' error, upgrade ```libstdcxx```
+
+```bash
+conda update -c conda-forge libstdcxx-ng libgcc-ng
+```
+
 
