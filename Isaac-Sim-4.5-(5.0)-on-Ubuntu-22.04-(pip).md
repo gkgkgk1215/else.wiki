@@ -172,3 +172,8 @@ conda update -c conda-forge libstdcxx-ng libgcc-ng
 pip install lark 
 sudo apt install ros-humble-xacro
 ```
+
+# Material & Prop Assets
+* Pip installation does not include assets. It provides minimal installation for running for developer. If you want to download assets such as material, properties, etc. download from the following link below:
+
+https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/download.html
