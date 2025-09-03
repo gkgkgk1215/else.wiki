@@ -174,6 +174,4 @@ sudo apt install ros-humble-xacro
 ```
 
 # Material & Prop Assets
-* Pip installation does not include assets. It provides minimal installation for running for developer. If you want to download assets such as material, properties, etc. download from the following link below:
-
-https://docs.isaacsim.omniverse.nvidia.com/5.0.0/installation/download.html
+* To enable this extension, go to Windows > Extensions menu and enable isaacsim.core.materials extension.
