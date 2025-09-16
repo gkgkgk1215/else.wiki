@@ -168,3 +168,7 @@ echo $XDG_SESSION_TYPE
 prime-select query
 xrandr --listmonitors
 ```
+
+
+Installed kernel 6.10.5
+
