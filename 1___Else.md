@@ -170,5 +170,5 @@ xrandr --listmonitors
 ```
 
 
-Installed kernel 6.10.5
+1) 6.9.x + 570-open
 
