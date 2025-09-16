@@ -153,7 +153,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-13 110 --slave 
 sudo update-alternatives --config gcc
 ```
 
-# Dual monitor
+# Dual monitor (not worked)
 
 In RTX 5080, PRIME mode
 
