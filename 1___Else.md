@@ -153,22 +153,5 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-13 110 --slave 
 sudo update-alternatives --config gcc
 ```
 
-# Dual monitor (not worked)
 
-In RTX 5080, PRIME mode
-
-```bash
-sudo apt update
-sudo apt install nvidia-prime
-prime-select query
-sudo prime-select nvidia
-sudo reboot
-
-echo $XDG_SESSION_TYPE
-prime-select query
-xrandr --listmonitors
-```
-
-
-1) 6.9.x + 570-open
 
