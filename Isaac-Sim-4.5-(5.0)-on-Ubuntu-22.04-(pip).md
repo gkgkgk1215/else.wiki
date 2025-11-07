@@ -5,15 +5,16 @@
 * Install Isaac Sim 4.5 (5.0)
 ```bash
 conda create -n env_isaaclab python=3.10  # for 4.5 
-conda create -n env_isaaclab5 python=3.11  # for 5.0
+conda create -n env_isaaclab python=3.11  # for 5.0, 5.1
 conda activate env_isaaclab (or env_isaaclab5)
 
 pip install torch==2.7.0 torchvision==0.22.0 --index-url https://download.pytorch.org/whl/cu128
 
 pip install --upgrade pip
 
-pip install 'isaacsim[all,extscache]==4.5.0' --extra-index-url https://pypi.nvidia.com  # 4.5
+pip install isaacsim[all,extscache]==4.5.0 --extra-index-url https://pypi.nvidia.com    # 4.5
 pip install isaacsim[all,extscache]==5.0.0 --extra-index-url https://pypi.nvidia.com    # 5.0
+pip install isaacsim[all,extscache]==5.1.0 --extra-index-url https://pypi.nvidia.com    # 5.1
 ```
 
 * The installation path can be queried with the command ```pip show isaacsim```.
