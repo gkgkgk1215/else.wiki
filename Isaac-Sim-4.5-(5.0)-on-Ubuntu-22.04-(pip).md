@@ -6,7 +6,7 @@
 ```bash
 conda create -n env_isaaclab python=3.10  # for 4.5 
 conda create -n env_isaaclab python=3.11  # for 5.0, 5.1
-conda activate env_isaaclab (or env_isaaclab5)
+conda activate env_isaaclab
 
 pip install torch==2.7.0 torchvision==0.22.0 --index-url https://download.pytorch.org/whl/cu128
 
@@ -21,7 +21,7 @@ pip install isaacsim[all,extscache]==5.1.0 --extra-index-url https://pypi.nvidia
 
 * Verification
 ```bash
-conda activate env_isaaclab (or env_isaaclab5)
+conda activate env_isaaclab
 
 # note: you can pass the argument "--help" to see all arguments possible.
 isaacsim
