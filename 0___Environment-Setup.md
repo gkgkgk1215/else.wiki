@@ -9,8 +9,11 @@ sudo gedit /etc/apt/sources.list.d/ros-latest.list
 sudo apt-get update
 ```
 
-# ROS2
+# ROS2 (Humble for 22.04)
 Install instructions [here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html#id3)
+
+# ROS2 (Jazzy for 24.04)
+Install instructions [here](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html#system-setup)
 
 * **DO NOT** ``sudo apt upgrade``
 
