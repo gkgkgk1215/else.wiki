@@ -12,6 +12,8 @@ sudo apt-get update
 # ROS2 (Humble for 22.04)
 Install instructions [here](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html#id3)
 
+* **DO NOT** ``sudo apt upgrade``
+
 # ROS2 (Jazzy for 24.04)
 Install instructions [here](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html#system-setup)
 
