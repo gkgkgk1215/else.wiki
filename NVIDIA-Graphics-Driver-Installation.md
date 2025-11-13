@@ -12,7 +12,7 @@
 * Uninstall any previously installed Nvidia drivers & Nouveau driver
 
 ```bash
-sudo apt remove --purge `^nvidia.*` && sudo apt autoremove
+sudo apt remove --purge ^nvidia.* && sudo apt autoremove
 sudo apt install build-essential linux-headers-$(uname -r) dkms
 ```
 
