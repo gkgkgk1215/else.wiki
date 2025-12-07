@@ -98,7 +98,7 @@ Extract the downloaded files and move the two folders("openhaptics" and "TouchDr
 ```bash
 cd TouchDriver_2023_01_12/
 sudo cp usr/lib/libPhantomIOLib42.so /usr/lib/libPhantomIOLib42.so
-sudo cp rules.d/*.rules /etc/udev/
+sudo cp rules.d/*.rules /etc/udev/rules.d/
 sudo udevadm control --reload
 ```
 Reboot the computer and the Touch device will be ready to use.
