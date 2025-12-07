@@ -145,6 +145,15 @@ catkin_make
 ...
 ```
 
+* For ROS2,
+```bash
+cd ~/ros2_ws/src
+git clone https://github.com/gkgkgk1215/omni_ros2
+cd ..
+colcon_build --symlink-install
+...
+```
+
 * If libncurses.so.5 error occurs,
 ```bash
 find /usr/lib/ -name *ncurses*
