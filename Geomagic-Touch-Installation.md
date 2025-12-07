@@ -3,10 +3,10 @@
 
 ### Download Drivers
 * OpenHaptics for Linux Developer Edition v3.4
-* [Software from official website](https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US)
-* [My Dropbox(OpenHaptics)](https://www.dropbox.com/s/46kcng2mq9fbc2b/openhaptics_3.4-0-developer-edition-amd64.tar.gz?dl=0)
-* [My Dropbox(TDD-COMPort-version)](https://www.dropbox.com/s/q5mngwt0f8i07ei/TouchDriver2022_04_04.tgz?dl=0)
-* [My Dropbox(TDD-HID-version)](https://www.dropbox.com/s/83wdb2clu2sbv0p/TouchDriver2023_01_12.tgz?dl=0)
+* [Software from official website](http://gkgkgk1215.synology.me:5000/sharing/rXybF2IBa)
+* [My Dropbox(OpenHaptics)](http://gkgkgk1215.synology.me:5000/sharing/8tA0odwNt)
+* [My Dropbox(TDD-COMPort-version)](http://gkgkgk1215.synology.me:5000/sharing/2sGFyil0d)
+* [My Dropbox(TDD-HID-version)](http://gkgkgk1215.synology.me:5000/sharing/8TVM07d49)
 
 # Install Touch Device Driver (USB-COMPort-Version)
 * [Installation Guide](https://www.dropbox.com/s/cto17jzac2u6ytp/TDD_Installation%2BInstructions_2022.pdf?dl=0)
