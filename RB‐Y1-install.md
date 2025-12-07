@@ -10,7 +10,7 @@ conda activate minho
 pip install rby1-sdk
 ```
 
-# Install SDK (C++)
+# Install SDK (C++) (Failed, not completed)
 
 * To install rb-y1 ros2 package, you need to install C++ SDK. Otherwise, several files such as "robot.h" is missing.
 * Official repo: https://github.com/RainbowRobotics/rby1-ros2
@@ -46,7 +46,8 @@ cmake --build --preset conan-release --target install
 cd ~/ros2_ws/src
 git clone https://github.com/RainbowRobotics/rby1-ros2.git
 sudo apt install ros-jazzy-xacro ros-jazzy-hardware-interface ros-jazzy-moveit-msgs
-cd .. & colcon build --symlink-install
+cd .. & colcon build --symlink-install --packages-skip rby1_hardware rby1_bringup
+(두 패키지에서 에러가 나서 우선 스킵)
 ```
 
 
