@@ -6,6 +6,8 @@
 
 * Binary installer is recommended for the use of PyTorch
 
+* For RTX 5090 in Ubuntu 24.04.3, working binary is "NVIDIA-Linux-x86_64-570.195.03.run"
+
 
 # Pre-setup
 
