@@ -11,7 +11,9 @@
   --> This is known to be compatible and stable version: Driver Version: 550.90.12
   --> 550.90.12는 현재의 커널 버전 (6.14)와 맞지 않아. 커널을 다운그레이드. 하지만 에러가 발생. Ubuntu 24.04.3은 커널이 6.14임.
   --> 결국 Ubuntu 24.04 (Kernel 6.8)을 재설치함.
-  --> 550.90.12 + Ubuntu 24.04 (Kernel 6.8)
+  --> (실패) 550.90.12 + Ubuntu 24.04 (Kernel 6.8)
+  --> 580 + Ubuntu 24.04.2 (Kernel 6.14)
+
 
 ```bash
 # 1. PPA 추가
