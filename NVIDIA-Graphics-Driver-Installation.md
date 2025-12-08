@@ -9,6 +9,9 @@
 * For RTX 5090 in Ubuntu 24.04.3, working binary is "NVIDIA-Linux-x86_64-570.195.03.run"
   --> This driver is unstable and causes a critical issue of sudden blackout
   --> This is known to be compatible and stable version: Driver Version: 550.90.12
+  --> 550.90.12는 현재의 커널 버전 (6.14)와 맞지 않아. 커널을 다운그레이드. 하지만 에러가 발생. Ubuntu 24.04.3은 커널이 6.14임.
+  --> 결국 Ubuntu 24.04 (Kernel 6.8)을 재설치함.
+  --> 550.90.12 + Ubuntu 24.04 (Kernel 6.8)
 
 ```bash
 # 1. PPA 추가
