@@ -7,6 +7,24 @@
 * Binary installer is recommended for the use of PyTorch
 
 * For RTX 5090 in Ubuntu 24.04.3, working binary is "NVIDIA-Linux-x86_64-570.195.03.run"
+  --> This driver is unstable and causes a critical issue of sudden blackout
+  --> This is known to be compatible and stable version: Driver Version: 550.90.12
+
+```bash
+# 1. PPA 추가
+sudo add-apt-repository ppa:graphics-drivers/ppa -y
+sudo apt update
+
+# 2. 550.90.12 드라이버 설치
+sudo apt install nvidia-driver-550
+
+# optional (CUDA reinstall with proper version)
+sudo /usr/local/cuda/bin/cuda-uninstaller
+sudo rm -rf /usr/local/cuda*
+sudo apt install nvidia-cuda-toolkit
+
+```
+
 
 
 # Pre-setup
