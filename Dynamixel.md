@@ -16,6 +16,48 @@ sudo usermod -aG dialout <your_account_id>
 reboot
 ```
 
+## Dynamixel Wizard Error (Infinite Loading in Ubuntu 22.04)
+
+This is due to DX cannot load QT library. You need to set the library path.
+
+1. Test if this solution is working:
+```bash
+cd ~/ROBOTIS/DynamixelWizard2
+export LD_LIBRARY_PATH=$PWD:$PWD/platforms:$PWD/xcbglintegrations:$LD_LIBRARY_PATH
+./DynamixelWizard2
+```
+
+2. For future use, let's make a script:
+```
+cd ~/ROBOTIS/DynamixelWizard2
+gedit NewWizard.sh
+```
+
+```bash
+#!/bin/bash
+
+DIR=$(cd "$(dirname "$0")" && pwd)
+
+# Qt6 라이브러리 경로
+export LD_LIBRARY_PATH="$DIR:$DIR/platforms:$DIR/xcbglintegrations:$LD_LIBRARY_PATH"
+
+# Qt 플랫폼 명시
+export QT_QPA_PLATFORM=xcb
+
+# (선택) Qt plugin 경로 명시
+export QT_PLUGIN_PATH="$DIR"
+
+exec "$DIR/DynamixelWizard2" "$@"
+```
+
+3. or you can register alias in ".bashrc":
+
+```bash
+alias wizard ='cd ~/ROBOTIS/DynamixelWizard2 && \
+LD_LIBRARY_PATH=$PWD:$PWD/platforms:$PWD/xcbglintegrations:$LD_LIBRARY_PATH \
+./DynamixelWizard2'
+```
+
 ## Dynamixel SDK
 
 Install ROS library (C++ library and Python module)
