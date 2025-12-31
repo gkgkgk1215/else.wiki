@@ -53,7 +53,7 @@ exec "$DIR/DynamixelWizard2" "$@"
 3. or you can register alias in ".bashrc":
 
 ```bash
-alias wizard='cd ~/ROBOTIS/DynamixelWizard2 && LD_LIBRARY_PATH=$PWD:$PWD/platforms:$PWD/xcbglintegrations:$LD_LIBRARY_PATH ./DynamixelWizard2'
+alias dx_wiz='cd ~/ROBOTIS/DynamixelWizard2 && LD_LIBRARY_PATH=$PWD:$PWD/platforms:$PWD/xcbglintegrations:$LD_LIBRARY_PATH ./DynamixelWizard2'
 ```
 
 ## Dynamixel SDK
