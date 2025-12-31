@@ -111,3 +111,20 @@ cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
 
 Reading from the DX usually takes 16 ms under baudrate=1Mbps & latency=16 ms (by default),
 Changing the USB latency to 1 ms will reduce the reading time to under 1 ms, which enables build the controller on the desktop.
+
+
+GPT recommended:
+```bash
+# create rules
+sudo nano /etc/udev/rules.d/99-ftdi-latency.rules
+
+# write down the rules
+ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"
+
+# apply to the system
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+
+# check the latency applied
+cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer   
+```
