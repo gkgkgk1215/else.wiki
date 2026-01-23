@@ -150,7 +150,7 @@ catkin_make
 cd ~/ros2_ws/src
 git clone https://github.com/gkgkgk1215/omni_ros2
 cd ..
-colcon_build --symlink-install
+colcon build --symlink-install
 ...
 ```
 
