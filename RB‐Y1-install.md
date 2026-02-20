@@ -28,7 +28,7 @@ pip install rby1-sdk
 
 # Terminating RB-Y1
 
-## Web UI
+## Web UI ##
 - Control Manager: Disable
 - Powers: OFF
 
