@@ -89,6 +89,11 @@ sudo apt install libfuse2
 
 * install
 
+```bash
+# /usr/local/bin에 'pycharm'이라는 이름으로 링크 생성
+sudo ln -s ~/.local/share/JetBrains/Toolbox/apps/pycharm/bin/pycharm.sh /usr/local/bin/pycharm
+```
+
 
 
 # QT creator ros
