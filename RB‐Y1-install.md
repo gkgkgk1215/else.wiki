@@ -12,14 +12,14 @@ pip install rby1-sdk
 
 # Starting RB-Y1
 
-## LAN 
+1. LAN 
 - ip address: 192.168.30.3
 - Net mask: 255.255.255.0
 - Gateway: 192.168.30.1
 
-## 로봇 뒤의 R-PC On
+2. 로봇 뒤의 R-PC On
 
-## Web UI
+3. Web UI
 
 - http://192.168.30.1:5173/control-pannel
 - Powers: 5V, 12V, 24V, 48V 선택 후 ON 버튼 (왼쪽 위의 Power가 파란색으로 바뀜)
