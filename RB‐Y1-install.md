@@ -13,7 +13,7 @@ pip install rby1-sdk
 # Starting RB-Y1
 
 1. LAN 
-- ip address: 192.168.30.3
+- ip address: 192.168.30.3 (Desktop)
 - Net mask: 255.255.255.0
 - Gateway: 192.168.30.1
 
