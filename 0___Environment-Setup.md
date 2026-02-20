@@ -70,8 +70,26 @@ export PYTHONPATH=$PYTHONPATH:/home/minho/vsprojects
 
 # PyCharm
 ```
-sudo snap install pycharm-community --classic
+# 다운로드 폴더로 이동
+cd ~/Downloads
+
+# Toolbox 직접 다운로드 (URL은 최신 버전에 따라 바뀔 수 있음)
+wget https://download.jetbrains.com/toolbox/jetbrains-toolbox-2.2.3.20090.tar.gz
+
+# 압축 해제
+tar -xzf jetbrains-toolbox-2.2.3.20090.tar.gz
+
+# libfuse 설치
+sudo apt update
+sudo apt install libfuse2
+
+# 실행
+./jetbrains-toolbox-2.2.3.20090/jetbrains-toolbox
 ```
+
+install
+
+
 
 # QT creator ros
 ```bash
