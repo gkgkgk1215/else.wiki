@@ -87,7 +87,7 @@ sudo apt install libfuse2
 ./jetbrains-toolbox-2.2.3.20090/jetbrains-toolbox
 ```
 
-install
+* install
 
 
 
