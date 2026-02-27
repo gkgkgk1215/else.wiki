@@ -123,6 +123,10 @@ New Project -- Other Project -- ROS Workspace -- Choose
 Name: minho,  Build System: CatkinMake,  Workspace Path: /home/minho/catkin_ws -- Next -- Finish
 
 
-
+# GitHub Auth Login
+```bash
+sudo apt install gh
+gh auth login
+```
 
 
