@@ -69,6 +69,12 @@ export PYTHONPATH=$PYTHONPATH:/home/minho/vsprojects
 ```
 
 # PyCharm
+```bash
+sudo snap install pycharm-community --classic
+```
+
+or
+
 ```
 # 다운로드 폴더로 이동
 cd ~/Downloads
