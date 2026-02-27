@@ -153,7 +153,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-13 110 --slave 
 sudo update-alternatives --config gcc
 ```
 
-markdown# 한글 입력기 (Fcitx5) 설치 가이드 — Ubuntu 24.04
+# 한글 입력기 (Fcitx5) 설치 가이드 — Ubuntu 24.04
 
 우분투 24.04에서 IBus의 포커스 이슈는 IDE를 많이 쓰시는 분들에게 정말 치명적입니다. Fcitx5는 IBus보다 가볍고, 특히 한/영 전환 시 창 포커스를 잃거나 입력기가 멈추는 현상이 훨씬 적어 리눅스 유저들 사이에서 '필수 이주 코스'로 통합니다.
 
