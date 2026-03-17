@@ -4,11 +4,22 @@ GitHub: https://gitlab.com/Haply/public/python_samples
 
 ## Installation
 
-Download and install the file from the website:  https://develop.haply.co/releases/installer
+Download files from the website:  https://develop.haply.co/releases/installer
+
+* Inverse Service Installer
 
 ```bash
 sudo dpkg -i haply-inverse-service-ubuntu2404-amd64-3.4.17.deb
 ```
+
+* Haply Hub
+
+```bash
+Right click -- Option -- Execute as a program
+
+Double click to execute
+```
+
 
 ## Haply Inverse SDK
 
