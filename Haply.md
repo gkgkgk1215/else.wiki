@@ -14,9 +14,10 @@ sudo dpkg -i haply-inverse-service-ubuntu2404-amd64-3.4.17.deb
 
 * Haply Hub
 
-``Right click -- Option -- Execute as a program
+``Right click -- Option -- Execute as a program``
 
-``Double click to execute
+
+``Double click to execute``
 
 
 ## Haply Inverse SDK
