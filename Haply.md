@@ -36,6 +36,11 @@ systemctl disable haply-inverse-service.service
 
 ```
 
+## Haply Python Module
+
+```bash
+pip install HaplyHardwareAPI
+```
 ## 좌표계 규칙
 
 Haply 오른손 좌표계를 사용하므로 X는 오른쪽을, Y는 앞쪽을, Z는 위쪽을 가리킵니다.
