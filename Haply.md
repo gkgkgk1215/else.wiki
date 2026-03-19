@@ -51,3 +51,12 @@ Haply 오른손 좌표계를 사용하므로 X는 오른쪽을, Y는 앞쪽을, 
 ## 채널
 
 Haply 인버스 서비스에는 두 개의 동적 통신 채널이 있는데, 하나는 디바이스의 실시간 상태 및 동작을 위한 채널이고( [시뮬레이션 채널](https://ko.docs.haply.co/inverseSDK/service/api/simulation) 참조)와 주요 이벤트 및 관련 정보를 보고하는 시스템의 이벤트를 위한 단방향 [채널](https://ko.docs.haply.co/inverseSDK/service/api/simulation)( [이벤트 채널](https://ko.docs.haply.co/inverseSDK/service/api/events) 참조).
+
+
+## Trouble Shooting
+
+* 예제 프로그램에서 reading position에서 포트가 열렸다가 갑자기 닫히면서 명령이 안먹히는 문제
+
+```bash
+dmesg -w
+```
