@@ -1,6 +1,6 @@
 # Reference
 
-* Doc: https://ko.docs.haply.co/docs/quick-start/
+* Manual: https://ko.docs.haply.co/docs/quick-start/
 
 * GitHub: https://gitlab.com/Haply/public/python_samples
 
@@ -31,41 +31,36 @@ systemctl disable haply-inverse-service.service
 
 ```
 
-# Installation
+# Haply Hub
 
+* Install Hub: https://develop.haply.co/releases/manager
 
+* This is a standalone program.
 
-### Inverse Service Installer
+```bash
+Right click -- Option -- Execute as a program
 
+Double click to execute
+```
 
-
-### Haply Hub
-
-* Right click -- Option -- Execute as a program
-
-* Double click to execute
-
-### Haply Python Module
+# Haply Python Module
 
 ```bash
 pip install HaplyHardwareAPI
 ```
 
-
-
-
-## 좌표계 규칙
+# Coordinate
 
 Haply 오른손 좌표계를 사용하므로 X는 오른쪽을, Y는 앞쪽을, Z는 위쪽을 가리킵니다.
 
 현재 좌표계를 지정할 수 있는 자동 변환 기능을 제공하며[(여기를 참조하세요)](https://ko.docs.haply.co/inverseSDK/service/api/simulation#set-basis), 해당 좌표계에서는 서비스는 해당 시스템에서 작동합니다. 즉, 새 좌표계를 지정하면 모든 출력이 새 좌표계에서 이루어집니다, 모든 입력도 그 좌표계에서 이루어질 것으로 예상합니다. 이 서비스는 내부적으로 오른쪽의 Z-Up 시스템과의 변환을 내부적으로 처리합니다.
 
-## 채널
+# Channel
 
 Haply 인버스 서비스에는 두 개의 동적 통신 채널이 있는데, 하나는 디바이스의 실시간 상태 및 동작을 위한 채널이고( [시뮬레이션 채널](https://ko.docs.haply.co/inverseSDK/service/api/simulation) 참조)와 주요 이벤트 및 관련 정보를 보고하는 시스템의 이벤트를 위한 단방향 [채널](https://ko.docs.haply.co/inverseSDK/service/api/simulation)( [이벤트 채널](https://ko.docs.haply.co/inverseSDK/service/api/events) 참조).
 
 
-## Trouble Shooting
+# Trouble Shooting
 
 * 예제 프로그램에서 reading position에서 포트가 열렸다가 갑자기 닫히면서 명령이 안먹히는 문제
 
