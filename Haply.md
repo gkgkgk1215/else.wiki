@@ -1,8 +1,27 @@
 # Reference
 
-* Manual: https://ko.docs.haply.co/docs/quick-start/
+* Doc: https://ko.docs.haply.co/docs/quick-start/
 
 * GitHub: https://gitlab.com/Haply/public/python_samples
+
+# SDK Service
+
+* Download the ".deb" file in "Doc" website.
+
+```bash
+# start
+systemctl start haply-inverse-service.service
+
+# stop
+systemctl stop haply-inverse-service.service
+
+# enable
+systemctl enable haply-inverse-service.service
+
+# disable
+systemctl disable haply-inverse-service.service
+
+```
 
 # Installation
 
@@ -27,22 +46,7 @@ pip install HaplyHardwareAPI
 ```
 
 
-# SDK Service
 
-```bash
-# start
-systemctl start haply-inverse-service.service
-
-# stop
-systemctl stop haply-inverse-service.service
-
-# enable
-systemctl enable haply-inverse-service.service
-
-# disable
-systemctl disable haply-inverse-service.service
-
-```
 
 ## 좌표계 규칙
 
