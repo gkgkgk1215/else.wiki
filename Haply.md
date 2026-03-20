@@ -51,7 +51,7 @@ systemctl disable haply-inverse-service.service
 
 * Install Hub: https://develop.haply.co/releases/manager
 
-* This is a standalone program.
+* This is a standalone program, utilizing Haply Service SDK. Be cautious to run if you are using other serial port such as Geomagic Touch Device.
 
 ```bash
 Right click -- Option -- Execute as a program
