@@ -118,7 +118,7 @@ Haply 오른손 좌표계를 사용하므로 X는 오른쪽을, Y는 앞쪽을, 
 
 4. GTD USB 연결 및 세팅
 
-5. 프로그램 실행
+5. 프로그램 실행 (detect_inverse3s와 같은 함수를 사용하지 말것. 포트 간섭/충돌 유의)
 
 
 # Trouble Shooting
