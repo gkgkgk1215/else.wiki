@@ -1,8 +1,9 @@
+
 * Manual: https://ko.docs.haply.co/docs/quick-start/
 
 * GitHub: https://gitlab.com/Haply/public/python_samples
 
-## Installation
+# Installation
 
 * Download files from the website:  https://develop.haply.co/releases/installer
 
@@ -25,7 +26,7 @@ pip install HaplyHardwareAPI
 ```
 
 
-## Haply Inverse SDK
+# Starting Haply Inverse SDK
 
 ```bash
 # start
