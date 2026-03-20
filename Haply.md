@@ -4,6 +4,17 @@
 
 * GitHub: https://gitlab.com/Haply/public/python_samples
 
+* Haply에 접근할 수 있는 방법은 두 가지가 있음:  SDK Service, HardwareAPI
+
+* SDK Service는 background에서 시리얼 통신을 통해 데이터를 주고받음. 웹소켓을 이용하여 서비스를 제공하는 형태
+
+* HaplyHardwareAPI는 Python 모듈로써, 직접적으로 시리얼 통신으로 포트에 접근하여 정보를 송수신
+
+* Hub는 디바이스의 상태를 체크할 수 있는 GUI tool이며, Service를 기반으로 함.
+
+* Service와 HardwareAPI는 동시에 사용할 수 없음. 시리얼 포트를 접근하는 데 있어서 충돌이 발생함.
+
+
 # Haply SDK Service
 
 * Download the service installer file from the website:  https://develop.haply.co/releases/installer
@@ -62,7 +73,7 @@ Haply 인버스 서비스에는 두 개의 동적 통신 채널이 있는데, �
 
 # Trouble Shooting
 
-* 예제 프로그램에서 reading position에서 포트가 열렸다가 갑자기 닫히면서 명령이 안먹히는 문제
+* 예제 프로그램에서 reading position에서 포트가 열렸다가 갑자기 닫히면서 명령이 안먹히는 문제. Service를 종료 후 HardwareAPI를 실행시켜야 함.
 
 ```bash
 dmesg -w
