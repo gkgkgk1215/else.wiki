@@ -27,7 +27,7 @@ pip install HaplyHardwareAPI
 ```
 
 
-# Starting Haply Inverse SDK
+# SDK Service
 
 ```bash
 # start
