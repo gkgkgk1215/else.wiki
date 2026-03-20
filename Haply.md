@@ -19,6 +19,43 @@
 
 * Service를 사용하면 시리얼 통신을 점유하고 있어서, 다른 시리얼 통신을 사용하는 Geomagic Touch Device를 동시에 사용할 수 없음.
 
+# udev rules
+
+* Add a udev rule to create a symlink for the device
+
+```bash
+sudo gedit /etc/udev/rules.d/99-inverse.rules
+```
+
+```bash
+# /etc/udev/rules.d/99-inverse.rules
+
+# Inverse3 (Left)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="0483", ATTRS{serial}=="18091350", MODE:="0666", SYMLINK+="Inverse_L"
+
+# Inverse3 (Right)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="0483", ATTRS{serial}=="18091430", MODE:="0666", SYMLINK+="Inverse_R"
+
+# VerseGrip Stylus (Left)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2fe3", ATTRS{idProduct}=="0100", ATTRS{serial}=="861E8EE5F9FB9832", MODE:="0666", GROUP="plugdev", SYMLINK+="Versegrip_L"
+
+# VerseGrip Stylus (Right)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2fe3", ATTRS{idProduct}=="0100", ATTRS{serial}=="B8E4ACC522B3A02F", MODE:="0666", GROUP="plugdev", SYMLINK+="Versegrip_R"
+```
+
+* Reload udev rules and apply the changes
+
+```bash
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+```
+
+
+# Haply Python Module
+
+```bash
+pip install HaplyHardwareAPI
+```
 
 # Haply SDK Service
 
@@ -47,7 +84,7 @@ systemctl disable haply-inverse-service.service
 
 ```
 
-# Haply Hub
+# Haply Hub (Optional)
 
 * Install Hub: https://develop.haply.co/releases/manager
 
@@ -57,12 +94,6 @@ systemctl disable haply-inverse-service.service
 Right click -- Option -- Execute as a program
 
 Double click to execute
-```
-
-# Haply Python Module
-
-```bash
-pip install HaplyHardwareAPI
 ```
 
 # Coordinate
