@@ -17,6 +17,8 @@
 
 * Service와 HardwareAPI는 동시에 사용할 수 없음. 시리얼 포트를 접근하는 데 있어서 충돌이 발생함.
 
+* Service를 사용하면 시리얼 통신을 점유하고 있어서, 다른 시리얼 통신을 사용하는 Geomagic Touch Device를 동시에 사용할 수 없음.
+
 
 # Haply SDK Service
 
@@ -81,3 +83,5 @@ Haply 인버스 서비스에는 두 개의 동적 통신 채널이 있는데, �
 ```bash
 dmesg -w
 ```
+
+* Service 사용시 Geomagic Touch 불능. HardwareAPI 시작시에 포트 자동탐색 금지 (충돌 발생)
