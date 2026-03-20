@@ -108,6 +108,19 @@ Haply 오른손 좌표계를 사용하므로 X는 오른쪽을, Y는 앞쪽을, 
 현재 좌표계를 지정할 수 있는 자동 변환 기능을 제공하며[(여기를 참조하세요)](https://ko.docs.haply.co/inverseSDK/service/api/simulation#set-basis), 해당 좌표계에서는 서비스는 해당 시스템에서 작동합니다. 즉, 새 좌표계를 지정하면 모든 출력이 새 좌표계에서 이루어집니다, 모든 입력도 그 좌표계에서 이루어질 것으로 예상합니다. 이 서비스는 내부적으로 오른쪽의 Z-Up 시스템과의 변환을 내부적으로 처리합니다.
 
 
+# Geomagic Touch와 함께 사용
+
+1. 서비스를 시작
+
+2. Calibration 수행
+
+3. 서비스 stop
+
+4. GTD USB 연결 및 세팅
+
+5. 프로그램 실행
+
+
 # Trouble Shooting
 
 * 예제 프로그램에서 reading position에서 포트가 열렸다가 갑자기 닫히면서 명령이 안먹히는 문제. Service를 종료 후 HardwareAPI를 실행시켜야 함.
