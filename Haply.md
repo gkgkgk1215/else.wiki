@@ -6,7 +6,15 @@
 
 # SDK Service
 
-* Download the ".deb" file in "Doc" website.
+* Download the service installer file from the website:  https://develop.haply.co/releases/installer
+
+* Install
+
+```bash
+sudo dpkg -i haply-inverse-service-ubuntu2404-amd64-3.4.17.deb
+```
+
+* Start Service
 
 ```bash
 # start
@@ -25,13 +33,11 @@ systemctl disable haply-inverse-service.service
 
 # Installation
 
-* Download files from the website:  https://develop.haply.co/releases/installer
+
 
 ### Inverse Service Installer
 
-```bash
-sudo dpkg -i haply-inverse-service-ubuntu2404-amd64-3.4.17.deb
-```
+
 
 ### Haply Hub
 
