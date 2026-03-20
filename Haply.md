@@ -112,7 +112,7 @@ Haply 오른손 좌표계를 사용하므로 X는 오른쪽을, Y는 앞쪽을, 
 
 1. 서비스를 시작
 
-2. Calibration 수행
+2. Calibration 수행 (grip이 없는 상태에서 calibration을 하면 더 정확함)
 
 3. 서비스 stop
 
