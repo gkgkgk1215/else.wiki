@@ -4,6 +4,9 @@
 
 * GitHub: https://gitlab.com/Haply/public/python_samples
 
+
+# Overview
+
 * Haply에 접근할 수 있는 방법은 두 가지가 있음:  SDK Service, HardwareAPI
 
 * SDK Service는 background에서 시리얼 통신을 통해 데이터를 주고받음. 웹소켓을 이용하여 서비스를 제공하는 형태
