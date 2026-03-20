@@ -4,7 +4,7 @@
 
 * GitHub: https://gitlab.com/Haply/public/python_samples
 
-# SDK Service
+# Haply SDK Service
 
 * Download the service installer file from the website:  https://develop.haply.co/releases/installer
 
