@@ -13,7 +13,7 @@
 
 * HaplyHardwareAPI는 Python 모듈로써, 직접적으로 시리얼 통신으로 포트에 접근하여 정보를 송수신
 
-* Hub는 디바이스의 상태를 체크할 수 있는 GUI tool이며, Service를 기반으로 함.
+* Hub는 디바이스의 상태를 체크할 수 있는 GUI tool이며, Service를 기반으로 함. Calibration에 필요함.
 
 * Service와 HardwareAPI는 동시에 사용할 수 없음. 시리얼 포트를 접근하는 데 있어서 충돌이 발생함.
 
