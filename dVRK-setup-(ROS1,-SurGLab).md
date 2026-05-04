@@ -59,25 +59,12 @@ sudo apt install python-is-python3
 1. Install ROS
 2. Install dependencies
 
-For Ubuntu 20.04 with ROS Noetic,
 ```
 sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion gfortran libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev python3-vcstool python3-catkin-tools python3-osrf-pycommon
 ```
 
-For Ubuntu 22.04 with ROS Humble,
-```
-sudo apt install python-is-python3 python3-vcstool python3-colcon-common-extensions python3-pykdl libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev ros-humble-joint-state-publisher* ros-humble-xacro
-```
-
-For Ubuntu 24.04 with ROS Jazzy,
-```
-sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev ros-jazzy-joint-state-publisher* ros-jazzy-xacro
-```
-
-
 3. Install dvrk packages
 
-For Ubuntu 20.04,
 ```
 # this depends on the ROS version you're using
 source /opt/ros/noetic/setup.bash
@@ -94,39 +81,6 @@ catkin build --summary             # ... and finally compile everything
 source ~/catkin_ws/devel/setup.bash
 ```
 
-For Ubuntu 22.04,
-```bash
-# this depends on the ROS version you're using
-source /opt/ros/humble/setup.bash
-mkdir -p ~/ros2_ws/src
-cd ~/ros2_ws/src
-# make sure you use the correct vcs file
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.4.0.vcs --recursive
-or
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-main.vcs --recursive
-
-cd ~/ros2_ws
-colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install
-source ~/ros2_ws/install/setup.bash
-```
-
-For Ubuntu 24.04,
-```bash
-# this depends on the ROS version you're using
-source /opt/ros/jazzy/setup.bash
-mkdir -p ~/ros2_ws/src
-cd ~/ros2_ws/src
-# make sure you use the correct vcs file
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.4.0.vcs --recursive
-or
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-main.vcs --recursive
-
-cd ~/ros2_ws
-colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install
-source ~/ros2_ws/install/setup.bash
-```
-
-
 
 4. Install config files
 ```
@@ -136,52 +90,32 @@ git clone https://github.com/gkgkgk1215/dvrk_config_dgist.git
 
 5. Add the following lines at the end of your `~/.bashrc` file:
 
-For Ubuntu 20.04,
 
 ```
 # for ROS
 if [ -f ~/catkin_ws/devel/setup.bash ]; then
   . ~/catkin_ws/devel/setup.bash
 fi
+
 # for cisst (optional)
 if [ -f ~/catkin_ws/devel/cisstvars.sh ]; then
   . ~/catkin_ws/devel/cisstvars.sh
 fi
 ```
 
-For Ubuntu 22.04 & 24.04,
-```
-# for ROS
-if [ -f ~/ros2_ws/install/setup.bash ]; then
-  . ~/ros2_ws/install/setup.bash
-fi
-```
-
 6. Use a ROS launch file to start the dVRK in simulated mode with the patient cart only:
 
-For Ubuntu 20.04,
 ```
 source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_model patient_cart.launch generation:=Classic
 ```
 
-For Ubuntu 22.04 & 24.04,
-```
-source ~/ros2_ws/install/setup.bash
-ros2 launch dvrk_model patient_cart.launch.py generation:=Classic
-```
 
 7. In a second terminal, use a Python test script to make an arm move
-For Ubuntu 20.04,
+
 ```
 source ~/catkin_ws/devel/setup.bash
 rosrun dvrk_python dvrk_arm_test.py -a PSM1
-```
-
-For Ubuntu 22.04 & 24.04,
-```
-source ~/ros2_ws/install/setup.bash
-ros2 run dvrk_python dvrk_arm_test.py -a PSM1
 ```
 
 
