@@ -98,20 +98,6 @@ git clone https://github.com/gkgkgk1215/dvrk_config_dgist.git
 
 5. Add the following lines at the end of your `~/.bashrc` file:
 
-For Ubuntu 20.04,
-
-```
-# for ROS
-if [ -f ~/catkin_ws/devel/setup.bash ]; then
-  . ~/catkin_ws/devel/setup.bash
-fi
-# for cisst (optional)
-if [ -f ~/catkin_ws/devel/cisstvars.sh ]; then
-  . ~/catkin_ws/devel/cisstvars.sh
-fi
-```
-
-For Ubuntu 22.04 & 24.04,
 ```
 # for ROS
 if [ -f ~/ros2_ws/install/setup.bash ]; then
@@ -121,26 +107,13 @@ fi
 
 6. Use a ROS launch file to start the dVRK in simulated mode with the patient cart only:
 
-For Ubuntu 20.04,
-```
-source ~/catkin_ws/devel/setup.bash
-roslaunch dvrk_model patient_cart.launch generation:=Classic
-```
-
-For Ubuntu 22.04 & 24.04,
 ```
 source ~/ros2_ws/install/setup.bash
 ros2 launch dvrk_model patient_cart.launch.py generation:=Classic
 ```
 
 7. In a second terminal, use a Python test script to make an arm move
-For Ubuntu 20.04,
-```
-source ~/catkin_ws/devel/setup.bash
-rosrun dvrk_python dvrk_arm_test.py -a PSM1
-```
 
-For Ubuntu 22.04 & 24.04,
 ```
 source ~/ros2_ws/install/setup.bash
 ros2 run dvrk_python dvrk_arm_test.py -a PSM1
