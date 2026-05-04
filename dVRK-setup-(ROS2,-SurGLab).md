@@ -1,3 +1,5 @@
+* Tested on Ubuntu 24.04
+
 # Reference
 
 * dVRK Wiki (official):  https://dvrk.readthedocs.io/2.3.0/
@@ -59,58 +61,17 @@ sudo apt install python-is-python3
 1. Install ROS
 2. Install dependencies
 
-For Ubuntu 20.04 with ROS Noetic,
-```
-sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion gfortran libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev python3-vcstool python3-catkin-tools python3-osrf-pycommon
-```
-
-For Ubuntu 22.04 with ROS Humble,
-```
-sudo apt install python-is-python3 python3-vcstool python3-colcon-common-extensions python3-pykdl libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev ros-humble-joint-state-publisher* ros-humble-xacro
-```
 
 For Ubuntu 24.04 with ROS Jazzy,
 ```
-sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev ros-jazzy-joint-state-publisher* ros-jazzy-xacro
+sudo apt install libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev libgraphviz-dev # dVRK
+sudo apt install ros-jazzy-joint-state-publisher* ros-jazzy-xacro ros-jazzy-camera-info-manager ros-jazzy-image-transport ros-jazzy-image-transport-plugins # ROS
+sudo apt install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libcairo2-dev libjsoncpp-dev python3-opencv python3-numpy libgtk-3-dev libgtkmm-3.0-dev # stereo viewer & data collection
 ```
 
 
 3. Install dvrk packages
 
-For Ubuntu 20.04,
-```
-# this depends on the ROS version you're using
-source /opt/ros/noetic/setup.bash
-mkdir -p ~/catkin_ws/src           # create the catkin workspace
-cd ~/catkin_ws                     # go in the workspace
-catkin init                        # create files for catkin build tool
-catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release # all code should be compiled in release mode
-cd src
-
-# go in source directory to pull code
-# make sure you use the correct vcs file
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros1-dvrk-2.3.1.vcs --recursive
-catkin build --summary             # ... and finally compile everything
-source ~/catkin_ws/devel/setup.bash
-```
-
-For Ubuntu 22.04,
-```bash
-# this depends on the ROS version you're using
-source /opt/ros/humble/setup.bash
-mkdir -p ~/ros2_ws/src
-cd ~/ros2_ws/src
-# make sure you use the correct vcs file
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.4.0.vcs --recursive
-or
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-main.vcs --recursive
-
-cd ~/ros2_ws
-colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install
-source ~/ros2_ws/install/setup.bash
-```
-
-For Ubuntu 24.04,
 ```bash
 # this depends on the ROS version you're using
 source /opt/ros/jazzy/setup.bash
@@ -120,7 +81,9 @@ cd ~/ros2_ws/src
 vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.4.0.vcs --recursive
 or
 vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-main.vcs --recursive
+```
 
+```bash
 cd ~/ros2_ws
 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install
 source ~/ros2_ws/install/setup.bash
