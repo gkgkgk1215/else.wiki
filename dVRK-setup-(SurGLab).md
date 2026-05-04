@@ -69,6 +69,12 @@ For Ubuntu 22.04 with ROS Humble,
 sudo apt install python-is-python3 python3-vcstool python3-colcon-common-extensions python3-pykdl libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev ros-humble-joint-state-publisher* ros-humble-xacro
 ```
 
+For Ubuntu 24.04 with ROS Jazzy,
+```
+sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev ros-jazzy-joint-state-publisher* ros-jazzy-xacro
+```
+
+
 3. Install dvrk packages
 
 For Ubuntu 20.04,
@@ -92,6 +98,20 @@ For Ubuntu 22.04,
 ```bash
 # this depends on the ROS version you're using
 source /opt/ros/humble/setup.bash
+mkdir -p ~/ros2_ws/src
+cd ~/ros2_ws/src
+# make sure you use the correct vcs file
+vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.3.1.vcs --recursive
+
+cd ~/ros2_ws
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+source ~/ros2_ws/install/setup.bash
+```
+
+For Ubuntu 24.04,
+```bash
+# this depends on the ROS version you're using
+source /opt/ros/jazzy/setup.bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
 # make sure you use the correct vcs file
