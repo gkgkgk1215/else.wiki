@@ -186,7 +186,7 @@ sudo apt install fcitx5 fcitx5-hangul fcitx5-frontend-gtk3 fcitx5-frontend-gtk2 
 
 1. 컴퓨터를 **재부팅**하거나 **로그아웃 후 다시 로그인**합니다. *(설정 적용을 위해 필수)*
 2. 앱 목록에서 **Fcitx 5 Configuration** 을 실행합니다.
-3. **Input Method** 탭에서 좌측의 `Hangul` 을 찾아 가운데 화살표로 우측(Current Input Method)으로 이동시킵니다.
+3. **Input Method** 탭에서 우측의 `Hangul` 을 찾아 가운데 화살표를 이용하여 좌측(Current Input Method)으로 이동시킵니다.
    - > 💡 목록에 안 보이면 하단의 **'Only Show Current Language'** 체크를 해제하고 검색하세요.
 4. 우측 목록 순서를 아래와 같이 배치합니다.
    - 1순위 : `Keyboard - English (US)`
