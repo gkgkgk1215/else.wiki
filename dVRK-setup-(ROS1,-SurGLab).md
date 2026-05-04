@@ -1,3 +1,5 @@
+* Tested on Ubuntu 20.04
+
 # Reference
 
 * dVRK Wiki (official):  https://dvrk.readthedocs.io/2.3.0/
