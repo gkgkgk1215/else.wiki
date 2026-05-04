@@ -145,7 +145,7 @@ if [ -f ~/catkin_ws/devel/cisstvars.sh ]; then
 fi
 ```
 
-For Ubuntu 22.04,
+For Ubuntu 22.04 & 24.04,
 ```
 # for ROS
 if [ -f ~/ros2_ws/install/setup.bash ]; then
@@ -161,7 +161,7 @@ source ~/catkin_ws/devel/setup.bash
 roslaunch dvrk_model patient_cart.launch generation:=Classic
 ```
 
-For Ubuntu 22.04,
+For Ubuntu 22.04 & 24.04,
 ```
 source ~/ros2_ws/install/setup.bash
 ros2 launch dvrk_model patient_cart.launch.py generation:=Classic
@@ -174,7 +174,7 @@ source ~/catkin_ws/devel/setup.bash
 rosrun dvrk_python dvrk_arm_test.py -a PSM1
 ```
 
-For Ubuntu 22.04,
+For Ubuntu 22.04 & 24.04,
 ```
 source ~/ros2_ws/install/setup.bash
 ros2 run dvrk_python dvrk_arm_test.py -a PSM1
