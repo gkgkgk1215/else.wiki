@@ -104,7 +104,7 @@ cd ~/ros2_ws/src
 vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.3.1.vcs --recursive
 
 cd ~/ros2_ws
-colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install
 source ~/ros2_ws/install/setup.bash
 ```
 
@@ -118,7 +118,7 @@ cd ~/ros2_ws/src
 vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.3.1.vcs --recursive
 
 cd ~/ros2_ws
-colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install
 source ~/ros2_ws/install/setup.bash
 ```
 
