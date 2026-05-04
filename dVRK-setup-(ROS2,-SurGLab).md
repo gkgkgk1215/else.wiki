@@ -76,10 +76,12 @@ sudo apt install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libcairo2-
 source /opt/ros/jazzy/setup.bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
+
 # make sure you use the correct vcs file
 vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.4.0.vcs --recursive
-or
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-main.vcs --recursive
+
+# for DGIST SurGLab, use the modified repo
+git clone http://github.com/gkgkgk1215/ros2-dvrk-2.4.0
 ```
 
 ```bash
