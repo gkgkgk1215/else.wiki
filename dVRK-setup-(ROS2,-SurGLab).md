@@ -79,9 +79,6 @@ cd ~/ros2_ws/src
 
 # make sure you use the correct vcs file
 vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.4.0.vcs --recursive
-
-# for DGIST SurGLab, use the modified repo
-git clone http://github.com/gkgkgk1215/ros2-dvrk-2.4.0
 ```
 
 ```bash
