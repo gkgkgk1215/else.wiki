@@ -9,6 +9,16 @@ echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="03e7", MODE="0666"' | sudo tee /etc/ud
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
+### DepthAI V3
+
+```bash
+git clone https://github.com/luxonis/depthai-core.git && cd depthai-core
+python3 -m venv venv
+source venv/bin/activate
+# Installs library and requirements
+python3 examples/python/install_requirements.py
+
+
 ### OAK Viewer
 
 * Download OAK Viewer in the webpage and install.
