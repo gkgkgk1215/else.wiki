@@ -56,16 +56,17 @@ In our configuration, PSM/ECM boards showed a white LED, and SUJ boards showed a
 
 0. Python setting:
 ```
-sudo apt install python-is-python3
+sudo apt install python-is-python3 # set Python 3 as default Python
+sudo apt install python3-vcstool python3-colcon-common-extensions # for colcon
+sudo apt install python3-pykdl # for the CRTK Python client library
 ```
 1. Install ROS
 2. Install dependencies
 
 
 ```
-sudo apt install libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev libgraphviz-dev # dVRK
-sudo apt install ros-jazzy-joint-state-publisher* ros-jazzy-xacro ros-jazzy-camera-info-manager ros-jazzy-image-transport ros-jazzy-image-transport-plugins # ROS
-sudo apt install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libcairo2-dev libjsoncpp-dev python3-opencv python3-numpy libgtk-3-dev libgtkmm-3.0-dev # stereo viewer & data collection
+sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev # dVRK
+sudo apt install ros-jazzy-joint-state-publisher* ros-jazzy-xacro # ROS
 ```
 
 
