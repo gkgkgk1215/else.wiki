@@ -9,6 +9,16 @@ echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="03e7", MODE="0666"' | sudo tee /etc/ud
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 
+### OAK Viewer
+
+* Download OAK Viewer in the webpage and install.
+
+```bash
+sudo dpkg -i viewer.deb
+```
+
+* Launch in the start-up menu.
+
 ### DepthAI V3
 
 ```bash
@@ -19,16 +29,16 @@ conda activate minho
 python3 examples/python/install_requirements.py
 ```
 
-
-### OAK Viewer
-
-* Download OAK Viewer in the webpage and install.
+* Run examples
 
 ```bash
-sudo dpkg -i viewer.deb
+cd examples/python
+# Run YoloV6 detection example
+python3 DetectionNetwork/detection_network.py
+# Display all camera streams
+python3 Camera/camera_all.py
 ```
 
-* Launch in the start-up menu.
 
 
 
