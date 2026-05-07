@@ -65,6 +65,7 @@ sudo apt install python3-pykdl # for the CRTK Python client library
 
 
 ```
+sudo apt update
 sudo apt install libxml2-dev libraw1394-dev libncurses5-dev qtcreator swig sox espeak cmake-curses-gui cmake-qt-gui git subversion libcppunit-dev libqt5xmlpatterns5-dev libbluetooth-dev libhidapi-dev python3-pyudev # dVRK
 sudo apt install ros-jazzy-joint-state-publisher* ros-jazzy-xacro # ROS
 ```
