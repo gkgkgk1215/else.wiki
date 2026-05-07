@@ -1,6 +1,6 @@
 * Model: OAK-D-SR
 
-## Install
+# Install
 
 ### Udev rules
 
