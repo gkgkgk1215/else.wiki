@@ -13,10 +13,11 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 
 ```bash
 git clone https://github.com/luxonis/depthai-core.git && cd depthai-core
-python3 -m venv venv
-source venv/bin/activate
+conda activate minho
+
 # Installs library and requirements
 python3 examples/python/install_requirements.py
+```
 
 
 ### OAK Viewer
