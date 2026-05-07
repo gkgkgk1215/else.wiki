@@ -86,10 +86,9 @@ vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-
 
 ```bash
 cd ~/ros2_ws
-colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install
+colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --symlink-install --parallel-workers $(nproc)
 source ~/ros2_ws/install/setup.bash
 ```
-
 
 
 4. Install config files
