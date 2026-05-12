@@ -172,6 +172,8 @@ qladisp
 
 # PSM/ECM Calibration
 
+* Skip this part if you already have calibration files.
+
 1. Generate config files and copy the output files to the config folder:
 ```
 rosrun saw_intuitive_research_kit_applications dvrk-config-generator.py -a PSM1 -g Si -H dRA1 -s 615178
@@ -209,6 +211,8 @@ sawIntuitiveResearchKitSiPotentiometersCalibration -c sawRobotIO1394-ECM-342471.
 
 
 # MTM Calibration
+
+* Skip this part if you already have calibration files.
 
 1. Generate config files and copy the output files to the config folder:
 ```
