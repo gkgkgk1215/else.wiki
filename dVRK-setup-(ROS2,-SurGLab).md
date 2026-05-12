@@ -142,6 +142,8 @@ sudo apt install \
   ros-jazzy-ament-index-python=1.8.1-*
 ```
 
+or launch.py에서 pathjointsubstitution 부분을 수정
+
 
 
 
