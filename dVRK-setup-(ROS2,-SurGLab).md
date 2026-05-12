@@ -145,6 +145,27 @@ sudo apt install \
 or launch.py에서 pathjointsubstitution 부분을 수정
 
 
+# Firewire
+
+* Install driver
+```bash
+sudo apt-get install libraw1394-dev
+```
+
+* Set permissions
+```bash
+sudo mkdir -p /etc/udev/rules.d # create a directory if needed
+cd
+echo 'KERNEL=="fw*", GROUP="fpgaqla", MODE="0666"' > ~/80-firewire-all.rules # create the rule
+sudo mv ~/80-firewire-all.rules /etc/udev/rules.d/80-firewire-all.rules  # move the rule in the proper directory
+sudo addgroup fpgaqla          # create the group with read-write access to /dev/fw*
+sudo udevadm control --reload-rules # apply new rules
+```
+
+* Check the connection after reboot
+```bash
+qladisp
+```
 
 
 
