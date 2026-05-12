@@ -80,7 +80,7 @@ mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
 
 # make sure you use the correct vcs file
-vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.4.0.vcs --recursive
+vcs import --input https://raw.githubusercontent.com/jhu-saw/vcs/main/ros2-dvrk-2.3.1.vcs --recursive
 ```
 
 ```bash
