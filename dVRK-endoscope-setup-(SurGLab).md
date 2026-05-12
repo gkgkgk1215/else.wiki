@@ -1,4 +1,5 @@
 * Model:  Decklink Mini Recorder 4K (Blackmagicdesign)
+* Model:  Decklink Duo 2, S/N=14595831
 * Official Webpage:  https://www.blackmagicdesign.com/
 
 # Install Linux Driver
