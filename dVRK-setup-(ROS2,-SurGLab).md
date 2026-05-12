@@ -119,6 +119,33 @@ source ~/ros2_ws/install/setup.bash
 ros2 run dvrk_python dvrk_arm_test.py -a PSM1
 ```
 
+# Troubleshooting: ROS 2 Jazzy `PathJoinSubstitution`에서 trailing slash가 제거되는 문제
+
+### 문제 현상
+
+Ubuntu 24.04 + ROS 2 Jazzy 환경에서 dVRK model launch 실행 시, xacro 파일을 찾지 못하는 에러가 발생할 수 있습니다.
+
+이전 버젼의 ROS launch 에서는 동작하지만, 새로운 버전에서는 경로 설정시 슬래쉬를 누락함.
+
+launch 버전을 다운그레이드
+
+```bash
+apt-cache madison ros-jazzy-launch
+apt-cache madison ros-jazzy-launch-ros
+apt-cache madison ros-jazzy-ament-index-python
+```
+
+```bash
+sudo apt install \
+  ros-jazzy-launch=3.4.9-* \
+  ros-jazzy-launch-ros=0.26.10-* \
+  ros-jazzy-ament-index-python=1.8.1-*
+```
+
+
+
+
+
 
 # PSM/ECM Calibration
 
