@@ -92,7 +92,7 @@ source ~/ros2_ws/install/setup.bash
 
 4. Install config files
 ```
-cd ~/catkin_ws/src
+cd ~/catkin_ws/src/dvrk
 git clone https://github.com/gkgkgk1215/dvrk_config_dgist.git
 ```
 
