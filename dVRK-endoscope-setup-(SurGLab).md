@@ -2,7 +2,7 @@
 * Model:  Decklink Duo 2, S/N=14595831
 * Official Webpage:  https://www.blackmagicdesign.com/
 * The driver 12.4 was tested in Ubuntu 20.04
-* The driver 14.0 was tested in Ubuntu 24.04 (Kernel 6.11, 6.8)
+* The driver 14.0 was tested in Ubuntu 24.04 (Kernel 6.8)
 
 # Install Linux Driver
 
