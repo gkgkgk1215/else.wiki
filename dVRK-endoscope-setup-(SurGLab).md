@@ -35,7 +35,7 @@ sudo DesktopVideoUpdateTool --update --all
 # Check Video Streaming
 
 * Start-up menu -- MediaExpress
-
+* Check device numbers that is matched with the source
 
 # Install SDK (just for simple tests)
 
@@ -102,11 +102,6 @@ On a DeckLink Duo, we found that one can see the stereo video using two text ter
 ```
 gst-launch-1.0 decklinkvideosrc device-number=0 ! videoconvert ! autovideosink
 gst-launch-1.0 decklinkvideosrc device-number=2 ! videoconvert ! autovideosink
-
-# for Decklink Duo 2
-gst-launch-1.0 -v decklinkvideosrc device-number=0 duplex-mode=half mode=1080i5994 ! videoconvert ! autovideosink sync=false
-gst-launch-1.0 -v decklinkvideosrc device-number=2 duplex-mode=half mode=1080i5994 ! videoconvert ! autovideosink sync=false
-
 ```
 
 
