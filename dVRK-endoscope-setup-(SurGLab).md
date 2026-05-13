@@ -27,6 +27,11 @@ sudo DesktopVideoUpdateTool -l
 sudo DesktopVideoUpdateTool --update --all
 ```
 
+# Desktop Video Setup (for Decklink Duo 2 only)
+
+* For each DeckLink Duo(i), Menu--Connectors--SDI(i) (not SDI1&SDI2 or SDI3&SDI4)
+
+
 
 # Install SDK (just for simple tests)
 
