@@ -152,7 +152,8 @@ sudo apt install ros-jazzy-gscam
 
 * Run using dvrk_video package
 ```
-source ~/catkin_ws/devel/setup.bash
+source ~/ros2_ws/install/setup.bash
+cd ~/ros2_ws/src/dvrk/dvrk_video/ros2/launch
 ros2 launch dvrk_video gscam_decklink.launch.py
 or
 ros2 launch dvrk_video gscam_decklink_stereo.launch.py stereo_rig_name:=dvrk
