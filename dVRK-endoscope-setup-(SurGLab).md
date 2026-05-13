@@ -93,7 +93,10 @@ gst-launch-1.0 decklinkvideosrc device-number=1 ! videoconvert ! autovideosink
 
 # for Decklink Duo 2
 gst-launch-1.0 -v decklinkvideosrc device-number=0 duplex-mode=half mode=1080i5994 ! videoconvert ! autovideosink sync=false
+gst-launch-1.0 -v decklinkvideosrc device-number=2 duplex-mode=half mode=1080i5994 ! videoconvert ! autovideosink sync=false
+
 ```
+
 
 # ROS package: gscam
 
@@ -122,7 +125,7 @@ roslaunch dvrk_video gscam_decklink.launch
 or
 roslaunch dvrk_video gscam_decklink_stereo.launch stereo_rig_name:=dvrk
 or
-roslaunch decklink_stereo_goovis.launch stereo_rig_name:=dvrk
+roslaunch dvrk_video decklink_stereo_goovis.launch stereo_rig_name:=dvrk
 ```
 
 In another terminal you can check the image using:
