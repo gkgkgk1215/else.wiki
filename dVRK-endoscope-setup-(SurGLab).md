@@ -144,7 +144,7 @@ ros2 launch dvrk_video gscam_decklink.launch.py
 or
 ros2 launch dvrk_video gscam_decklink_stereo.launch.py stereo_rig_name:=dvrk
 or
-ros2 launch dvrk_video decklink_stereo_goovis.launch stereo_rig_name:=dvrk
+ros2 launch dvrk_video decklink_stereo_goovis.launch.py stereo_rig_name:=dvrk
 ```
 
 In another terminal you can check the image using:
