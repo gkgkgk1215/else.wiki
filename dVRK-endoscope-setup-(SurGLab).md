@@ -129,8 +129,30 @@ or
 rosrun rqt_image_view rqt_image_view
 ```
 
+# ROS2 package: gscam
+
+* Install gscam package:
+```bash
+sudo apt install ros-jazzy-gscam
+```
 
 
+* Run using dvrk_video package
+```
+source ~/catkin_ws/devel/setup.bash
+ros2 launch dvrk_video gscam_decklink.launch.py
+or
+ros2 launch dvrk_video gscam_decklink_stereo.launch.py stereo_rig_name:=dvrk
+or
+ros2 launch dvrk_video decklink_stereo_goovis.launch stereo_rig_name:=dvrk
+```
+
+In another terminal you can check the image using:
+```
+rosrun image_view image_view image:=/dvrk/left/image_raw
+or
+rosrun rqt_image_view rqt_image_view
+```
 
 
 
