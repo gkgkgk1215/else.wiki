@@ -142,32 +142,6 @@ or
 rosrun rqt_image_view rqt_image_view
 ```
 
-# ROS2 package: gscam
+# ROS2 package: gscam is not working
 
-* Install gscam package:
-```bash
-sudo apt install ros-jazzy-gscam
-```
-
-
-* Run using dvrk_video package
-```
-source ~/ros2_ws/install/setup.bash
-cd ~/ros2_ws/src/dvrk/dvrk_video/ros2/launch
-ros2 launch dvrk_video gscam_decklink.launch.py
-or
-ros2 launch dvrk_video gscam_decklink_stereo.launch.py stereo_rig_name:=dvrk
-or
-ros2 launch dvrk_video decklink_stereo_goovis.launch.py stereo_rig_name:=dvrk
-```
-
-In another terminal you can check the image using:
-```
-sudo apt install ros-jazzy-image-view ros-jazzy-rqt-image-view
-ros2 run image_view image_view --ros-args --remap image:=/dvrk/right/image_raw/compressed
-ros2 run rqt_image_view rqt_image_view
-```
-
-
-
-
+* You will need to make your own ROS2 GStreamer node.
