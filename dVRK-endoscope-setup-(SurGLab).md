@@ -2,7 +2,7 @@
 * Model:  Decklink Duo 2, S/N=14595831
 * Official Webpage:  https://www.blackmagicdesign.com/
 * The driver 12.4 was tested in Ubuntu 20.04
-* The driver 14.0 was tested in Ubuntu 24.04 (Kernel 6.8). This driver does not work with Kernel 6.17. Please install the lower version of the kernel using ```sudo apt install linux-generic linux-headers-generic```
+* The latest driver 16.0 was tested in Ubuntu 24.04 (Kernel 6.17)
 
 # Install Linux Driver
 
@@ -12,6 +12,7 @@
 sudo apt update
 sudo apt install dkms linux-headers-$(uname -r) build-essential
 cd ~/Downloads/Blackmagic_Desktop_Video_Linux_12.4/deb/x86_64
+cd ~/Downloads/Blackmagic_Desktop_Video_Linux_16.0/deb/x86_64
 sudo dpkg -i *
 ```
 # Update the software (if needed)
@@ -31,15 +32,17 @@ sudo DesktopVideoUpdateTool --update --all
 
 * (IMPORTANT) "SDK Version" should be same as "Driver Version"
 * Developer--Desktop--SDK and Software--SDK--Download
-* Download the driver and extract (Blackmagic_DeckLink_SDK_12.4.2.zip)
+* Download the driver and extract (Blackmagic_DeckLink_SDK_12.4.2.zip or Blackmagic_DeckLink_SDK_16.0.zip)
 * Compile and check the list of device:
 ```
 cd ~/Downloads/Blackmagic_DeckLink_SDK_12.4.2/Blackmagic\ DeckLink\ SDK\ 12.4.2/Linux/Samples/
+cd ~/Downloads/Blackmagic_DeckLink_SDK_16.0/Blackmagic\ DeckLink\ SDK\ 16.0/Linux/Samples/
 make
 ```
 * Test Device
 ```
 cd ~/Downloads/Blackmagic_DeckLink_SDK_12.4.2/Blackmagic\ DeckLink\ SDK\ 12.4.2/Linux/Samples/bin/x86_64
+cd ~/Downloads/Blackmagic_DeckLink_SDK_16.0/Blackmagic\ DeckLink\ SDK\ 16.0/Linux/Samples/bin/x86_64
 ./DeviceList
 ./Capture -d 0 -m -1
 ./CaptureStills -d 0 -m -1 -n 10 -i 60 ~/Pictures/
