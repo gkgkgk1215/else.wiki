@@ -9,6 +9,7 @@
 ```
 sudo apt update
 sudo apt install dkms linux-headers-$(uname -r) build-essential
+sudo apt install libegl1 mesa-utils
 cd ~/Downloads/Blackmagic_Desktop_Video_Linux_12.4/deb/x86_64
 sudo dpkg -i *
 ```
