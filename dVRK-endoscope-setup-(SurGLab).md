@@ -1,6 +1,10 @@
 * Model:  Decklink Mini Recorder 4K (Blackmagicdesign)
 * Model:  Decklink Duo 2, S/N=14595831
 * Official Webpage:  https://www.blackmagicdesign.com/
+* The latest driver 12.4 does not support kernel 6.11 (Ubuntu 24.04). Please downgrade the kernel to 6.8 by following:
+```bash
+sudo apt install linux-generic
+```
 
 # Install Linux Driver
 
