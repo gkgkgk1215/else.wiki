@@ -2,7 +2,7 @@
 * Model:  Decklink Duo 2, S/N=14595831
 * Official Webpage:  https://www.blackmagicdesign.com/
 * The driver 12.4 was tested in Ubuntu 20.04
-* The driver 14.0 was tested in Ubuntu 24.04 (Kernel 6.11)
+* The driver 14.0 was tested in Ubuntu 24.04 (Kernel 6.11, 6.8)
 
 # Install Linux Driver
 
@@ -11,10 +11,21 @@
 ```
 sudo apt update
 sudo apt install dkms linux-headers-$(uname -r) build-essential
-sudo apt install libegl1 mesa-utils
 cd ~/Downloads/Blackmagic_Desktop_Video_Linux_12.4/deb/x86_64
 sudo dpkg -i *
 ```
+# Update the software (if needed)
+
+* Checking if the update is required
+```bash
+sudo DesktopVideoUpdateTool -l
+```
+
+* Update all devices
+```bash
+sudo DesktopVideoUpdateTool --update --all
+```
+
 
 # Install SDK (just for simple tests)
 
