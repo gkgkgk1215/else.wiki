@@ -29,8 +29,12 @@ sudo DesktopVideoUpdateTool --update --all
 
 # Desktop Video Setup (for Decklink Duo 2 only)
 
+* Start-up menu -- Blackmagic Desktop Video Setup
 * For each DeckLink Duo(i), Menu--Connectors--SDI(i) (not SDI1&SDI2 or SDI3&SDI4)
 
+# Check Video Streaming
+
+* Start-up menu -- MediaExpress
 
 
 # Install SDK (just for simple tests)
