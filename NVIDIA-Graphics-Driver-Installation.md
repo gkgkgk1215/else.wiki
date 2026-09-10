@@ -172,6 +172,8 @@ init 3
 
 * Install the Driver (all working in 570.133, 570.172, 575.64):
 
+GPT 추천:  NVIDIA-Linux-x86_64-595.99.02.run
+
 ```bash
 sudo apt install build-essential
 cd ~/Downloads
