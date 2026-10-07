@@ -91,7 +91,7 @@ sudo udevadm control --reload-rules && sudo service udev restart && sudo udevadm
 * Disclaimer: Every time user disconnects and re connects the USB device or the system to which the device is connected goes into hibernation or sleep mode, the user needs to set read/write/execute (Chmod 777) permissions to the COM port.
 
 
-# Install Touch Device Driver (USB-HID Version)
+# Install Touch Device Driver (USB-HID Version)  (Edited at 2025-10-07)
 
 * Download the latest Touch Device Driver from the 3D Systems website:
 
@@ -113,12 +113,6 @@ sudo udevadm control --reload
 
 Reboot the computer and the Touch device will be ready to use.
 
-* Install QT:
-
-```bash
-sudo apt-get update
-sudo apt-get install qt5-default
-```
 
 * Configure devices:
 
