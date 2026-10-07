@@ -91,33 +91,46 @@ sudo udevadm control --reload-rules && sudo service udev restart && sudo udevadm
 * Disclaimer: Every time user disconnects and re connects the USB device or the system to which the device is connected goes into hibernation or sleep mode, the user needs to set read/write/execute (Chmod 777) permissions to the COM port.
 
 
-# Install Touch Device Driver (USB-HID-Version)
+# Install Touch Device Driver (USB-HID Version)
 
-* Faster way:
-Extract the downloaded files and move the two folders("openhaptics" and "TouchDriver") to the home folder
+* Download the latest Touch Device Driver from the 3D Systems website:
+
+  [OpenHaptics for Linux Developer Edition v3.4](https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US)
+
+  Download:
+
+  [Touch Device Driver v2025.12.10](https://s3.us-east-1.amazonaws.com/dl.3dsystems.com/binaries/support/downloads/Sensable/3DS/TouchDriver_2025_12_10+1.tgz)
+
+* Faster way:  
+Extract the downloaded files and move the `openhaptics` and `TouchDriver_2025_12_10` folders to the home folder.
+
 ```bash
-cd TouchDriver_2023_01_12/
-sudo cp usr/lib/libPhantomIOLib42.so /usr/lib/libPhantomIOLib42.so
+cd ~/TouchDriver_2025_12_10/
+sudo cp usr/lib/* /usr/lib/
 sudo cp rules.d/*.rules /etc/udev/rules.d/
 sudo udevadm control --reload
 ```
+
 Reboot the computer and the Touch device will be ready to use.
 
 * Install QT:
+
 ```bash
 sudo apt-get update
-sudo apt-get install qt5-default 
+sudo apt-get install qt5-default
 ```
 
-* Configure devices
+* Configure devices:
+
 ```bash
-./TouchDriver_2023_01_12/bin/Touch_AdvancedConfig
+~/TouchDriver_2025_12_10/bin/Touch_AdvancedConfig
 ```
-If configuration fails, try to configure the device one by one.
 
-It seems the HID devices save the configuration within the device, so no need to reconfigure the device every time the OS is reinstalled.
+If configuration fails, try to configure the devices one by one.
 
-Also, no need to authorize the device by "chmod ..." for every boot.
+It seems that the HID devices save the configuration within the device, so there is no need to reconfigure the device every time the OS is reinstalled.
+
+Also, there is no need to authorize the device using `chmod ...` after every boot.
 
 
 # Install Openhaptics
